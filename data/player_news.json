@@ -1,9 +1,64 @@
 {
-  "generated_at": "2026-11-28T11:16:05Z",
+  "generated_at": "2026-11-28T19:27:55Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Tua Tagovailoa",
+      "sleeper_id": "6768",
+      "gsis_id": "00-0036212",
+      "position": "QB",
+      "team": "ATL",
+      "headline": "Cut loose by Atlanta",
+      "description": "The Falcons waived Tagovailoa on Saturday, Jonathan Jones of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/tua-tagovailoa-14465",
+      "pub_date": "2026-11-28T10:35:00Z"
+    },
+    {
+      "player_name": "Colston Loveland",
+      "sleeper_id": "12517",
+      "gsis_id": "00-0040126",
+      "position": "TE",
+      "team": "CHI",
+      "headline": "Avoids IR for now",
+      "description": "Loveland (knee) is expected to avoid being placed on injured reserve and is considered week-to-week, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/colston-loveland-18460",
+      "pub_date": "2026-11-28T10:19:00Z"
+    },
+    {
+      "player_name": "Tetairoa McMillan",
+      "sleeper_id": "12526",
+      "gsis_id": "00-0040124",
+      "position": "WR",
+      "team": "CAR",
+      "headline": "Will play Monday night",
+      "description": "McMillan (foot) doesn't have an injury designation for Monday's game against Tampa Bay, Joe Person of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/tetairoa-mcmillan-18547",
+      "pub_date": "2026-11-28T09:32:00Z"
+    },
+    {
+      "player_name": "Tyler Higbee",
+      "sleeper_id": "3271",
+      "gsis_id": "00-0033110",
+      "position": "TE",
+      "team": "LAR",
+      "headline": "Diagnosed with pulmonary contusion",
+      "description": "Higbee has been diagnosed with a pulmonary contusion that he sustained in the Rams' 26-13 win over the Packers in Week 12, and his status for Week 13 against the Chiefs on Thursday, Dec. 3 won't be known until Wednesday, Adam Grosbard of The Orange County Register reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/tyler-higbee-10854",
+      "pub_date": "2026-11-28T08:48:00Z"
+    },
+    {
+      "player_name": "Davante Adams",
+      "sleeper_id": "2133",
+      "gsis_id": "00-0031381",
+      "position": "WR",
+      "team": "LAR",
+      "headline": "Won't return for Week 13",
+      "description": "The Rams are not expected to open the 21-day practice window for Adams (hamstring) ahead of the team's Week 13 game against the Chiefs, Nate Adkins of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/davante-adams-9455",
+      "pub_date": "2026-11-28T08:40:00Z"
+    },
     {
       "player_name": "Bhayshul Tuten",
       "sleeper_id": "12490",
@@ -12785,28 +12840,6 @@
       "description": "Love (ankle) is progressing well in his recovery and is trending toward being available for Week 1, Josh Weinfuss of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/jeremiyah-love-19235",
       "pub_date": "2026-08-31T01:30:00Z"
-    },
-    {
-      "player_name": "Jaydon Blue",
-      "sleeper_id": "12457",
-      "gsis_id": "00-0040586",
-      "position": "RB",
-      "team": "DAL",
-      "headline": "Cut loose by Cowboys",
-      "description": "Blue is being waived by the Cowboys, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jaydon-blue-18499",
-      "pub_date": "2026-08-30T12:37:00Z"
-    },
-    {
-      "player_name": "Josh Jacobs",
-      "sleeper_id": "5850",
-      "gsis_id": "00-0035700",
-      "position": "RB",
-      "team": "GBP",
-      "headline": "Lands on Commissioner's Exempt List",
-      "description": "The NFL placed Jacobs on the Commissioner's Exempt List on Sunday, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/josh-jacobs-13582",
-      "pub_date": "2026-08-30T11:38:00Z"
     }
   ]
 }
