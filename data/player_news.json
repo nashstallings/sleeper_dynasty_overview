@@ -1,9 +1,64 @@
 {
-  "generated_at": "2026-11-29T11:24:04Z",
+  "generated_at": "2026-11-29T19:51:18Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Malik Washington",
+      "sleeper_id": "11610",
+      "gsis_id": "00-0039880",
+      "position": "WR",
+      "team": "MIA",
+      "headline": "Suffers knee injury in Week 12",
+      "description": "Washington sustained a knee injury during Sunday's game against the Jets. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/malik-washington-17863",
+      "pub_date": "2026-11-29T10:37:00Z"
+    },
+    {
+      "player_name": "Tee Higgins",
+      "sleeper_id": "6801",
+      "gsis_id": "00-0036410",
+      "position": "WR",
+      "team": "CIN",
+      "headline": "Inactive for Sunday's game",
+      "description": "Higgins (hamstring) is inactive for Sunday's game against the Saints. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/tee-higgins-14506",
+      "pub_date": "2026-11-29T08:36:00Z"
+    },
+    {
+      "player_name": "Tee Higgins",
+      "sleeper_id": "6801",
+      "gsis_id": "00-0036410",
+      "position": "WR",
+      "team": "CIN",
+      "headline": "Not spotted during warmps",
+      "description": "Higgins (hamstring) wasn't spotted warming up with the rest of the Bengals offense ahead of Sunday's game against the Saints, Kelsey Conway of ESPN reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/tee-higgins-14506",
+      "pub_date": "2026-11-29T08:21:00Z"
+    },
+    {
+      "player_name": "Josh Jacobs",
+      "sleeper_id": "5850",
+      "gsis_id": "00-0035700",
+      "position": "RB",
+      "team": "GBP",
+      "headline": "'Expected' to return in Week 13",
+      "description": "Jacobs (finger) \"is expected to play\" next Sunday in New Orleans, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/josh-jacobs-13582",
+      "pub_date": "2026-11-29T08:02:00Z"
+    },
+    {
+      "player_name": "Brock Bowers",
+      "sleeper_id": "11604",
+      "gsis_id": "00-0039338",
+      "position": "TE",
+      "team": "LVR",
+      "headline": "Unlikely to play Sunday",
+      "description": "Bowers (ankle/quadriceps) remains listed as questionable but is viewed as \"unlikely\" to play Sunday against the Browns, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/brock-bowers-17693",
+      "pub_date": "2026-11-29T07:59:00Z"
+    },
     {
       "player_name": "Tua Tagovailoa",
       "sleeper_id": "6768",
@@ -12752,39 +12807,6 @@
       "description": "Coach Robert Saleh said Tate (undisclosed) missed Tuesday's practice due to some \"stiffness,\" Jim Wyatt of the Titans' official site reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/carnell-tate-19268",
       "pub_date": "2026-09-01T01:10:00Z"
-    },
-    {
-      "player_name": "Michael Pittman",
-      "sleeper_id": "6819",
-      "gsis_id": "00-0036252",
-      "position": "WR",
-      "team": "PIT",
-      "headline": "Expected to be fine for Week 1",
-      "description": "Pittman (hamstring) is expected to be ready for Week 1 against the Falcons, Brooke Pryor of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/michael-pittman-14378",
-      "pub_date": "2026-08-31T12:17:00Z"
-    },
-    {
-      "player_name": "DK Metcalf",
-      "sleeper_id": "5846",
-      "gsis_id": "00-0035640",
-      "position": "WR",
-      "team": "PIT",
-      "headline": "Expected to be ready for Week 1",
-      "description": "Metcalf (undisclosed) is expected to be ready for Week 1 against the Falcons, Brooke Pryor of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/dk-metcalf-13424",
-      "pub_date": "2026-08-31T12:13:00Z"
-    },
-    {
-      "player_name": "Kenyon Sadiq",
-      "sleeper_id": "13330",
-      "gsis_id": "00-0041032",
-      "position": "TE",
-      "team": "NYJ",
-      "headline": "On track for Week 1",
-      "description": "Coach Aaron Glenn said Monday that Sadiq (hernia) remains on track to play Week 1 against the Titans, Zack Rosenblatt of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/kenyon-sadiq-19279",
-      "pub_date": "2026-08-31T11:57:00Z"
     }
   ]
 }
