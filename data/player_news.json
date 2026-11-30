@@ -1,9 +1,20 @@
 {
-  "generated_at": "2026-11-30T02:23:18Z",
+  "generated_at": "2026-11-30T12:50:46Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Deshaun Watson",
+      "sleeper_id": "4017",
+      "gsis_id": "00-0033537",
+      "position": "QB",
+      "team": "CLE",
+      "headline": "Set for more tests, ACL tear feared",
+      "description": "After sustaining what coach Todd Monken described as a \"significant\" knee injury during the fourth quarter of Sunday night's 16-13 loss to the Raiders, Watson was admitted to University Hospitals as a precaution and is slated to undergo further testing to determine the severity of his injury, Kelsey Russo of the Browns' official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/deshaun-watson-11712",
+      "pub_date": "2026-11-30T04:30:00Z"
+    },
     {
       "player_name": "Malik Washington",
       "sleeper_id": "11610",
@@ -14,6 +25,50 @@
       "description": "Washington sustained a knee injury during Sunday's game against the Jets. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/malik-washington-17863",
       "pub_date": "2026-11-29T10:37:00Z"
+    },
+    {
+      "player_name": "Shedeur Sanders",
+      "sleeper_id": "12524",
+      "gsis_id": "00-0040668",
+      "position": "QB",
+      "team": "CLE",
+      "headline": "Likely to start after Watson's injury",
+      "description": "Sanders didn't complete his only pass in Sunday's 16-13 loss to the Raiders. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/shedeur-sanders-18479",
+      "pub_date": "2026-11-29T09:43:00Z"
+    },
+    {
+      "player_name": "KC Concepcion",
+      "sleeper_id": "13298",
+      "gsis_id": "00-0041547",
+      "position": "WR",
+      "team": "CLE",
+      "headline": "Five catches as Watson goes down",
+      "description": "Concepcion caught five of eight targets for 62 yards in Sunday's 16-13 loss to the Raiders. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/kc-concepcion-19242",
+      "pub_date": "2026-11-29T09:42:00Z"
+    },
+    {
+      "player_name": "Jerry Jeudy",
+      "sleeper_id": "6783",
+      "gsis_id": "00-0036407",
+      "position": "WR",
+      "team": "CLE",
+      "headline": "Scores first TD of 2026 while Boston sits",
+      "description": "Jeudy caught five of eight targets for 70 yards and a touchdown in Sunday's 16-13 loss to the Raiders. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/jerry-jeudy-14458",
+      "pub_date": "2026-11-29T09:41:00Z"
+    },
+    {
+      "player_name": "Harold Fannin Jr.",
+      "sleeper_id": "12506",
+      "gsis_id": "00-0040663",
+      "position": "TE",
+      "team": "CLE",
+      "headline": "Six catches in loss on SNF",
+      "description": "Fannin caught six of seven targets for 52 yards and rushed once for minus-3 yards in Sunday's 16-13 loss to the Raiders. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/harold-fannin-18472",
+      "pub_date": "2026-11-29T09:39:00Z"
     },
     {
       "player_name": "Tee Higgins",
@@ -12774,72 +12829,6 @@
       "description": "McCaffrey (undisclosed) suited up and went through drills at Tuesday's practice, according to Matt Lively of CBS Sports Bay Area. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/christian-mccaffrey-11690",
       "pub_date": "2026-09-01T12:59:00Z"
-    },
-    {
-      "player_name": "Malik Nabers",
-      "sleeper_id": "11632",
-      "gsis_id": "00-0039337",
-      "position": "WR",
-      "team": "NYG",
-      "headline": "Practices Tuesday despite early absence",
-      "description": "Nabers (knee) was not spotted at the portion of Tuesday's practice open to the media, but he later took the field in uniform, according to Connor Hughes of SNY.tv. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/malik-nabers-17704",
-      "pub_date": "2026-09-01T12:50:00Z"
-    },
-    {
-      "player_name": "Tee Higgins",
-      "sleeper_id": "6801",
-      "gsis_id": "00-0036410",
-      "position": "WR",
-      "team": "CIN",
-      "headline": "Dealing with heel injury",
-      "description": "Higgins is tending to a heel contusion, but coach Zac Taylor said Tuesday that it isn't considered to be a major concern ahead of Week 1, Ben Baby of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/tee-higgins-14506",
-      "pub_date": "2026-09-01T10:58:00Z"
-    },
-    {
-      "player_name": "Ja'Marr Chase",
-      "sleeper_id": "7564",
-      "gsis_id": "00-0036900",
-      "position": "WR",
-      "team": "CIN",
-      "headline": "To be limited this week",
-      "description": "Coach Zac Taylor said Tuesday that Chase (knee) will be a limited participant in practice this week, and he \"feels good about\" where the wide receiver stands, Ben Baby of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jamarr-chase-15183",
-      "pub_date": "2026-09-01T10:51:00Z"
-    },
-    {
-      "player_name": "Jonathon Brooks",
-      "sleeper_id": "11583",
-      "gsis_id": "00-0039344",
-      "position": "RB",
-      "team": "CAR",
-      "headline": "Dealing with soreness Tuesday",
-      "description": "Coach Dave Canales said Brooks missed practice Tuesday due to general soreness, Sheena Quick of Fox Sports Radio 1340 reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jonathon-brooks-17747",
-      "pub_date": "2026-09-01T10:27:00Z"
-    },
-    {
-      "player_name": "George Kittle",
-      "sleeper_id": "4217",
-      "gsis_id": "00-0033288",
-      "position": "TE",
-      "team": "SFO",
-      "headline": "Going through team drills",
-      "description": "Kittle (Achilles) participated in practice Monday and plans to do so again Tuesday, David Lombardi of the San Francisco Standard reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/george-kittle-11892",
-      "pub_date": "2026-09-01T09:12:00Z"
-    },
-    {
-      "player_name": "Zay Flowers",
-      "sleeper_id": "9997",
-      "gsis_id": "00-0039064",
-      "position": "WR",
-      "team": "BAL",
-      "headline": "Set to fully practice next week",
-      "description": "Flowers, who is recovering from a lower-body injury, is expected to return to practice in full capacity next week and suit up for the Ravens' Sept. 13 season opener versus the Colts, Matt Zenitz of CBS Sports reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/zay-flowers-16919",
-      "pub_date": "2026-09-01T06:18:00Z"
     }
   ]
 }
