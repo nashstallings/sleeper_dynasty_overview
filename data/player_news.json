@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:51:18Z",
+  "generated_at": "2026-11-30T02:23:18Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
@@ -58,6 +58,61 @@
       "description": "Bowers (ankle/quadriceps) remains listed as questionable but is viewed as \"unlikely\" to play Sunday against the Browns, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/brock-bowers-17693",
       "pub_date": "2026-11-29T07:59:00Z"
+    },
+    {
+      "player_name": "Mac Jones",
+      "sleeper_id": "7527",
+      "gsis_id": "00-0036972",
+      "position": "QB",
+      "team": "SFO",
+      "headline": "Leads comeback in spot start",
+      "description": "Jones completed 18 of 35 passes for 225 yards with two touchdowns and one interception while rushing six times for 18 yards in the 49ers' 20-17 win over the Seahawks on Sunday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/mac-jones-15402",
+      "pub_date": "2026-11-29T06:19:00Z"
+    },
+    {
+      "player_name": "DJ Uiagalelei",
+      "sleeper_id": "12773",
+      "gsis_id": "00-0040464",
+      "position": "QB",
+      "team": "LAC",
+      "headline": "Struggles in first regular-season start",
+      "description": "Uiagalelei completed 15 of 34 passes for 180 yards and an interception in Sunday's 35-10 loss to the Patriots. He also rushed five times for 25 yards and fumbled four times, losing two. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/dj-uiagalelei-18448",
+      "pub_date": "2026-11-29T06:16:00Z"
+    },
+    {
+      "player_name": "Tommy DeVito",
+      "sleeper_id": "11292",
+      "gsis_id": "00-0038476",
+      "position": "QB",
+      "team": "NEP",
+      "headline": "Wins battle of backups",
+      "description": "DeVito completed 17 of 22 passes for 188 yards, two touchdowns and one interception in Sunday's 35-10 win over the Chargers. He added two rushing attempts for 12 yards. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/tommy-devito-16797",
+      "pub_date": "2026-11-29T06:15:00Z"
+    },
+    {
+      "player_name": "Hunter Henry",
+      "sleeper_id": "3214",
+      "gsis_id": "00-0033090",
+      "position": "TE",
+      "team": "NEP",
+      "headline": "Team-high five catches from DeVito",
+      "description": "Henry caught all five of his targets for 38 yards in Sunday's 35-10 win over the Chargers. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/hunter-henry-10735",
+      "pub_date": "2026-11-29T06:14:00Z"
+    },
+    {
+      "player_name": "Josh Johnson",
+      "sleeper_id": "260",
+      "gsis_id": "00-0026300",
+      "position": "QB",
+      "team": "ARI",
+      "headline": "Four turnovers in three quarters",
+      "description": "Johnson was 7-for-16 passing for 66 yards, one touchdown and three interceptions, posted two carries for two yards and lost his only fumble during Sunday's 27-17 loss to the Commanders. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/josh-johnson-5653",
+      "pub_date": "2026-11-29T06:13:00Z"
     },
     {
       "player_name": "Tua Tagovailoa",
@@ -12785,28 +12840,6 @@
       "description": "Flowers, who is recovering from a lower-body injury, is expected to return to practice in full capacity next week and suit up for the Ravens' Sept. 13 season opener versus the Colts, Matt Zenitz of CBS Sports reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/zay-flowers-16919",
       "pub_date": "2026-09-01T06:18:00Z"
-    },
-    {
-      "player_name": "Isiah Pacheco",
-      "sleeper_id": "8205",
-      "gsis_id": "00-0037197",
-      "position": "RB",
-      "team": "DET",
-      "headline": "Moving to injured reserve",
-      "description": "The Lions placed Pacheco (back) on injured reserve Tuesday. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/isiah-pacheco-16104",
-      "pub_date": "2026-09-01T01:29:00Z"
-    },
-    {
-      "player_name": "Carnell Tate",
-      "sleeper_id": "13279",
-      "gsis_id": "00-0041438",
-      "position": "WR",
-      "team": "TEN",
-      "headline": "Working through stiffness",
-      "description": "Coach Robert Saleh said Tate (undisclosed) missed Tuesday's practice due to some \"stiffness,\" Jim Wyatt of the Titans' official site reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/carnell-tate-19268",
-      "pub_date": "2026-09-01T01:10:00Z"
     }
   ]
 }
