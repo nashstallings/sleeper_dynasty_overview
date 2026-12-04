@@ -1,9 +1,64 @@
 {
-  "generated_at": "2026-12-03T01:28:25Z",
+  "generated_at": "2026-12-04T03:49:58Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Jadarian Price",
+      "sleeper_id": "13286",
+      "gsis_id": "00-0041512",
+      "position": "RB",
+      "team": "SEA",
+      "headline": "Limited at Thursday's practice",
+      "description": "Price (knee) was a limited participant in Thursday's practice, John Boyle of the Seahawks' official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/jadarian-price-19299",
+      "pub_date": "2026-12-03T03:50:00Z"
+    },
+    {
+      "player_name": "Jeremiyah Love",
+      "sleeper_id": "13287",
+      "gsis_id": "00-0041027",
+      "position": "RB",
+      "team": "ARI",
+      "headline": "Limited in return to practice",
+      "description": "Love (ankle) was a limited participant in Thursday's practice, Zach Gershman of the Cardinals' official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/jeremiyah-love-19235",
+      "pub_date": "2026-12-03T03:44:00Z"
+    },
+    {
+      "player_name": "Ollie Gordon II",
+      "sleeper_id": "12495",
+      "gsis_id": "00-0040198",
+      "position": "RB",
+      "team": "MIA",
+      "headline": "Upgrades to full practice Thursday",
+      "description": "Gordon (ankle) was a full participant in Thursday's practice, David Furones of the South Florida Sun Sentinel reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/ollie-gordon-18450",
+      "pub_date": "2026-12-03T03:03:00Z"
+    },
+    {
+      "player_name": "Mike Evans",
+      "sleeper_id": "2216",
+      "gsis_id": "00-0031408",
+      "position": "WR",
+      "team": "SFO",
+      "headline": "Misses practice again Thursday",
+      "description": "Evans (Achilles) was listed as a non-participant in Thursday's practice, Eric Branch of the San Francisco Chronicle reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/mike-evans-9253",
+      "pub_date": "2026-12-03T03:01:00Z"
+    },
+    {
+      "player_name": "Brock Purdy",
+      "sleeper_id": "8183",
+      "gsis_id": "00-0037834",
+      "position": "QB",
+      "team": "SFO",
+      "headline": "Limited again Thursday",
+      "description": "Purdy (ankle) was listed as a limited participant in Thursday's practice, Eric Branch of the San Francisco Chronicle reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/brock-purdy-15834",
+      "pub_date": "2026-12-03T02:59:00Z"
+    },
     {
       "player_name": "RJ Harvey",
       "sleeper_id": "12489",
@@ -12730,17 +12785,6 @@
       "description": "Nacua (groin), per head coach Sean McVay, is \"making good progress\" in his recovery, Sarah Barshop of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/puka-nacua-16790",
       "pub_date": "2026-09-05T08:52:00Z"
-    },
-    {
-      "player_name": "Josh Jacobs",
-      "sleeper_id": "5850",
-      "gsis_id": "00-0035700",
-      "position": "RB",
-      "team": "GBP",
-      "headline": "Court date moved up",
-      "description": "Jacobs' next court date has been moved up from Nov. 17 to Sept. 10, Michael Gross of Fox 11 Green Bay reports. Jacobs is expected to be represented by his attorney and won't personally appear at the hearing. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/josh-jacobs-13582",
-      "pub_date": "2026-09-04T11:34:00Z"
     }
   ]
 }
