@@ -1,9 +1,64 @@
 {
-  "generated_at": "2026-12-04T14:13:17Z",
+  "generated_at": "2026-12-04T22:17:09Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Chris Rodriguez Jr.",
+      "sleeper_id": "10219",
+      "gsis_id": "00-0038611",
+      "position": "RB",
+      "team": "JAC",
+      "headline": "Set for lead role again",
+      "description": "Rodriguez is in line for another start with Bhayshul Tuten (ankle) ruled out for Sunday's game at Chicago. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/chris-rodriguez-16933",
+      "pub_date": "2026-12-04T02:02:00Z"
+    },
+    {
+      "player_name": "RJ Harvey",
+      "sleeper_id": "12489",
+      "gsis_id": "00-0040730",
+      "position": "RB",
+      "team": "DEN",
+      "headline": "Practices fully again, questionable for Sunday",
+      "description": "Harvey (knee), who was a full participant in Friday's practice, is listed as questionable for Sunday's game against the Dolphins. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/rj-harvey-18522",
+      "pub_date": "2026-12-04T01:56:00Z"
+    },
+    {
+      "player_name": "Matthew Stafford",
+      "sleeper_id": "421",
+      "gsis_id": "00-0026498",
+      "position": "QB",
+      "team": "LAR",
+      "headline": "Avoids shoulder testing",
+      "description": "Stafford (shoulder) did not undergo any tests or evaluations on his shoulder after Thursday's loss to the Chiefs, Sarah Barshop of ESPN reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/matthew-stafford-5971",
+      "pub_date": "2026-12-04T01:45:00Z"
+    },
+    {
+      "player_name": "Jakobi Meyers",
+      "sleeper_id": "5947",
+      "gsis_id": "00-0034960",
+      "position": "WR",
+      "team": "JAC",
+      "headline": "Cleared to play Sunday",
+      "description": "Meyers (ankle) doesn't carry an injury designation for Sunday's game against the Bears after practicing fully Friday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/jakobi-meyers-13517",
+      "pub_date": "2026-12-04T01:36:00Z"
+    },
+    {
+      "player_name": "Matthew Golden",
+      "sleeper_id": "12501",
+      "gsis_id": "00-0040667",
+      "position": "WR",
+      "team": "GBP",
+      "headline": "Status in question for Sunday",
+      "description": "Golden (ankle) is listed as questionable for Sunday's contest in New Orleans, Wes Hodkiewicz of the Packers' official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/matthew-golden-18500",
+      "pub_date": "2026-12-04T01:31:00Z"
+    },
     {
       "player_name": "Matthew Stafford",
       "sleeper_id": "421",
