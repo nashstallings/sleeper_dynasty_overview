@@ -1,9 +1,64 @@
 {
-  "generated_at": "2026-12-04T03:49:58Z",
+  "generated_at": "2026-12-04T14:13:17Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Matthew Stafford",
+      "sleeper_id": "421",
+      "gsis_id": "00-0026498",
+      "position": "QB",
+      "team": "LAR",
+      "headline": "Appears headed for imaging",
+      "description": "Head coach Sean McVay said following Thursday's loss to the Chiefs that he thinks Stafford (shoulder) \"will get imaging done\" Friday, Adam Grosbard of The Orange County Register reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/matthew-stafford-5971",
+      "pub_date": "2026-12-03T09:05:00Z"
+    },
+    {
+      "player_name": "Travis Kelce",
+      "sleeper_id": "1466",
+      "gsis_id": "00-0030506",
+      "position": "TE",
+      "team": "KCC",
+      "headline": "Modest production on three catches",
+      "description": "Kelce secured three of seven targets for 14 yards in the Chiefs' 17-10 win over the Rams on Thursday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/travis-kelce-8783",
+      "pub_date": "2026-12-03T08:59:00Z"
+    },
+    {
+      "player_name": "Josh Downs",
+      "sleeper_id": "9500",
+      "gsis_id": "00-0038997",
+      "position": "WR",
+      "team": "KCC",
+      "headline": "Season-best performance in win",
+      "description": "Downs secured eight of 10 targets for 86 yards and returned two punts for 23 yards in the Chiefs' 17-10 win over the Rams on Thursday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/josh-downs-16689",
+      "pub_date": "2026-12-03T08:55:00Z"
+    },
+    {
+      "player_name": "Rashee Rice",
+      "sleeper_id": "10229",
+      "gsis_id": "00-0039067",
+      "position": "WR",
+      "team": "KCC",
+      "headline": "Four catches in Week 13 win",
+      "description": "Rice secured four of seven targets for 52 yards in the Chiefs' 17-10 win over the Rams on Thursday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/rashee-rice-16963",
+      "pub_date": "2026-12-03T08:51:00Z"
+    },
+    {
+      "player_name": "Kyren Williams",
+      "sleeper_id": "8150",
+      "gsis_id": "00-0037840",
+      "position": "RB",
+      "team": "LAR",
+      "headline": "Limited to five touches in loss",
+      "description": "Williams rushed four times for 14 yards and brought in one of two targets for one yard in the Rams' 17-10 loss to the Chiefs on Thursday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/kyren-williams-15807",
+      "pub_date": "2026-12-03T08:44:00Z"
+    },
     {
       "player_name": "Jadarian Price",
       "sleeper_id": "13286",
@@ -12752,39 +12807,6 @@
       "description": "Rams head coach Sean McVay said Sunday that Nacua (core) is expected to play Thursday against the 49ers in Melbourne, Australia, Nate Atkins of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/puka-nacua-16790",
       "pub_date": "2026-09-06T02:03:00Z"
-    },
-    {
-      "player_name": "TreVeyon Henderson",
-      "sleeper_id": "12529",
-      "gsis_id": "00-0040734",
-      "position": "RB",
-      "team": "NEP",
-      "headline": "Sitting out Saturday's practice",
-      "description": "Henderson (ankle) was in street clothes ahead of Saturday's practice, Andrew Callahan of the Boston Herald reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/treveyon-henderson-18517",
-      "pub_date": "2026-09-05T11:02:00Z"
-    },
-    {
-      "player_name": "TreVeyon Henderson",
-      "sleeper_id": "12529",
-      "gsis_id": "00-0040734",
-      "position": "RB",
-      "team": "NEP",
-      "headline": "Could practice Saturday",
-      "description": "Henderson (ankle) could return to practice Saturday, Evan Lazar of the Patriots' official site reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/treveyon-henderson-18517",
-      "pub_date": "2026-09-05T10:17:00Z"
-    },
-    {
-      "player_name": "Puka Nacua",
-      "sleeper_id": "9493",
-      "gsis_id": "00-0039075",
-      "position": "WR",
-      "team": "LAR",
-      "headline": "Making progress in recovery",
-      "description": "Nacua (groin), per head coach Sean McVay, is \"making good progress\" in his recovery, Sarah Barshop of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/puka-nacua-16790",
-      "pub_date": "2026-09-05T08:52:00Z"
     }
   ]
 }
