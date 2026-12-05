@@ -1,9 +1,64 @@
 {
-  "generated_at": "2026-12-05T15:04:15Z",
+  "generated_at": "2026-12-05T23:44:37Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Brock Purdy",
+      "sleeper_id": "8183",
+      "gsis_id": "00-0037834",
+      "position": "QB",
+      "team": "SFO",
+      "headline": "Traveling to New York",
+      "description": "Purdy (personal) is flying to join the 49ers ahead of Sunday's game against the Giants, Cam Inman of The San Jose Mercury News reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/brock-purdy-15834",
+      "pub_date": "2026-12-05T12:21:00Z"
+    },
+    {
+      "player_name": "Jadarian Price",
+      "sleeper_id": "13286",
+      "gsis_id": "00-0041512",
+      "position": "RB",
+      "team": "SEA",
+      "headline": "Suffers season-ending ACL tear",
+      "description": "Price tore the ACL in his knee during Thursday's practice and is out for the rest of the season, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/jadarian-price-19299",
+      "pub_date": "2026-12-05T12:06:00Z"
+    },
+    {
+      "player_name": "Harold Fannin Jr.",
+      "sleeper_id": "12506",
+      "gsis_id": "00-0040663",
+      "position": "TE",
+      "team": "CLE",
+      "headline": "Clears concussion protocol",
+      "description": "Fannin has cleared the league's concussion protocol and no longer has an injury designation for Sunday's game against the Bengals. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/harold-fannin-18472",
+      "pub_date": "2026-12-05T10:19:00Z"
+    },
+    {
+      "player_name": "Romeo Doubs",
+      "sleeper_id": "8121",
+      "gsis_id": "00-0037816",
+      "position": "WR",
+      "team": "NEP",
+      "headline": "Officially activated from IR",
+      "description": "The Patriots activated Doubs (shoulder) from injured reserve Saturday, Mike Reiss of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/romeo-doubs-16027",
+      "pub_date": "2026-12-05T01:43:00Z"
+    },
+    {
+      "player_name": "RJ Harvey",
+      "sleeper_id": "12489",
+      "gsis_id": "00-0040730",
+      "position": "RB",
+      "team": "DEN",
+      "headline": "Activated from injured reserve",
+      "description": "The Broncos activated Harvey (knee) from injured reserve Saturday, Mike Klis of 9News Denver reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/rj-harvey-18522",
+      "pub_date": "2026-12-05T01:33:00Z"
+    },
     {
       "player_name": "Jeremiyah Love",
       "sleeper_id": "13287",
