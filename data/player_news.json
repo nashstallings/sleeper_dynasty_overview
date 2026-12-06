@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:44:37Z",
+  "generated_at": "2026-12-06T05:28:02Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
@@ -36,6 +36,17 @@
       "description": "Fannin has cleared the league's concussion protocol and no longer has an injury designation for Sunday's game against the Bengals. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/harold-fannin-18472",
       "pub_date": "2026-12-05T10:19:00Z"
+    },
+    {
+      "player_name": "Brock Purdy",
+      "sleeper_id": "8183",
+      "gsis_id": "00-0037834",
+      "position": "QB",
+      "team": "SFO",
+      "headline": "Joins team in New Jersey, playing Sunday",
+      "description": "Purdy (personal) has joined the 49ers in New Jersey and will play in Sunday's game against the Giants, per Dianna Russini of BetUS TV. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/brock-purdy-15834",
+      "pub_date": "2026-12-05T04:13:00Z"
     },
     {
       "player_name": "Romeo Doubs",
@@ -12840,72 +12851,6 @@
       "description": "Penix (knee) won't start the season opener Sunday in Pittsburgh, after the Falcons named Tua Tagovailoa their top quarterback heading into Week 1, Will McFadden and Tori McElhaney of the team's official site reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/michael-penix-17700",
       "pub_date": "2026-09-07T06:36:00Z"
-    },
-    {
-      "player_name": "Tua Tagovailoa",
-      "sleeper_id": "6768",
-      "gsis_id": "00-0036212",
-      "position": "QB",
-      "team": "ATL",
-      "headline": "Will start Week 1",
-      "description": "The Falcons will have Tagovailoa start at quarterback in Sunday's season opener against the Steelers, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/tua-tagovailoa-14465",
-      "pub_date": "2026-09-07T05:23:00Z"
-    },
-    {
-      "player_name": "Darius Slayton",
-      "sleeper_id": "6149",
-      "gsis_id": "00-0035535",
-      "position": "WR",
-      "team": "NYG",
-      "headline": "Cut loose by Giants",
-      "description": "The Giants released Slayton on Monday, Matt Zenitz of CBS Sports reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/darius-slayton-13522",
-      "pub_date": "2026-09-07T02:13:00Z"
-    },
-    {
-      "player_name": "Zach Charbonnet",
-      "sleeper_id": "9753",
-      "gsis_id": "00-0039165",
-      "position": "RB",
-      "team": "SEA",
-      "headline": "Progressing in rehab",
-      "description": "Coach Mike Macdonald said Monday that Charbonnet (knee) looks \"awesome\" in his rehab from a torn ACL, Gregg Bell of The Tacoma News Tribune reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/zach-charbonnet-16897",
-      "pub_date": "2026-09-07T01:53:00Z"
-    },
-    {
-      "player_name": "Jeremiyah Love",
-      "sleeper_id": "13287",
-      "gsis_id": "00-0041027",
-      "position": "RB",
-      "team": "ARI",
-      "headline": "Optimism for Week 1",
-      "description": "Coach Mike LaFleur said he's \"optimistic\" Love (ankle) will be able to play Sunday against the Chargers, Darren Urban of the Cardinals' official site reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jeremiyah-love-19235",
-      "pub_date": "2026-09-07T01:34:00Z"
-    },
-    {
-      "player_name": "TreVeyon Henderson",
-      "sleeper_id": "12529",
-      "gsis_id": "00-0040734",
-      "position": "RB",
-      "team": "NEP",
-      "headline": "Remains out of practice Monday",
-      "description": "Henderson (ankle) remained sidelined at Monday's practice, Mike Kadlick of Sports Illustrated reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/treveyon-henderson-18517",
-      "pub_date": "2026-09-07T01:26:00Z"
-    },
-    {
-      "player_name": "Keaton Mitchell",
-      "sleeper_id": "9511",
-      "gsis_id": "00-0038454",
-      "position": "RB",
-      "team": "LAC",
-      "headline": "Returns to practice Monday",
-      "description": "Mitchell (undisclosed) returned to practice Monday, Kris Rhim of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/keaton-mitchell-16810",
-      "pub_date": "2026-09-07T01:14:00Z"
     }
   ]
 }
