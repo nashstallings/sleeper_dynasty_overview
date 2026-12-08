@@ -1,9 +1,31 @@
 {
-  "generated_at": "2026-12-08T06:57:46Z",
+  "generated_at": "2026-12-08T21:05:08Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Omar Cooper Jr.",
+      "sleeper_id": "13276",
+      "gsis_id": "00-0041511",
+      "position": "WR",
+      "team": "NYJ",
+      "headline": "Returning to practice Tuesday",
+      "description": "Jets head coach Aaron Glenn said that Cooper (ankle/groin) will practice Tuesday, Zack Rosenblatt of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/omar-cooper-19314",
+      "pub_date": "2026-12-08T09:33:00Z"
+    },
+    {
+      "player_name": "Isiah Pacheco",
+      "sleeper_id": "8205",
+      "gsis_id": "00-0037197",
+      "position": "RB",
+      "team": "DET",
+      "headline": "Could return in Week 14",
+      "description": "Lions head coach Dan Campbell said Tuesday that Pacheco (back) is \"in line to be activated\" from injured reserve if Jahmyr Gibbs (ankle) can't play Sunday versus the Titans, Dave Birkett of the Detroit Free Press reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/isiah-pacheco-16104",
+      "pub_date": "2026-12-08T05:38:00Z"
+    },
     {
       "player_name": "Jahmyr Gibbs",
       "sleeper_id": "9221",
@@ -12653,138 +12675,6 @@
       "description": "Pierce (heel) was a limited participant at Thursday's practice. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/alec-pierce-16022",
       "pub_date": "2026-09-10T01:08:00Z"
-    },
-    {
-      "player_name": "Jonathon Brooks",
-      "sleeper_id": "11583",
-      "gsis_id": "00-0039344",
-      "position": "RB",
-      "team": "CAR",
-      "headline": "Practicing in pads Wednesday",
-      "description": "Brooks (general soreness) is in uniform and pads at Wednesday's practice, Mike Kaye of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jonathon-brooks-17747",
-      "pub_date": "2026-09-09T10:59:00Z"
-    },
-    {
-      "player_name": "Ashton Jeanty",
-      "sleeper_id": "12527",
-      "gsis_id": "00-0040122",
-      "position": "RB",
-      "team": "LVR",
-      "headline": "Will practice Wednesday",
-      "description": "Coach Klint Kubiak said Jeanty (ankle) will practice Wednesday, Ryan McFadden of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/ashton-jeanty-18487",
-      "pub_date": "2026-09-09T10:57:00Z"
-    },
-    {
-      "player_name": "Malik Nabers",
-      "sleeper_id": "11632",
-      "gsis_id": "00-0039337",
-      "position": "WR",
-      "team": "NYG",
-      "headline": "Going through drills Wednesday",
-      "description": "Nabers (knee) participated in drills at Wednesday's practice, Connor Hughes of SNY.tv reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/malik-nabers-17704",
-      "pub_date": "2026-09-09T10:51:00Z"
-    },
-    {
-      "player_name": "Tucker Kraft",
-      "sleeper_id": "9484",
-      "gsis_id": "00-0038996",
-      "position": "TE",
-      "team": "GBP",
-      "headline": "In full pads Wednesday",
-      "description": "Kraft (knee) is in full pads at Wednesday's practice, Matt Schneidman of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/tucker-kraft-16649",
-      "pub_date": "2026-09-09T10:48:00Z"
-    },
-    {
-      "player_name": "Zay Flowers",
-      "sleeper_id": "9997",
-      "gsis_id": "00-0039064",
-      "position": "WR",
-      "team": "BAL",
-      "headline": "Works off to side Wednesday",
-      "description": "Flowers (lower body) was working off to the side with a trainer during Wednesday's practice, Brian Wacker of The Baltimore Sun reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/zay-flowers-16919",
-      "pub_date": "2026-09-09T10:15:00Z"
-    },
-    {
-      "player_name": "Romeo Doubs",
-      "sleeper_id": "8121",
-      "gsis_id": "00-0037816",
-      "position": "WR",
-      "team": "NEP",
-      "headline": "Forgettable team debut in loss",
-      "description": "Doubs failed to bring in any of his three targets during the Patriots' 13-10 loss to the Seahawks on Wednesday. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/romeo-doubs-16027",
-      "pub_date": "2026-09-09T09:40:00Z"
-    },
-    {
-      "player_name": "George Kittle",
-      "sleeper_id": "4217",
-      "gsis_id": "00-0033288",
-      "position": "TE",
-      "team": "SFO",
-      "headline": "In clear to play Week 1",
-      "description": "Kittle (Achilles) isn't listed on the 49ers' injury report ahead of Thursday's contest against the Rams, Matt Maiocco of NBC Sports Bay Area reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/george-kittle-11892",
-      "pub_date": "2026-09-09T09:34:00Z"
-    },
-    {
-      "player_name": "Rhamondre Stevenson",
-      "sleeper_id": "7611",
-      "gsis_id": "00-0036875",
-      "position": "RB",
-      "team": "NEP",
-      "headline": "Heavy volume in Week 1 loss",
-      "description": "Stevenson rushed 18 times for 51 yards and brought in five of six targets for 44 yards in the Patriots' 13-10 loss to the Seahawks on Wednesday. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/rhamondre-stevenson-15372",
-      "pub_date": "2026-09-09T09:33:00Z"
-    },
-    {
-      "player_name": "Jadarian Price",
-      "sleeper_id": "13286",
-      "gsis_id": "00-0041512",
-      "position": "RB",
-      "team": "SEA",
-      "headline": "Efficient in Week 1 win",
-      "description": "Price rushed 10 times for 52 yards and brought in both targets for six yards in the Seahawks' 13-10 win over the Patriots on Wednesday. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jadarian-price-19299",
-      "pub_date": "2026-09-09T09:11:00Z"
-    },
-    {
-      "player_name": "Drew Lock",
-      "sleeper_id": "5854",
-      "gsis_id": "00-0035704",
-      "position": "QB",
-      "team": "SEA",
-      "headline": "Delivers in emergency duty",
-      "description": "Lock took over for Sam Darnold (hip) with 7:29 remaining in the first quarter of Wednesday's 13-10 win over the Patriots and completed 16 of 22 passes for 187 yards with one touchdown and no interceptions while adding two rushes for 13 yards. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/drew-lock-13736",
-      "pub_date": "2026-09-09T09:01:00Z"
-    },
-    {
-      "player_name": "A.J. Brown",
-      "sleeper_id": "5859",
-      "gsis_id": "00-0035676",
-      "position": "WR",
-      "team": "NEP",
-      "headline": "Will not return Wednesday",
-      "description": "Brown (ankle) has been ruled out for the remainder of Wednesday's contest versus Seattle. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/aj-brown-13432",
-      "pub_date": "2026-09-09T07:41:00Z"
-    },
-    {
-      "player_name": "A.J. Brown",
-      "sleeper_id": "5859",
-      "gsis_id": "00-0035676",
-      "position": "WR",
-      "team": "NEP",
-      "headline": "Questionable to return Wednesday",
-      "description": "Brown (ankle) is questionable to return Wednesday against the Seahawks, Mike Garafolo of NFL Network reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/aj-brown-13432",
-      "pub_date": "2026-09-09T07:12:00Z"
     }
   ]
 }
