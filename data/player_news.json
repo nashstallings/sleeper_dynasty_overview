@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:37:10Z",
+  "generated_at": "2026-12-11T08:49:03Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
@@ -14,6 +14,61 @@
       "description": "Godwin (shoulder) returned to practice Thursday, according to PewterReport.com. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/chris-godwin-11718",
       "pub_date": "2026-12-10T09:21:00Z"
+    },
+    {
+      "player_name": "Tommy DeVito",
+      "sleeper_id": "11292",
+      "gsis_id": "00-0038476",
+      "position": "QB",
+      "team": "NEP",
+      "headline": "Ragged night in Week 14 loss",
+      "description": "DeVito completed 16 of 33 passes for 163 yards with no touchdowns and two interceptions and rushed three times for three yards in the Patriots' 10-9 loss to the Vikings on Thursday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/tommy-devito-16797",
+      "pub_date": "2026-12-10T09:21:00Z"
+    },
+    {
+      "player_name": "T.J. Hockenson",
+      "sleeper_id": "5844",
+      "gsis_id": "00-0035229",
+      "position": "TE",
+      "team": "MIN",
+      "headline": "Contributes five catches in win",
+      "description": "Hockenson brought in five of eight targets for 48 yards in the Vikings' 10-9 win over the Patriots on Thursday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/tj-hockenson-13610",
+      "pub_date": "2026-12-10T09:10:00Z"
+    },
+    {
+      "player_name": "Romeo Doubs",
+      "sleeper_id": "8121",
+      "gsis_id": "00-0037816",
+      "position": "WR",
+      "team": "NEP",
+      "headline": "Leads pass catchers in loss",
+      "description": "Doubs brought in four of seven targets for 54 yards in the Patriots' 10-9 loss to the Vikings on Thursday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/romeo-doubs-16027",
+      "pub_date": "2026-12-10T09:02:00Z"
+    },
+    {
+      "player_name": "Jordan Addison",
+      "sleeper_id": "9756",
+      "gsis_id": "00-0038994",
+      "position": "WR",
+      "team": "MIN",
+      "headline": "Production boost in win",
+      "description": "Addison brought in four of five targets for 60 yards and rushed once for no gain in the Vikings' 10-9 win over the Patriots on Thursday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/jordan-addison-16895",
+      "pub_date": "2026-12-10T08:56:00Z"
+    },
+    {
+      "player_name": "Kirk Cousins",
+      "sleeper_id": "1166",
+      "gsis_id": "00-0029604",
+      "position": "QB",
+      "team": "MIN",
+      "headline": "Navigates three turnovers in win",
+      "description": "Cousins completed 24 of 38 passes for 266 yards with no touchdowns and two interceptions and rushed twice for minus-1 yard in the Vikings' 10-9 win over the Patriots on Thursday. He also lost a fumble. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/kirk-cousins-8057",
+      "pub_date": "2026-12-10T08:51:00Z"
     },
     {
       "player_name": "Denzel Boston",
@@ -12356,83 +12411,6 @@
       "description": "The Cowboys placed Davis (hip) on injured reserve Saturday, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/malik-davis-15828",
       "pub_date": "2026-09-12T11:20:00Z"
-    },
-    {
-      "player_name": "Michael Mayer",
-      "sleeper_id": "9482",
-      "gsis_id": "00-0039066",
-      "position": "TE",
-      "team": "LVR",
-      "headline": "Gets three-year extension with Las Vegas",
-      "description": "Mayer signed a three-year, $45 million contract extension with the Raiders on Saturday, Ian Rapoport of NFL.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/michael-mayer-16666",
-      "pub_date": "2026-09-12T08:00:00Z"
-    },
-    {
-      "player_name": "Tucker Kraft",
-      "sleeper_id": "9484",
-      "gsis_id": "00-0038996",
-      "position": "TE",
-      "team": "GBP",
-      "headline": "Agrees to four-year extension",
-      "description": "Kraft and the Packers reached an agreement on a four-year, $75 million contract extension worth up to $92 million Saturday, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/tucker-kraft-16649",
-      "pub_date": "2026-09-12T07:52:00Z"
-    },
-    {
-      "player_name": "Amon-Ra St. Brown",
-      "sleeper_id": "7547",
-      "gsis_id": "00-0036963",
-      "position": "WR",
-      "team": "DET",
-      "headline": "Contract restructured by Detroit",
-      "description": "The Lions and St. Brown agreed to a restructured contract Saturday, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/amon-ra-st-brown-15332",
-      "pub_date": "2026-09-12T07:09:00Z"
-    },
-    {
-      "player_name": "Parker Washington",
-      "sleeper_id": "9487",
-      "gsis_id": "00-0038606",
-      "position": "WR",
-      "team": "JAC",
-      "headline": "Unlikely to sign extension soon",
-      "description": "Washington is unlikely to agree to a contract extension with Jacksonville before the start of the season, Cameron Wolfe of NFL Network reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/parker-washington-16690",
-      "pub_date": "2026-09-12T04:54:00Z"
-    },
-    {
-      "player_name": "Lamar Jackson",
-      "sleeper_id": "4881",
-      "gsis_id": "00-0034796",
-      "position": "QB",
-      "team": "BAL",
-      "headline": "Contract extension talks on hold",
-      "description": "Jackson and the Ravens aren't expected to agree on a contract extension before 2027, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/lamar-jackson-12561",
-      "pub_date": "2026-09-12T04:44:00Z"
-    },
-    {
-      "player_name": "C.J. Stroud",
-      "sleeper_id": "9758",
-      "gsis_id": "00-0039163",
-      "position": "QB",
-      "team": "HOU",
-      "headline": "Extension talks paused",
-      "description": "Stroud and the Texans will wait until after the 2026 season to work out a long-term contract extension, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/cj-stroud-16886",
-      "pub_date": "2026-09-12T01:31:00Z"
-    },
-    {
-      "player_name": "Cooper Rush",
-      "sleeper_id": "4574",
-      "gsis_id": "00-0033662",
-      "position": "QB",
-      "team": "ATL",
-      "headline": "Will start Week 1 despite back spasms",
-      "description": "Rush (back) experienced back spasms Saturday but still will start Sunday's game at Pittsburgh, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/cooper-rush-11841",
-      "pub_date": "2026-09-12T01:09:00Z"
     }
   ]
 }
