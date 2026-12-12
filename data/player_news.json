@@ -1,9 +1,64 @@
 {
-  "generated_at": "2026-12-11T08:49:03Z",
+  "generated_at": "2026-12-12T02:04:27Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Sione Vaki",
+      "sleeper_id": "11729",
+      "gsis_id": "00-0039364",
+      "position": "RB",
+      "team": "DET",
+      "headline": "Could be No. 1 RB in Week 14",
+      "description": "Vaki has a chance to be the Lions' lead running back Sunday against the Titans with position mates Jahmyr Gibbs (ankle) and Isiah Pacheco (back, IR) listed as questionable for that contest, Tim Twentyman of the team's official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/sione-vaki-17760",
+      "pub_date": "2026-12-11T03:15:00Z"
+    },
+    {
+      "player_name": "Kyren Williams",
+      "sleeper_id": "8150",
+      "gsis_id": "00-0037840",
+      "position": "RB",
+      "team": "LAR",
+      "headline": "Practices fully Friday",
+      "description": "Williams (toe) was a full participant in Friday's practice and doesn't have an injury designation for Sunday's game against the 49ers, Sarah Barshop of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/kyren-williams-15807",
+      "pub_date": "2026-12-11T02:26:00Z"
+    },
+    {
+      "player_name": "Deebo Samuel Sr.",
+      "sleeper_id": "5872",
+      "gsis_id": "00-0035719",
+      "position": "WR",
+      "team": "SFO",
+      "headline": "Questionable for Week 14",
+      "description": "Samuel (shoulder) is listed as questionable for Sunday's contest against the Rams, Nick Wagoner of ESPN reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/deebo-samuel-13429",
+      "pub_date": "2026-12-11T02:07:00Z"
+    },
+    {
+      "player_name": "Mike Evans",
+      "sleeper_id": "2216",
+      "gsis_id": "00-0031408",
+      "position": "WR",
+      "team": "SFO",
+      "headline": "Listed as questionable",
+      "description": "Evans (Achilles) is listed as questionable for Sunday's game versus the Rams, Nick Wagoner of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/mike-evans-9253",
+      "pub_date": "2026-12-11T02:03:00Z"
+    },
+    {
+      "player_name": "Jaxson Dart",
+      "sleeper_id": "12508",
+      "gsis_id": "00-0040691",
+      "position": "QB",
+      "team": "NYG",
+      "headline": "Unlikely to return for playoffs",
+      "description": "Giants coach John Harbaugh said Friday that it would \"be a stretch\" for Dart (knee) to return for the playoffs, Dan Duggan of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/jaxson-dart-18574",
+      "pub_date": "2026-12-11T02:03:00Z"
+    },
     {
       "player_name": "Chris Godwin Jr.",
       "sleeper_id": "4037",
@@ -12389,28 +12444,6 @@
       "description": "Hubbard carried the ball 10 times for 49 yards and a touchdown and caught all three of his targets for 38 yards and another score in Sunday's 59-37 loss to the Bears. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/chuba-hubbard-15242",
       "pub_date": "2026-09-13T03:17:00Z"
-    },
-    {
-      "player_name": "Patrick Mahomes",
-      "sleeper_id": "4046",
-      "gsis_id": "00-0033873",
-      "position": "QB",
-      "team": "KCC",
-      "headline": "Fades injury tag Week 1",
-      "description": "Mahomes (knee) does not have an injury designation for Monday's game against the Broncos. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/patrick-mahomes-11839",
-      "pub_date": "2026-09-12T12:46:00Z"
-    },
-    {
-      "player_name": "Malik Davis",
-      "sleeper_id": "8800",
-      "gsis_id": "00-0037563",
-      "position": "RB",
-      "team": "DAL",
-      "headline": "Done for 2026 after hip surgery",
-      "description": "The Cowboys placed Davis (hip) on injured reserve Saturday, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/malik-davis-15828",
-      "pub_date": "2026-09-12T11:20:00Z"
     }
   ]
 }
