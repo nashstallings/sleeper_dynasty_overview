@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:27:42.364546+00:00",
+  "generated_at": "2026-12-14T02:50:20.918196+00:00",
   "source": "DynastyProcess",
   "source_url": "https://github.com/dynastyprocess/data",
   "players": {
@@ -4230,49 +4230,13 @@
       "value_1qb": 1725,
       "value_2qb": 2034
     },
-    "2026 5th": {
-      "value_1qb": 6,
-      "value_2qb": 9
-    },
-    "2027 3rd": {
-      "value_1qb": 48,
-      "value_2qb": 66
-    },
-    "2026 1st": {
-      "value_1qb": 2809,
-      "value_2qb": 3282
-    },
-    "2028 3rd": {
-      "value_1qb": 38,
-      "value_2qb": 53
-    },
-    "2027 2nd": {
-      "value_1qb": 259,
-      "value_2qb": 332
-    },
-    "2026 4th": {
-      "value_1qb": 15,
-      "value_2qb": 22
-    },
-    "2027 5th": {
-      "value_1qb": 6,
-      "value_2qb": 8
-    },
-    "2028 2nd": {
-      "value_1qb": 207,
-      "value_2qb": 266
-    },
-    "2027 1st": {
-      "value_1qb": 2156,
-      "value_2qb": 2542
-    },
     "2026 3rd": {
       "value_1qb": 55,
       "value_2qb": 75
     },
-    "2028 5th": {
-      "value_1qb": 5,
-      "value_2qb": 7
+    "2027 1st": {
+      "value_1qb": 2156,
+      "value_2qb": 2542
     },
     "2027 4th": {
       "value_1qb": 13,
@@ -4281,6 +4245,42 @@
     "2026 2nd": {
       "value_1qb": 316,
       "value_2qb": 401
+    },
+    "2028 3rd": {
+      "value_1qb": 38,
+      "value_2qb": 53
+    },
+    "2026 5th": {
+      "value_1qb": 6,
+      "value_2qb": 9
+    },
+    "2027 3rd": {
+      "value_1qb": 48,
+      "value_2qb": 66
+    },
+    "2028 2nd": {
+      "value_1qb": 207,
+      "value_2qb": 266
+    },
+    "2027 2nd": {
+      "value_1qb": 259,
+      "value_2qb": 332
+    },
+    "2028 5th": {
+      "value_1qb": 5,
+      "value_2qb": 7
+    },
+    "2026 1st": {
+      "value_1qb": 2809,
+      "value_2qb": 3282
+    },
+    "2027 5th": {
+      "value_1qb": 6,
+      "value_2qb": 8
+    },
+    "2026 4th": {
+      "value_1qb": 15,
+      "value_2qb": 22
     },
     "2028 4th": {
       "value_1qb": 11,
