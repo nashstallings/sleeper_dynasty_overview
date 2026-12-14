@@ -1,9 +1,64 @@
 {
-  "generated_at": "2026-12-14T00:26:38Z",
+  "generated_at": "2026-12-14T18:22:12Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Tucker Kraft",
+      "sleeper_id": "9484",
+      "gsis_id": "00-0038996",
+      "position": "TE",
+      "team": "GBP",
+      "headline": "MCL tear likely requires procedure",
+      "description": "Kraft suffered a significant MCL tear during Sunday's 40-37 loss to the Bills that will likely require surgery, according to Ian Rapoport of NFL Network. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/tucker-kraft-16649",
+      "pub_date": "2026-12-14T10:13:00Z"
+    },
+    {
+      "player_name": "Caleb Douglas",
+      "sleeper_id": "13296",
+      "gsis_id": "00-0041523",
+      "position": "WR",
+      "team": "MIA",
+      "headline": "Deemed day-to-day heading into Week 15",
+      "description": "Head coach Jeff Hafley said Monday that Douglas (quadriceps) is day-to-day after exiting Sunday's 29-23 loss to the Bears, David Furones of the South Florida Sun Sentinel reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/caleb-douglas-19343",
+      "pub_date": "2026-12-14T09:19:00Z"
+    },
+    {
+      "player_name": "Jake Ferguson",
+      "sleeper_id": "8110",
+      "gsis_id": "00-0038041",
+      "position": "TE",
+      "team": "DAL",
+      "headline": "Involved in practice Monday",
+      "description": "Ferguson (knee/ankle) appeared to be taking part in light work during the Cowboys' bonus practice Monday coming out of a Week 14 bye, Todd Archer of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/jake-ferguson-15947",
+      "pub_date": "2026-12-14T09:12:00Z"
+    },
+    {
+      "player_name": "Chris Godwin Jr.",
+      "sleeper_id": "4037",
+      "gsis_id": "00-0033921",
+      "position": "WR",
+      "team": "TBB",
+      "headline": "Should be back for Week 15",
+      "description": "Head coach Todd Bowles said that Godwin (shoulder) was \"close\" to playing in Sunday's 33-32 win over the Ravens, and the wideout is expected to be ready to return to action Week 15 versus the Saints, Scott Smith of the Buccaneers' official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/chris-godwin-11718",
+      "pub_date": "2026-12-14T08:16:00Z"
+    },
+    {
+      "player_name": "Matthew Stafford",
+      "sleeper_id": "421",
+      "gsis_id": "00-0026498",
+      "position": "QB",
+      "team": "LAR",
+      "headline": "Could require surgery on elbow",
+      "description": "Stafford acknowledged the possibility of eventually requiring surgery to address the UCL sprain in his right elbow, but he's expected to continue playing through the injury unless it dramatically worsens, Nate Atkins of The Athletic reports. \"I'm not going to play the hypothetical with you,\" Stafford said, when asked about needing surgery. \"Anything, I guess, is possible. I'm not really sure. I'm not really thinking about it, to be honest with you.\" Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/matthew-stafford-5971",
+      "pub_date": "2026-12-14T07:19:00Z"
+    },
     {
       "player_name": "Geno Smith",
       "sleeper_id": "1373",
@@ -12114,50 +12169,6 @@
       "description": "Flowers (hamstring) was listed as a non-participant for Wednesday's practice. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/zay-flowers-16919",
       "pub_date": "2026-09-16T02:05:00Z"
-    },
-    {
-      "player_name": "Dylan Sampson",
-      "sleeper_id": "12469",
-      "gsis_id": "00-0040162",
-      "position": "RB",
-      "team": "CLE",
-      "headline": "Lands on injured reserve",
-      "description": "Sampson (knee) was placed on injured reserve Tuesday. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/dylan-sampson-18467",
-      "pub_date": "2026-09-15T12:33:00Z"
-    },
-    {
-      "player_name": "Omar Cooper Jr.",
-      "sleeper_id": "13276",
-      "gsis_id": "00-0041511",
-      "position": "WR",
-      "team": "NYJ",
-      "headline": "Considered week-to-week",
-      "description": "Cooper (ankle) is \"week-to-week,\" and the hope is he returns \"within the next four weeks,\" Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/omar-cooper-19314",
-      "pub_date": "2026-09-15T07:13:00Z"
-    },
-    {
-      "player_name": "Sam Darnold",
-      "sleeper_id": "4943",
-      "gsis_id": "00-0034869",
-      "position": "QB",
-      "team": "SEA",
-      "headline": "Could have four-week timeline",
-      "description": "Darnold (glute) is \"looking at about a four-week return to play\" but could return \"a little bit sooner than that,\" Mike Garafolo of NFL Network reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/sam-darnold-12490",
-      "pub_date": "2026-09-15T06:49:00Z"
-    },
-    {
-      "player_name": "Ja'Kobi Lane",
-      "sleeper_id": "13293",
-      "gsis_id": "00-0040870",
-      "position": "WR",
-      "team": "BAL",
-      "headline": "Expected to undergo wrist surgery",
-      "description": "Lane (wrist) is expected to undergo surgery in the coming days, potentially as soon as Wednesday, Matt Zenitz of CBS Sports reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jakobi-lane-19230",
-      "pub_date": "2026-09-15T02:33:00Z"
     }
   ]
 }
