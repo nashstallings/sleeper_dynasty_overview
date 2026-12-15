@@ -1,9 +1,20 @@
 {
-  "generated_at": "2026-12-14T18:22:12Z",
+  "generated_at": "2026-12-15T15:12:54Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Jahmyr Gibbs",
+      "sleeper_id": "9221",
+      "gsis_id": "00-0039139",
+      "position": "RB",
+      "team": "DET",
+      "headline": "Still targeting Week 15 return",
+      "description": "Lions head coach Dan Campbell said Tuesday that the \"early plan\" is for Gibbs (ankle) \"to be back this week,\" Justin Rogers of DetroitFootball.net reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/jahmyr-gibbs-16808",
+      "pub_date": "2026-12-15T06:21:00Z"
+    },
     {
       "player_name": "Tucker Kraft",
       "sleeper_id": "9484",
@@ -16,6 +27,39 @@
       "pub_date": "2026-12-14T10:13:00Z"
     },
     {
+      "player_name": "Rico Dowdle",
+      "sleeper_id": "7021",
+      "gsis_id": "00-0036139",
+      "position": "RB",
+      "team": "PIT",
+      "headline": "Nets 15 scrimmage yards in loss",
+      "description": "Dowdle rushed six times for eight yards and brought in all three targets for seven yards in the Steelers' 27-9 loss to the Jaguars on Monday night. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/rico-dowdle-14657",
+      "pub_date": "2026-12-14T09:28:00Z"
+    },
+    {
+      "player_name": "Mason Rudolph",
+      "sleeper_id": "4972",
+      "gsis_id": "00-0034771",
+      "position": "QB",
+      "team": "PIT",
+      "headline": "Serviceable numbers in loss",
+      "description": "Rudolph completed 19 of 30 passes for 231 yards with no touchdowns and one interception and rushed twice for six yards in the Steelers' 27-9 loss to the Jaguars on Monday night. He also committed a fumble that remained with Pittsburgh. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/mason-rudolph-12629",
+      "pub_date": "2026-12-14T09:23:00Z"
+    },
+    {
+      "player_name": "Trevor Lawrence",
+      "sleeper_id": "7523",
+      "gsis_id": "00-0036971",
+      "position": "QB",
+      "team": "JAC",
+      "headline": "Enters concussion protocol",
+      "description": "The Jaguars announced following Monday's 27-9 win over Pittsburgh that Lawrence is in concussion protocol, John Shipley of SI.com reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/trevor-lawrence-15357",
+      "pub_date": "2026-12-14T09:22:00Z"
+    },
+    {
       "player_name": "Caleb Douglas",
       "sleeper_id": "13296",
       "gsis_id": "00-0041523",
@@ -24,6 +68,17 @@
       "headline": "Deemed day-to-day heading into Week 15",
       "description": "Head coach Jeff Hafley said Monday that Douglas (quadriceps) is day-to-day after exiting Sunday's 29-23 loss to the Bears, David Furones of the South Florida Sun Sentinel reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/caleb-douglas-19343",
+      "pub_date": "2026-12-14T09:19:00Z"
+    },
+    {
+      "player_name": "J.K. Dobbins",
+      "sleeper_id": "6806",
+      "gsis_id": "00-0036158",
+      "position": "RB",
+      "team": "DEN",
+      "headline": "Auspicious Jags debut Monday night",
+      "description": "Dobbins rushed nine times for 47 yards and a touchdown in the Jaguars' 27-9 win over the Steelers on Monday night. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/jk-dobbins-14418",
       "pub_date": "2026-12-14T09:19:00Z"
     },
     {
@@ -12059,116 +12114,6 @@
       "description": "McConkey (rib) is working off to the side with a trainer at Thursday's practice, Kris Rhim of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/ladd-mcconkey-17724",
       "pub_date": "2026-09-17T01:15:00Z"
-    },
-    {
-      "player_name": "Joe Burrow",
-      "sleeper_id": "6770",
-      "gsis_id": "00-0036442",
-      "position": "QB",
-      "team": "CIN",
-      "headline": "May be dealing with injury",
-      "description": "Burrow wasn't involved in the team stretch and didn't make any throws of substance during Wednesday's practice, Kelsey Conway of The Cincinnati Enquirer reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/joe-burrow-14442",
-      "pub_date": "2026-09-16T11:24:00Z"
-    },
-    {
-      "player_name": "Jalen Coker",
-      "sleeper_id": "11646",
-      "gsis_id": "00-0039491",
-      "position": "WR",
-      "team": "CAR",
-      "headline": "Working on side Wednesday",
-      "description": "Coker (ankle) is suited up but working with trainers on a side field at Wednesday's practice, Mike Kaye of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jalen-coker-17976",
-      "pub_date": "2026-09-16T11:03:00Z"
-    },
-    {
-      "player_name": "Brock Bowers",
-      "sleeper_id": "11604",
-      "gsis_id": "00-0039338",
-      "position": "TE",
-      "team": "LVR",
-      "headline": "No practice Wednesday",
-      "description": "Head coach Klint Kubiak said that Bowers (knee) won't practice Wednesday but hopes the tight end will be able to Thursday and/or Friday, Sam Warren of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/brock-bowers-17693",
-      "pub_date": "2026-09-16T10:54:00Z"
-    },
-    {
-      "player_name": "TreVeyon Henderson",
-      "sleeper_id": "12529",
-      "gsis_id": "00-0040734",
-      "position": "RB",
-      "team": "NEP",
-      "headline": "More practice reps on tap",
-      "description": "Head coach Mike Vrabel said Henderson (ankle) will \"do some more\" at Wednesday's practice, Mark Daniels of MassLive.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/treveyon-henderson-18517",
-      "pub_date": "2026-09-16T10:20:00Z"
-    },
-    {
-      "player_name": "Zay Flowers",
-      "sleeper_id": "9997",
-      "gsis_id": "00-0039064",
-      "position": "WR",
-      "team": "BAL",
-      "headline": "Potential DNP on Wednesday",
-      "description": "Flowers (hamstring) wasn't seen during the media-access portion of Wednesday's practice, Jeff Zrebiec of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/zay-flowers-16919",
-      "pub_date": "2026-09-16T10:12:00Z"
-    },
-    {
-      "player_name": "Nico Collins",
-      "sleeper_id": "7569",
-      "gsis_id": "00-0036554",
-      "position": "WR",
-      "team": "HOU",
-      "headline": "Slated for tests on hamstring injury",
-      "description": "Collins is undergoing tests on a hamstring injury that limited him at Wednesday's practice, Aaron Wilson of KPRC 2 Houston reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/nico-collins-15200",
-      "pub_date": "2026-09-16T04:07:00Z"
-    },
-    {
-      "player_name": "George Kittle",
-      "sleeper_id": "4217",
-      "gsis_id": "00-0033288",
-      "position": "TE",
-      "team": "SFO",
-      "headline": "Limited in Wednesday's practice",
-      "description": "Kittle (Achilles) was limited in practice Wednesday, Nick Wagoner of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/george-kittle-11892",
-      "pub_date": "2026-09-16T03:41:00Z"
-    },
-    {
-      "player_name": "Nico Collins",
-      "sleeper_id": "7569",
-      "gsis_id": "00-0036554",
-      "position": "WR",
-      "team": "HOU",
-      "headline": "Limited by hamstring injury",
-      "description": "Collins was limited at Wednesday's practice due to a hamstring injury. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/nico-collins-15200",
-      "pub_date": "2026-09-16T03:11:00Z"
-    },
-    {
-      "player_name": "Michael Penix Jr.",
-      "sleeper_id": "11559",
-      "gsis_id": "00-0039917",
-      "position": "QB",
-      "team": "ATL",
-      "headline": "Could play in Week 2",
-      "description": "Penix (knee) was listed as a full participant in Wednesday's practice, Daniel Flick of The Atlanta Journal-Constitution reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/michael-penix-17700",
-      "pub_date": "2026-09-16T02:22:00Z"
-    },
-    {
-      "player_name": "Zay Flowers",
-      "sleeper_id": "9997",
-      "gsis_id": "00-0039064",
-      "position": "WR",
-      "team": "BAL",
-      "headline": "Misses Wednesday's practice",
-      "description": "Flowers (hamstring) was listed as a non-participant for Wednesday's practice. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/zay-flowers-16919",
-      "pub_date": "2026-09-16T02:05:00Z"
     }
   ]
 }
