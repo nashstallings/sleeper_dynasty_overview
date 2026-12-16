@@ -1,9 +1,64 @@
 {
-  "generated_at": "2026-12-16T08:18:44Z",
+  "generated_at": "2026-12-16T19:14:49Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "T.J. Hockenson",
+      "sleeper_id": "5844",
+      "gsis_id": "00-0035229",
+      "position": "TE",
+      "team": "MIN",
+      "headline": "No practice Wednesday",
+      "description": "Head coach Kevin O'Connell said Hockenson (illness/chest) won't practice Wednesday, but he's hopeful the tight end will return to drills Thursday, Ben Goessling of The Minnesota Star Tribune reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/tj-hockenson-13610",
+      "pub_date": "2026-12-16T11:08:00Z"
+    },
+    {
+      "player_name": "TreVeyon Henderson",
+      "sleeper_id": "12529",
+      "gsis_id": "00-0040734",
+      "position": "RB",
+      "team": "NEP",
+      "headline": "Has chance to return to action Monday",
+      "description": "Coach Mike Vrabel noted Wednesday that Henderson (illness) has a chance to play Monday night against the Chiefs, Taylor Kyles of CLNSMedia.com reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/treveyon-henderson-18517",
+      "pub_date": "2026-12-16T11:00:00Z"
+    },
+    {
+      "player_name": "Tommy DeVito",
+      "sleeper_id": "11292",
+      "gsis_id": "00-0038476",
+      "position": "QB",
+      "team": "NEP",
+      "headline": "On track to practice Wednesday",
+      "description": "DeVito (ribs) is in line to practice Wednesday, according to Taylor Kyles of CLNSMedia.com. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/tommy-devito-16797",
+      "pub_date": "2026-12-16T10:50:00Z"
+    },
+    {
+      "player_name": "Chris Godwin Jr.",
+      "sleeper_id": "4037",
+      "gsis_id": "00-0033921",
+      "position": "WR",
+      "team": "TBB",
+      "headline": "Full practice Wednesday",
+      "description": "Head coach Todd Bowles said Godwin (shoulder) practiced fully Wednesday, Brianna Dix of the Buccaneers' official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/chris-godwin-11718",
+      "pub_date": "2026-12-16T10:43:00Z"
+    },
+    {
+      "player_name": "Denzel Boston",
+      "sleeper_id": "13346",
+      "gsis_id": "00-0041037",
+      "position": "WR",
+      "team": "CLE",
+      "headline": "On track to miss practice Wednesday.",
+      "description": "Boston (concussion) isn't in line to practice Wednesday, Kelsey Russo of the Browns' official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/denzel-boston-19298",
+      "pub_date": "2026-12-16T10:38:00Z"
+    },
     {
       "player_name": "Bucky Irving",
       "sleeper_id": "11584",
@@ -11960,61 +12015,6 @@
       "description": "Meyers (thumb) was limited at Friday's practice but doesn't have an injury designation for Week 2 at Denver, Ryan O'Halloran of the Florida Times-Union reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/jakobi-meyers-13517",
       "pub_date": "2026-09-18T02:22:00Z"
-    },
-    {
-      "player_name": "Jameson Williams",
-      "sleeper_id": "8148",
-      "gsis_id": "00-0037240",
-      "position": "WR",
-      "team": "DET",
-      "headline": "Retains modest role in loss",
-      "description": "Williams brought in two of four targets for 33 yards in the Lions' 41-31 loss to the Bills on Thursday. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jameson-williams-15849",
-      "pub_date": "2026-09-17T09:54:00Z"
-    },
-    {
-      "player_name": "Sam LaPorta",
-      "sleeper_id": "10859",
-      "gsis_id": "00-0039065",
-      "position": "TE",
-      "team": "DET",
-      "headline": "Scores first TD of '26 in loss",
-      "description": "LaPorta brought in six of seven targets for 52 yards and a touchdown in the Lions' 41-31 loss to the Bills on Thursday. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/sam-laporta-17033",
-      "pub_date": "2026-09-17T09:48:00Z"
-    },
-    {
-      "player_name": "Dalton Kincaid",
-      "sleeper_id": "10236",
-      "gsis_id": "00-0038933",
-      "position": "TE",
-      "team": "BUF",
-      "headline": "Continues explosive start to season Thursday",
-      "description": "Kincaid brought in seven of eight targets for 95 yards and a touchdown in the Bills' 41-31 win over the Lions on Thursday. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/dalton-kincaid-16697",
-      "pub_date": "2026-09-17T09:18:00Z"
-    },
-    {
-      "player_name": "Jared Goff",
-      "sleeper_id": "3163",
-      "gsis_id": "00-0033106",
-      "position": "QB",
-      "team": "DET",
-      "headline": "Racks up production in high-scoring loss",
-      "description": "Goff completed 26 of 38 passes for 327 yards with four touchdowns and no interceptions while adding three rushes for seven yards in the Lions' 41-31 loss to the Bills on Thursday. He also committed two fumbles, losing one. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jared-goff-10729",
-      "pub_date": "2026-09-17T09:12:00Z"
-    },
-    {
-      "player_name": "Amon-Ra St. Brown",
-      "sleeper_id": "7547",
-      "gsis_id": "00-0036963",
-      "position": "WR",
-      "team": "DET",
-      "headline": "Stellar numbers in Week 2 loss",
-      "description": "St. Brown brought in nine of 13 targets for 142 yards and two touchdowns in the Lions' 41-31 loss to the Bills on Thursday. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/amon-ra-st-brown-15332",
-      "pub_date": "2026-09-17T09:04:00Z"
     }
   ]
 }
