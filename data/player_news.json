@@ -1,9 +1,20 @@
 {
-  "generated_at": "2026-12-15T15:12:54Z",
+  "generated_at": "2026-12-16T08:18:44Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Bucky Irving",
+      "sleeper_id": "11584",
+      "gsis_id": "00-0039361",
+      "position": "RB",
+      "team": "TBB",
+      "headline": "May not be available Sunday vs. Saints",
+      "description": "Irving posted a series of cryptic messages on social media Tuesday, and the Buccaneers \"started to move forward in their preparation to play without (him)\" in Sunday's Week 15 matchup against New Orleans, James Palmer of Bleacher Report reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/bucky-irving-17784",
+      "pub_date": "2026-12-15T07:14:00Z"
+    },
     {
       "player_name": "Jahmyr Gibbs",
       "sleeper_id": "9221",
@@ -14,6 +25,50 @@
       "description": "Lions head coach Dan Campbell said Tuesday that the \"early plan\" is for Gibbs (ankle) \"to be back this week,\" Justin Rogers of DetroitFootball.net reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/jahmyr-gibbs-16808",
       "pub_date": "2026-12-15T06:21:00Z"
+    },
+    {
+      "player_name": "Lamar Jackson",
+      "sleeper_id": "4881",
+      "gsis_id": "00-0034796",
+      "position": "QB",
+      "team": "BAL",
+      "headline": "Still could return despite long playoff odds",
+      "description": "Jackson (thumb) hasn't been ruled out from playing again this season despite the fact that Baltimore is essentially eliminated from playoff contention, Jamison Hensley of ESPN reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/lamar-jackson-12561",
+      "pub_date": "2026-12-15T05:44:00Z"
+    },
+    {
+      "player_name": "Dallas Goedert",
+      "sleeper_id": "5022",
+      "gsis_id": "00-0034351",
+      "position": "TE",
+      "team": "PHI",
+      "headline": "Listed as limited in Tuesday's walkthrough",
+      "description": "Goedert (shoulder) was deemed a limited participant in Tuesday's practice walkthrough. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/dallas-goedert-12860",
+      "pub_date": "2026-12-15T05:10:00Z"
+    },
+    {
+      "player_name": "D'Andre Swift",
+      "sleeper_id": "6790",
+      "gsis_id": "00-0036275",
+      "position": "RB",
+      "team": "CHI",
+      "headline": "Deemed full participant in walkthrough Tuesday",
+      "description": "Swift (knee) was labeled a full participant in Tuesday's practice walkthrough. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/dandre-swift-14394",
+      "pub_date": "2026-12-15T05:01:00Z"
+    },
+    {
+      "player_name": "De'Zhaun Stribling",
+      "sleeper_id": "13417",
+      "gsis_id": "00-0041035",
+      "position": "WR",
+      "team": "SFO",
+      "headline": "Still poised to resume practicing Week 16",
+      "description": "San Francisco head coach Kyle Shanahan reiterated Tuesday that Stribling (ankle) remains on track to be designated for return from injured reserve in Week 16, Jennifer Lee Chan of NBC Sports Bay Area reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/dezhaun-stribling-19330",
+      "pub_date": "2026-12-15T02:08:00Z"
     },
     {
       "player_name": "Tucker Kraft",
@@ -11960,160 +12015,6 @@
       "description": "St. Brown brought in nine of 13 targets for 142 yards and two touchdowns in the Lions' 41-31 loss to the Bills on Thursday. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/amon-ra-st-brown-15332",
       "pub_date": "2026-09-17T09:04:00Z"
-    },
-    {
-      "player_name": "DJ Moore",
-      "sleeper_id": "4983",
-      "gsis_id": "00-0034827",
-      "position": "WR",
-      "team": "BUF",
-      "headline": "Will not return Thursday",
-      "description": "Moore (shoulder) has been ruled out for the remainder of Thursday night's game against the Lions. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/dj-moore-12477",
-      "pub_date": "2026-09-17T07:13:00Z"
-    },
-    {
-      "player_name": "DJ Moore",
-      "sleeper_id": "4983",
-      "gsis_id": "00-0034827",
-      "position": "WR",
-      "team": "BUF",
-      "headline": "Questionable to return Thursday",
-      "description": "Moore (shoulder) is questionable to return to Thursday night's game against the Lions. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/dj-moore-12477",
-      "pub_date": "2026-09-17T06:33:00Z"
-    },
-    {
-      "player_name": "DJ Moore",
-      "sleeper_id": "4983",
-      "gsis_id": "00-0034827",
-      "position": "WR",
-      "team": "BUF",
-      "headline": "Exits with apparent injury",
-      "description": "Moore exited Thursday night's game against the Lions in the second quarter with a shoulder injury, Sal Capaccio of WGR Sports Radio 550 Buffalo reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/dj-moore-12477",
-      "pub_date": "2026-09-17T06:29:00Z"
-    },
-    {
-      "player_name": "Nico Collins",
-      "sleeper_id": "7569",
-      "gsis_id": "00-0036554",
-      "position": "WR",
-      "team": "HOU",
-      "headline": "Injury seemingly not serious",
-      "description": "Collins met with doctors after injuring his hamstring at Wednesday's practice, and although the injury does not seem serious his status for Week 2 \"is in jeopardy,\" Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/nico-collins-15200",
-      "pub_date": "2026-09-17T03:47:00Z"
-    },
-    {
-      "player_name": "Kaelon Black",
-      "sleeper_id": "13414",
-      "gsis_id": "00-0041052",
-      "position": "RB",
-      "team": "SFO",
-      "headline": "Added to injury report",
-      "description": "Black was limited at Thursday's practice due to a groin injury, Matt Maiocco of NBC Sports Bay Area reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/kaelon-black-19607",
-      "pub_date": "2026-09-17T03:34:00Z"
-    },
-    {
-      "player_name": "Brock Bowers",
-      "sleeper_id": "11604",
-      "gsis_id": "00-0039338",
-      "position": "TE",
-      "team": "LVR",
-      "headline": "Sits out practice again",
-      "description": "Bowers (knee) was a non-participant at Thursday's practice, Anthony Galaviz of The Fresno Bee reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/brock-bowers-17693",
-      "pub_date": "2026-09-17T03:28:00Z"
-    },
-    {
-      "player_name": "George Kittle",
-      "sleeper_id": "4217",
-      "gsis_id": "00-0033288",
-      "position": "TE",
-      "team": "SFO",
-      "headline": "Another limited showing",
-      "description": "Kittle (Achilles) practiced in a limited capacity Thursday, Matt Maiocco of NBC Sports Bay Area reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/george-kittle-11892",
-      "pub_date": "2026-09-17T03:23:00Z"
-    },
-    {
-      "player_name": "Ladd McConkey",
-      "sleeper_id": "11635",
-      "gsis_id": "00-0039915",
-      "position": "WR",
-      "team": "LAC",
-      "headline": "Sits out again Thursday",
-      "description": "McConkey (ribs) was listed as a non-participant on Thursday's injury report. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/ladd-mcconkey-17724",
-      "pub_date": "2026-09-17T03:18:00Z"
-    },
-    {
-      "player_name": "RJ Harvey",
-      "sleeper_id": "12489",
-      "gsis_id": "00-0040730",
-      "position": "RB",
-      "team": "DEN",
-      "headline": "Officially limited Thursday",
-      "description": "Harvey (hamstring) was limited at Thursday's practice, Aric DiLalla of the Broncos' official site reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/rj-harvey-18522",
-      "pub_date": "2026-09-17T03:11:00Z"
-    },
-    {
-      "player_name": "Alvin Kamara",
-      "sleeper_id": "4035",
-      "gsis_id": "00-0033906",
-      "position": "RB",
-      "team": "NOS",
-      "headline": "'Feeling great' ahead of Week 2",
-      "description": "Kamara (knee) said Thursday that he \"feels great\" and has \"no limitations\" in advance of Sunday's game at Baltimore, Katherine Terrell of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/alvin-kamara-11732",
-      "pub_date": "2026-09-17T01:45:00Z"
-    },
-    {
-      "player_name": "Zay Flowers",
-      "sleeper_id": "9997",
-      "gsis_id": "00-0039064",
-      "position": "WR",
-      "team": "BAL",
-      "headline": "Officially DNP on Thursday",
-      "description": "Flowers (hamstring) was listed as a non-participant for Thursday's practice. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/zay-flowers-16919",
-      "pub_date": "2026-09-17T01:33:00Z"
-    },
-    {
-      "player_name": "Chris Olave",
-      "sleeper_id": "8144",
-      "gsis_id": "00-0037239",
-      "position": "WR",
-      "team": "NOS",
-      "headline": "Dealing with hamstring injury",
-      "description": "Olave was limited at Thursday's practice due to a hamstring injury, Matthew Paras of The New Orleans Times-Picayune reports.. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/chris-olave-15895",
-      "pub_date": "2026-09-17T01:28:00Z"
-    },
-    {
-      "player_name": "Ja'Marr Chase",
-      "sleeper_id": "7564",
-      "gsis_id": "00-0036900",
-      "position": "WR",
-      "team": "CIN",
-      "headline": "Not worried about knee",
-      "description": "Chase said Thursday that his knee feels great, Kelsey Conway of the Cincinnati Enquirer reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jamarr-chase-15183",
-      "pub_date": "2026-09-17T01:25:00Z"
-    },
-    {
-      "player_name": "Ladd McConkey",
-      "sleeper_id": "11635",
-      "gsis_id": "00-0039915",
-      "position": "WR",
-      "team": "LAC",
-      "headline": "Working on side field Thursday",
-      "description": "McConkey (rib) is working off to the side with a trainer at Thursday's practice, Kris Rhim of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/ladd-mcconkey-17724",
-      "pub_date": "2026-09-17T01:15:00Z"
     }
   ]
 }
