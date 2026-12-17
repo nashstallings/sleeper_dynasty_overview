@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:14:49Z",
+  "generated_at": "2026-12-17T01:40:48Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
@@ -58,6 +58,61 @@
       "description": "Boston (concussion) isn't in line to practice Wednesday, Kelsey Russo of the Browns' official site reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/denzel-boston-19298",
       "pub_date": "2026-12-16T10:38:00Z"
+    },
+    {
+      "player_name": "Jeremiyah Love",
+      "sleeper_id": "13287",
+      "gsis_id": "00-0041027",
+      "position": "RB",
+      "team": "ARI",
+      "headline": "Limited practice Wednesday",
+      "description": "Love (ankle) practiced in a limited fashion Wednesday, Darren Urban of the Cardinals' official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/jeremiyah-love-19235",
+      "pub_date": "2026-12-16T04:05:00Z"
+    },
+    {
+      "player_name": "Adonai Mitchell",
+      "sleeper_id": "11625",
+      "gsis_id": "00-0039890",
+      "position": "WR",
+      "team": "NYJ",
+      "headline": "Limited practice session Wednesday",
+      "description": "Mitchell (hip) was limited at practice Wednesday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/adonai-mitchell-17668",
+      "pub_date": "2026-12-16T03:45:00Z"
+    },
+    {
+      "player_name": "Bhayshul Tuten",
+      "sleeper_id": "12490",
+      "gsis_id": "00-0040719",
+      "position": "RB",
+      "team": "JAC",
+      "headline": "Limited on Wednesday's report",
+      "description": "Tuten (ankle/foot) was listed as a limited participant on Wednesday's injury report for the Jaguars. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/bhayshul-tuten-18524",
+      "pub_date": "2026-12-16T03:23:00Z"
+    },
+    {
+      "player_name": "Trevor Lawrence",
+      "sleeper_id": "7523",
+      "gsis_id": "00-0036971",
+      "position": "QB",
+      "team": "JAC",
+      "headline": "Officially a 'DNP' on Wednesday",
+      "description": "Lawrence (concussion) was listed as a non-participant in practice Wednesday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/trevor-lawrence-15357",
+      "pub_date": "2026-12-16T03:18:00Z"
+    },
+    {
+      "player_name": "Parker Washington",
+      "sleeper_id": "9487",
+      "gsis_id": "00-0038606",
+      "position": "WR",
+      "team": "JAC",
+      "headline": "Officially limited in Wednesday's practice",
+      "description": "Washington (shoulder) was listed as a limited participant on Wednesday's injury report for the Jaguars. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/parker-washington-16690",
+      "pub_date": "2026-12-16T03:16:00Z"
     },
     {
       "player_name": "Bucky Irving",
