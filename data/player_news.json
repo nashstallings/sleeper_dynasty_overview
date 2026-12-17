@@ -1,9 +1,53 @@
 {
-  "generated_at": "2026-12-17T09:10:17Z",
+  "generated_at": "2026-12-17T17:33:01Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Trevor Lawrence",
+      "sleeper_id": "7523",
+      "gsis_id": "00-0036971",
+      "position": "QB",
+      "team": "JAC",
+      "headline": "Absent from Thursday's practice",
+      "description": "Lawrence (concussion) wasn't seen during the media-access portion of Thursday's practice, Ryan O&#39;Halloran of The Florida Times-Union reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/trevor-lawrence-15357",
+      "pub_date": "2026-12-17T09:21:00Z"
+    },
+    {
+      "player_name": "Tucker Kraft",
+      "sleeper_id": "9484",
+      "gsis_id": "00-0038996",
+      "position": "TE",
+      "team": "GBP",
+      "headline": "Expected back by training camp",
+      "description": "Head coach Matt LaFleur said Thursday that Kraft (knee) is expected to return to the field at some point during the Packers' offseason program and should be fully cleared ahead of training camp, Matt Schneidman of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/tucker-kraft-16649",
+      "pub_date": "2026-12-17T08:59:00Z"
+    },
+    {
+      "player_name": "Bucky Irving",
+      "sleeper_id": "11584",
+      "gsis_id": "00-0039361",
+      "position": "RB",
+      "team": "TBB",
+      "headline": "Remains absent Thursday",
+      "description": "Irving (ankle) wasn't spotted during the portion of Thursday's practice open to the media, Greg Auman of Fox Sports reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/bucky-irving-17784",
+      "pub_date": "2026-12-17T08:53:00Z"
+    },
+    {
+      "player_name": "Parker Washington",
+      "sleeper_id": "9487",
+      "gsis_id": "00-0038606",
+      "position": "WR",
+      "team": "JAC",
+      "headline": "Slated to play Sunday",
+      "description": "Washington (shoulder) is on track to play Sunday against the Texans, Michael DiRocco of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/parker-washington-16690",
+      "pub_date": "2026-12-17T05:31:00Z"
+    },
     {
       "player_name": "T.J. Hockenson",
       "sleeper_id": "5844",
@@ -11960,61 +12004,6 @@
       "description": "Flowers (hamstring) has been downgraded to out for Sunday's game against the Saints. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/zay-flowers-16919",
       "pub_date": "2026-09-19T01:11:00Z"
-    },
-    {
-      "player_name": "Cooper Rush",
-      "sleeper_id": "4574",
-      "gsis_id": "00-0033662",
-      "position": "QB",
-      "team": "ATL",
-      "headline": "Announced as Week 2 starter",
-      "description": "Coach Kevin Stefanski said Friday that Rush will start Sunday's contest against the Panthers, Daniel Flick of The Atlanta Journal-Constitution reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/cooper-rush-11841",
-      "pub_date": "2026-09-18T10:48:00Z"
-    },
-    {
-      "player_name": "Tua Tagovailoa",
-      "sleeper_id": "6768",
-      "gsis_id": "00-0036212",
-      "position": "QB",
-      "team": "ATL",
-      "headline": "Ruled out for Sunday",
-      "description": "Tagovailoa (oblique) has been ruled out for Sunday's game versus the Panthers, Will McFadden of the Falcons' official site reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/tua-tagovailoa-14465",
-      "pub_date": "2026-09-18T10:42:00Z"
-    },
-    {
-      "player_name": "Michael Penix Jr.",
-      "sleeper_id": "11559",
-      "gsis_id": "00-0039917",
-      "position": "QB",
-      "team": "ATL",
-      "headline": "Ruled out for Week 3",
-      "description": "Penix (knee) won't play in Sunday's game against the Panthers, Will McFadden of the Falcons' official site reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/michael-penix-17700",
-      "pub_date": "2026-09-18T10:37:00Z"
-    },
-    {
-      "player_name": "Kyler Murray",
-      "sleeper_id": "5849",
-      "gsis_id": "00-0035228",
-      "position": "QB",
-      "team": "MIN",
-      "headline": "Practicing again Friday",
-      "description": "Murray (concussion) was present for the start of Friday's practice, Kevin Seifert of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/kyler-murray-13613",
-      "pub_date": "2026-09-18T10:26:00Z"
-    },
-    {
-      "player_name": "Brock Bowers",
-      "sleeper_id": "11604",
-      "gsis_id": "00-0039338",
-      "position": "TE",
-      "team": "LVR",
-      "headline": "Spotted at practice Friday",
-      "description": "Bowers (knee) was seen during the open portion of Friday's practice, Sam Warren of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/brock-bowers-17693",
-      "pub_date": "2026-09-18T10:16:00Z"
     }
   ]
 }
