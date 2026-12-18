@@ -1,9 +1,64 @@
 {
-  "generated_at": "2026-12-18T11:53:43Z",
+  "generated_at": "2026-12-18T17:17:02Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Zay Flowers",
+      "sleeper_id": "9997",
+      "gsis_id": "00-0039064",
+      "position": "WR",
+      "team": "BAL",
+      "headline": "Practicing again Friday",
+      "description": "Flowers (foot) is participating in practice Friday, Jamison Hensley of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/zay-flowers-16919",
+      "pub_date": "2026-12-18T08:58:00Z"
+    },
+    {
+      "player_name": "Joe Burrow",
+      "sleeper_id": "6770",
+      "gsis_id": "00-0036442",
+      "position": "QB",
+      "team": "CIN",
+      "headline": "Seen at practice Friday",
+      "description": "Burrow (ribs) was spotted leading the Bengals offense in the low red-zone work the team always does on Fridays, per Charlie Goldsmith of Fox 19 Now Cincinnati. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/joe-burrow-14442",
+      "pub_date": "2026-12-18T08:42:00Z"
+    },
+    {
+      "player_name": "Bucky Irving",
+      "sleeper_id": "11584",
+      "gsis_id": "00-0039361",
+      "position": "RB",
+      "team": "TBB",
+      "headline": "Ruled out for Sunday's game",
+      "description": "Irving (ankle/personal) has been ruled out for Sunday's game against the Saints. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/bucky-irving-17784",
+      "pub_date": "2026-12-18T08:37:00Z"
+    },
+    {
+      "player_name": "Bucky Irving",
+      "sleeper_id": "11584",
+      "gsis_id": "00-0039361",
+      "position": "RB",
+      "team": "TBB",
+      "headline": "Misses practice again Friday",
+      "description": "Irving (ankle) wasn't spotted during the portion of Friday's practice open to the media, River Wells of Bucs Gameday reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/bucky-irving-17784",
+      "pub_date": "2026-12-18T08:22:00Z"
+    },
+    {
+      "player_name": "Quinn Ewers",
+      "sleeper_id": "12500",
+      "gsis_id": "00-0040234",
+      "position": "QB",
+      "team": "JAC",
+      "headline": "Set to start Sunday",
+      "description": "Ewers will start Sunday's game against the Texans, Michael DiRocco of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/quinn-ewers-18505",
+      "pub_date": "2026-12-18T07:59:00Z"
+    },
     {
       "player_name": "Trevor Lawrence",
       "sleeper_id": "7523",
@@ -12092,17 +12147,6 @@
       "description": "Williams won't return to Sunday's contest versus the Vikings due to a hamstring injury. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/caleb-williams-17695",
       "pub_date": "2026-09-20T01:02:00Z"
-    },
-    {
-      "player_name": "Nico Collins",
-      "sleeper_id": "7569",
-      "gsis_id": "00-0036554",
-      "position": "WR",
-      "team": "HOU",
-      "headline": "Could miss two games",
-      "description": "Collins may miss two games due to a hamstring injury, Aaron Wilson of KPRC 2 Houston reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/nico-collins-15200",
-      "pub_date": "2026-09-19T12:56:00Z"
     }
   ]
 }
