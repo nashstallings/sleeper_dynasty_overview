@@ -1,9 +1,64 @@
 {
-  "generated_at": "2026-12-19T16:25:54Z",
+  "generated_at": "2026-12-19T20:48:46Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Zach Charbonnet",
+      "sleeper_id": "9753",
+      "gsis_id": "00-0039165",
+      "position": "RB",
+      "team": "SEA",
+      "headline": "Active Saturday, as expected",
+      "description": "Charbonnet (knee) is listed as active Saturday at Philadelphia. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/zach-charbonnet-16897",
+      "pub_date": "2026-12-19T12:35:00Z"
+    },
+    {
+      "player_name": "TreVeyon Henderson",
+      "sleeper_id": "12529",
+      "gsis_id": "00-0040734",
+      "position": "RB",
+      "team": "NEP",
+      "headline": "Listed as questionable Monday",
+      "description": "Henderson (illness) is listed as questionable for Monday's game against the Chiefs, Matt McMullen of the Chiefs' official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/treveyon-henderson-18517",
+      "pub_date": "2026-12-19T12:16:00Z"
+    },
+    {
+      "player_name": "Rhamondre Stevenson",
+      "sleeper_id": "7611",
+      "gsis_id": "00-0036875",
+      "position": "RB",
+      "team": "NEP",
+      "headline": "Good to go for MNF",
+      "description": "Stevenson (knee) was a full participant in Saturday's practice and does not have an injury designation for Monday's game against Kansas City, Matt McMullen of the Chiefs&#39; official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/rhamondre-stevenson-15372",
+      "pub_date": "2026-12-19T12:07:00Z"
+    },
+    {
+      "player_name": "Patrick Mahomes",
+      "sleeper_id": "4046",
+      "gsis_id": "00-0033873",
+      "position": "QB",
+      "team": "KCC",
+      "headline": "No restrictions expected Monday",
+      "description": "Head coach Andy Reid said Saturday that Mahomes (knee/hamstring) \"will be able to do everything\" against the Patriots on Monday, Sam McDowell of The Kansas City Star reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/patrick-mahomes-11839",
+      "pub_date": "2026-12-19T11:16:00Z"
+    },
+    {
+      "player_name": "Denzel Boston",
+      "sleeper_id": "13346",
+      "gsis_id": "00-0041037",
+      "position": "WR",
+      "team": "CLE",
+      "headline": "Clears protocol, still questionable",
+      "description": "Boston (quadriceps) has cleared the league's concussion protocol but remains questionable for Sunday's game against the Giants. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/denzel-boston-19298",
+      "pub_date": "2026-12-19T11:08:00Z"
+    },
     {
       "player_name": "Zay Flowers",
       "sleeper_id": "9997",
