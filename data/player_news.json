@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:30:24Z",
+  "generated_at": "2026-12-19T03:37:45Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
@@ -58,6 +58,61 @@
       "description": "Ewers will start Sunday's game against the Texans, Michael DiRocco of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/quinn-ewers-18505",
       "pub_date": "2026-12-18T07:59:00Z"
+    },
+    {
+      "player_name": "Caleb Douglas",
+      "sleeper_id": "13296",
+      "gsis_id": "00-0041523",
+      "position": "WR",
+      "team": "MIA",
+      "headline": "Good to go against Green Bay",
+      "description": "Douglas (quadriceps) does not have an injury designation for Sunday's game against the Packers. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/caleb-douglas-19343",
+      "pub_date": "2026-12-18T04:05:00Z"
+    },
+    {
+      "player_name": "Brock Bowers",
+      "sleeper_id": "11604",
+      "gsis_id": "00-0039338",
+      "position": "TE",
+      "team": "LVR",
+      "headline": "Cleared for Sunday's game",
+      "description": "Bowers (ankle) doesn't carry an injury designation for Sunday's game against the Broncos, Sam Warren of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/brock-bowers-17693",
+      "pub_date": "2026-12-18T02:24:00Z"
+    },
+    {
+      "player_name": "Deebo Samuel Sr.",
+      "sleeper_id": "5872",
+      "gsis_id": "00-0035719",
+      "position": "WR",
+      "team": "SFO",
+      "headline": "Should avoid long-term absence",
+      "description": "Samuel (shoulder) and Mike Evans (Achilles) aren't expected to require long-term absences after making early exits from Thursday's 31-21 win over the Chargers, Nick Wagoner of ESPN reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/deebo-samuel-13429",
+      "pub_date": "2026-12-18T01:58:00Z"
+    },
+    {
+      "player_name": "Harold Fannin Jr.",
+      "sleeper_id": "12506",
+      "gsis_id": "00-0040663",
+      "position": "TE",
+      "team": "CLE",
+      "headline": "Cleared to play Sunday",
+      "description": "Fannin (groin) was a full participant in Friday's practice and doesn't have an injury designation for Sunday's game against the Giants, Chris Easterling of the Akron Beacon Journal reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/harold-fannin-18472",
+      "pub_date": "2026-12-18T01:37:00Z"
+    },
+    {
+      "player_name": "Tommy DeVito",
+      "sleeper_id": "11292",
+      "gsis_id": "00-0038476",
+      "position": "QB",
+      "team": "NEP",
+      "headline": "Limited at practice again",
+      "description": "DeVito (chest) remained a limited participant on Friday's injury report, according to Matt McMullen of the Chiefs' official site. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/tommy-devito-16797",
+      "pub_date": "2026-12-18T01:35:00Z"
     },
     {
       "player_name": "Josh Jacobs",
@@ -12180,28 +12235,6 @@
       "description": "Monangai carried the ball 10 times for 47 yards and caught both his targets for 11 yards in Sunday's 9-3 loss to the Vikings. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/kyle-monangai-18520",
       "pub_date": "2026-09-20T03:41:00Z"
-    },
-    {
-      "player_name": "J.K. Dobbins",
-      "sleeper_id": "6806",
-      "gsis_id": "00-0036158",
-      "position": "RB",
-      "team": "DEN",
-      "headline": "Suffers hamstring injury",
-      "description": "Dobbins exited Sunday's game versus the Jaguars due to a hamstring injury, Sam Jane of The Denver Post reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jk-dobbins-14418",
-      "pub_date": "2026-09-20T03:26:00Z"
-    },
-    {
-      "player_name": "Caleb Williams",
-      "sleeper_id": "11560",
-      "gsis_id": "00-0039918",
-      "position": "QB",
-      "team": "CHI",
-      "headline": "Ruled out Sunday",
-      "description": "Williams won't return to Sunday's contest versus the Vikings due to a hamstring injury. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/caleb-williams-17695",
-      "pub_date": "2026-09-20T01:02:00Z"
     }
   ]
 }
