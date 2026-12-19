@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:48:46Z",
+  "generated_at": "2026-12-19T23:41:35Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
@@ -58,6 +58,50 @@
       "description": "Boston (quadriceps) has cleared the league's concussion protocol but remains questionable for Sunday's game against the Giants. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/denzel-boston-19298",
       "pub_date": "2026-12-19T11:08:00Z"
+    },
+    {
+      "player_name": "Saquon Barkley",
+      "sleeper_id": "4866",
+      "gsis_id": "00-0034844",
+      "position": "RB",
+      "team": "PHI",
+      "headline": "Won't return Saturday",
+      "description": "Barkley (stinger) has been ruled out for the rest of Saturday's game against the Seahawks. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/saquon-barkley-12507",
+      "pub_date": "2026-12-19T03:35:00Z"
+    },
+    {
+      "player_name": "Bucky Irving",
+      "sleeper_id": "11584",
+      "gsis_id": "00-0039361",
+      "position": "RB",
+      "team": "TBB",
+      "headline": "'Positive communication' between team, player",
+      "description": "Mike Garafolo of NFL Network reported Saturday that there has been \"positive communication\" between Irving (ankle/personal) and the Buccaneers \"over the last day or so.\" Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/bucky-irving-17784",
+      "pub_date": "2026-12-19T03:15:00Z"
+    },
+    {
+      "player_name": "Bucky Irving",
+      "sleeper_id": "11584",
+      "gsis_id": "00-0039361",
+      "position": "RB",
+      "team": "TBB",
+      "headline": "Back at Tampa Bay facility",
+      "description": "Irving (ankle/personal) has returned to the Buccaneers' facility, Jay Glazer of Fox Sports reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/bucky-irving-17784",
+      "pub_date": "2026-12-19T02:39:00Z"
+    },
+    {
+      "player_name": "Jeremiyah Love",
+      "sleeper_id": "13287",
+      "gsis_id": "00-0041027",
+      "position": "RB",
+      "team": "ARI",
+      "headline": "Not activated from IR",
+      "description": "The Cardinals didn't activate Love (ankle) from injured reserve Saturday ahead of Sunday's game against the Jets, Darren Urban of the Cardinals' official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/jeremiyah-love-19235",
+      "pub_date": "2026-12-19T01:07:00Z"
     },
     {
       "player_name": "Zay Flowers",
