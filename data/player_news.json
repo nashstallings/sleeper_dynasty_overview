@@ -1,9 +1,64 @@
 {
-  "generated_at": "2026-12-20T11:30:28Z",
+  "generated_at": "2026-12-20T16:42:22Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Ollie Gordon II",
+      "sleeper_id": "12495",
+      "gsis_id": "00-0040198",
+      "position": "RB",
+      "team": "MIA",
+      "headline": "Inactive for Sunday's game",
+      "description": "Gordon (ankle) is inactive for Sunday's game against the Packers. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/ollie-gordon-18450",
+      "pub_date": "2026-12-20T08:39:00Z"
+    },
+    {
+      "player_name": "Antonio Williams",
+      "sleeper_id": "13301",
+      "gsis_id": "00-0041040",
+      "position": "WR",
+      "team": "WAS",
+      "headline": "Active for Sunday's game",
+      "description": "Williams (knee) is active for Sunday's game against the Falcons, Zach Selby of the Commanders' official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/antonio-williams-19237",
+      "pub_date": "2026-12-20T08:38:00Z"
+    },
+    {
+      "player_name": "Denzel Boston",
+      "sleeper_id": "13346",
+      "gsis_id": "00-0041037",
+      "position": "WR",
+      "team": "CLE",
+      "headline": "Cleared to play in Week 15",
+      "description": "Boston (quadriceps) is active for Sunday's game against the Giants, Kelsey Russo of the Browns' official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/denzel-boston-19298",
+      "pub_date": "2026-12-20T08:35:00Z"
+    },
+    {
+      "player_name": "Bucky Irving",
+      "sleeper_id": "11584",
+      "gsis_id": "00-0039361",
+      "position": "RB",
+      "team": "TBB",
+      "headline": "Without timeline to return to action",
+      "description": "The Buccaneers are leaving the door open for Irving (ankle/personal) to return before the end of the season, but the organization's main focus at this point is providing support for him rather than getting him back on the field, Adam Schefter and Ian Rapoport of ESPN report. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/bucky-irving-17784",
+      "pub_date": "2026-12-20T06:17:00Z"
+    },
+    {
+      "player_name": "Jake Ferguson",
+      "sleeper_id": "8110",
+      "gsis_id": "00-0038041",
+      "position": "TE",
+      "team": "DAL",
+      "headline": "Sunday status TBD",
+      "description": "Ferguson (knee/ankle) \"is not a slam dunk\" to play Sunday against the Rams, according to Jeremy Fowler of ESPN.com. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/jake-ferguson-15947",
+      "pub_date": "2026-12-20T05:00:00Z"
+    },
     {
       "player_name": "Zach Charbonnet",
       "sleeper_id": "9753",
