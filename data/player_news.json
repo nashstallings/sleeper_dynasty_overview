@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:00:05Z",
+  "generated_at": "2026-12-21T00:19:52Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
@@ -113,6 +113,61 @@
       "description": "Ferguson (knee/ankle) \"is not a slam dunk\" to play Sunday against the Rams, according to Jeremy Fowler of ESPN.com. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/jake-ferguson-15947",
       "pub_date": "2026-12-20T05:00:00Z"
+    },
+    {
+      "player_name": "Sean Tucker",
+      "sleeper_id": "9506",
+      "gsis_id": "00-0038951",
+      "position": "RB",
+      "team": "TBB",
+      "headline": "Multi-TD effort in spot start",
+      "description": "Tucker rushed 21 times for 93 yards and two touchdowns and failed to bring in either of his two targets in the Buccaneers' 32-20 loss to the Saints on Sunday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/sean-tucker-16728",
+      "pub_date": "2026-12-20T04:14:00Z"
+    },
+    {
+      "player_name": "Chris Olave",
+      "sleeper_id": "8144",
+      "gsis_id": "00-0037239",
+      "position": "WR",
+      "team": "NOS",
+      "headline": "Big numbers in division win",
+      "description": "Olave brought in three of six targets for 104 yards and a touchdown in the Saints' 32-20 win over the Buccaneers on Sunday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/chris-olave-15895",
+      "pub_date": "2026-12-20T04:07:00Z"
+    },
+    {
+      "player_name": "Tyler Warren",
+      "sleeper_id": "12518",
+      "gsis_id": "00-0040128",
+      "position": "TE",
+      "team": "IND",
+      "headline": "Eight grabs in Week 15 loss",
+      "description": "Warren caught eight of 10 targets for 65 yards in Sunday's 20-14 loss to the Titans. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/tyler-warren-18534",
+      "pub_date": "2026-12-20T04:07:00Z"
+    },
+    {
+      "player_name": "Anthony Richardson",
+      "sleeper_id": "9229",
+      "gsis_id": "00-0039164",
+      "position": "QB",
+      "team": "IND",
+      "headline": "Poor showing in Week 15 loss",
+      "description": "Richardson completed 18 of 32 passes for 145 yards with no touchdowns or interceptions in Sunday's 20-14 loss to the Titans. He added 46 rushing yards and a TD on eight carries. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/anthony-richardson-16653",
+      "pub_date": "2026-12-20T04:04:00Z"
+    },
+    {
+      "player_name": "Chuba Hubbard",
+      "sleeper_id": "7594",
+      "gsis_id": "00-0036555",
+      "position": "RB",
+      "team": "CAR",
+      "headline": "Another 100-yard effort in win",
+      "description": "Hubbard rushed 19 times for 100 yards and two touchdowns and brought in three of five targets for 10 yards in the Panthers' 45-20 win over the Bengals on Sunday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/chuba-hubbard-15242",
+      "pub_date": "2026-12-20T04:01:00Z"
     },
     {
       "player_name": "Zach Charbonnet",
