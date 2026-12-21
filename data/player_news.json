@@ -1,9 +1,64 @@
 {
-  "generated_at": "2026-12-21T09:59:37Z",
+  "generated_at": "2026-12-21T20:42:36Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Will Howard",
+      "sleeper_id": "12511",
+      "gsis_id": "00-0040203",
+      "position": "QB",
+      "team": "PIT",
+      "headline": "Set to move into starting role",
+      "description": "Howard is slated to start this coming Sunday's game against the Panthers, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/will-howard-18512",
+      "pub_date": "2026-12-21T12:18:00Z"
+    },
+    {
+      "player_name": "Mason Rudolph",
+      "sleeper_id": "4972",
+      "gsis_id": "00-0034771",
+      "position": "QB",
+      "team": "PIT",
+      "headline": "Out multiple weeks with hamstring injury",
+      "description": "Steelers head coach Mike McCarthy said Monday that Rudolph will miss multiple weeks after sustaining a right hamstring injury in Sunday's 13-13 tie with the Ravens, Brian Batko of the team's official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/mason-rudolph-12629",
+      "pub_date": "2026-12-21T12:14:00Z"
+    },
+    {
+      "player_name": "Tyler Shough",
+      "sleeper_id": "12545",
+      "gsis_id": "00-0040743",
+      "position": "QB",
+      "team": "NOS",
+      "headline": "Remaining out for Week 16",
+      "description": "Head coach Kellen Moore said Monday that Shough (shoulder) has been ruled out for the Saints' Week 16 game against the Cardinals, Katherine Terrell of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/tyler-shough-17037",
+      "pub_date": "2026-12-21T11:53:00Z"
+    },
+    {
+      "player_name": "Quinshon Judkins",
+      "sleeper_id": "12512",
+      "gsis_id": "00-0040784",
+      "position": "RB",
+      "team": "CLE",
+      "headline": "Expected to return to practice this week",
+      "description": "Browns coach Todd Monken said Monday that he expects Judkins (concussion) to practice this week, Scott Petrak of the Elyria Chronicle-Telegram reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/quinshon-judkins-18516",
+      "pub_date": "2026-12-21T10:55:00Z"
+    },
+    {
+      "player_name": "Drake London",
+      "sleeper_id": "8112",
+      "gsis_id": "00-0037238",
+      "position": "WR",
+      "team": "ATL",
+      "headline": "In concussion protocol",
+      "description": "Head coach Kevin Stefanski said Monday that London is in the concussion protocol following Sunday's 22-21 win at Washington, Jeremy Fowler of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/drake-london-15868",
+      "pub_date": "2026-12-21T10:30:00Z"
+    },
     {
       "player_name": "Bijan Robinson",
       "sleeper_id": "9509",
@@ -12059,39 +12114,6 @@
       "description": "Coleman (ankle) didn't practice Wednesday, Aric DiLalla of the Broncos' official site reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/jonah-coleman-19241",
       "pub_date": "2026-09-23T02:58:00Z"
-    },
-    {
-      "player_name": "Jameis Winston",
-      "sleeper_id": "2306",
-      "gsis_id": "00-0031503",
-      "position": "QB",
-      "team": "NYG",
-      "headline": "Extended starting opportunity awaits",
-      "description": "Winston could be in line for an extended run as the Giants' starting quarterback after Jaxson Dart sustained a more serious knee injury than anticipated in Monday's 28-6 loss to the Rams, Ian Rapoport and Mike Garafolo of NFL Network report. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jameis-winston-10037",
-      "pub_date": "2026-09-22T12:08:00Z"
-    },
-    {
-      "player_name": "Tyson Bagent",
-      "sleeper_id": "11256",
-      "gsis_id": "00-0038416",
-      "position": "QB",
-      "team": "CHI",
-      "headline": "Placed in concussion protocol",
-      "description": "Bagent was diagnosed with a concussion and placed in the five-step protocol Tuesday, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/tyson-bagent-16946",
-      "pub_date": "2026-09-22T11:18:00Z"
-    },
-    {
-      "player_name": "Zach Ertz",
-      "sleeper_id": "1339",
-      "gsis_id": "00-0030061",
-      "position": "TE",
-      "team": "FA",
-      "headline": "Signs deal with Eagles",
-      "description": "Ertz signed a contract with the Eagles on Tuesday. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/zach-ertz-8781",
-      "pub_date": "2026-09-22T10:22:00Z"
     }
   ]
 }
