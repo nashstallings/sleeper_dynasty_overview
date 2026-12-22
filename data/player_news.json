@@ -1,9 +1,64 @@
 {
-  "generated_at": "2026-12-22T09:46:43Z",
+  "generated_at": "2026-12-22T18:39:20Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Chase Brown",
+      "sleeper_id": "9224",
+      "gsis_id": "00-0038597",
+      "position": "RB",
+      "team": "CIN",
+      "headline": "Not being ruled out for Saturday",
+      "description": "Bengals head coach Zac Taylor said Tuesday that Brown (ankle) has a shot to play Saturday against the Colts, Kelsey Conway of The Cincinnati Enquirer reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/chase-brown-16934",
+      "pub_date": "2026-12-22T10:04:00Z"
+    },
+    {
+      "player_name": "Drake Maye",
+      "sleeper_id": "11564",
+      "gsis_id": "00-0039851",
+      "position": "QB",
+      "team": "NEP",
+      "headline": "Will remain out in Week 16",
+      "description": "Head coach Mike Vrabel said Tuesday that Maye (fibula) won't practice in Week 16 and will remain sidelined for Sunday's game against the Jets, Evan Lazar of the Patriots' official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/drake-maye-17673",
+      "pub_date": "2026-12-22T08:53:00Z"
+    },
+    {
+      "player_name": "Andy Dalton",
+      "sleeper_id": "829",
+      "gsis_id": "00-0027973",
+      "position": "QB",
+      "team": "ATL",
+      "headline": "Benched in favor of Daniel Jones",
+      "description": "Dalton will move into a backup role for Sunday's game against the Buccaneers, as the Falcons plan to promote Daniel Jones from the practice squad to serve as their starting quarterback in Week 16, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/andy-dalton-7355",
+      "pub_date": "2026-12-22T08:44:00Z"
+    },
+    {
+      "player_name": "Daniel Jones",
+      "sleeper_id": "5870",
+      "gsis_id": "00-0035710",
+      "position": "QB",
+      "team": "IND",
+      "headline": "Taking over as Atlanta's starter",
+      "description": "The Falcons are planning to promote Jones from the practice squad to start Sunday's game against the Buccaneers, according to NFL reporter Jordan Schultz. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/daniel-jones-13491",
+      "pub_date": "2026-12-22T08:31:00Z"
+    },
+    {
+      "player_name": "Rashod Bateman",
+      "sleeper_id": "7571",
+      "gsis_id": "00-0036550",
+      "position": "WR",
+      "team": "BAL",
+      "headline": "Placed on exempt list",
+      "description": "The NFL placed Bateman on the Commissioner Exempt List on Tuesday, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/rashod-bateman-15210",
+      "pub_date": "2026-12-22T08:21:00Z"
+    },
     {
       "player_name": "Will Howard",
       "sleeper_id": "12511",
@@ -12070,61 +12125,6 @@
       "description": "Darnold (glute) was a full practice participant Thursday, John Boyle of the Seahawks' official site reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/sam-darnold-12490",
       "pub_date": "2026-09-24T04:28:00Z"
-    },
-    {
-      "player_name": "Aaron Jones",
-      "sleeper_id": "4199",
-      "gsis_id": "00-0033293",
-      "position": "RB",
-      "team": "MIN",
-      "headline": "Missing practice Wednesday",
-      "description": "Jones (undisclosed) won't participate in Wednesday's practice, Alec Lewis of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/aaron-jones-11763",
-      "pub_date": "2026-09-23T11:41:00Z"
-    },
-    {
-      "player_name": "DJ Moore",
-      "sleeper_id": "4983",
-      "gsis_id": "00-0034827",
-      "position": "WR",
-      "team": "BUF",
-      "headline": "Practicing, but not taking contact",
-      "description": "Moore (shoulder) was spotted participating in Wednesday's practice while wearing a red non-contact jersey, Katherine Fitzgerald of The Buffalo News reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/dj-moore-12477",
-      "pub_date": "2026-09-23T11:32:00Z"
-    },
-    {
-      "player_name": "Nico Collins",
-      "sleeper_id": "7569",
-      "gsis_id": "00-0036554",
-      "position": "WR",
-      "team": "HOU",
-      "headline": "Not seen at practice",
-      "description": "Collins (hamstring) wasn't spotted at the media-access portion of Wednesday's practice, DJ Bien-Aime of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/nico-collins-15200",
-      "pub_date": "2026-09-23T11:05:00Z"
-    },
-    {
-      "player_name": "Brock Bowers",
-      "sleeper_id": "11604",
-      "gsis_id": "00-0039338",
-      "position": "TE",
-      "team": "LVR",
-      "headline": "Practicing Wednesday",
-      "description": "Head coach Klint Kubiak said Bowers (knee) will practice Wednesday and termed the tight end \"day-to-day,\" Ryan McFadden of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/brock-bowers-17693",
-      "pub_date": "2026-09-23T11:01:00Z"
-    },
-    {
-      "player_name": "Andrei Iosivas",
-      "sleeper_id": "10226",
-      "gsis_id": "00-0038619",
-      "position": "WR",
-      "team": "CIN",
-      "headline": "Needs thumb surgery, bound for IR",
-      "description": "Bengals head coach Zac Taylor said Wednesday that Iosivas tore a ligament in his thumb and will be placed on injured reserve, Ben Baby of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/andrei-iosivas-16965",
-      "pub_date": "2026-09-23T10:29:00Z"
     }
   ]
 }
