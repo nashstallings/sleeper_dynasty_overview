@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:27:01.417090+00:00",
+  "generated_at": "2026-12-23T18:21:47.993957+00:00",
   "source": "DynastyProcess",
   "source_url": "https://github.com/dynastyprocess/data",
   "players": {
@@ -4037,65 +4037,65 @@
     }
   },
   "picks": {
-    "2027 2nd": {
-      "value_1qb": 266,
-      "value_2qb": 340
-    },
-    "2028 3rd": {
-      "value_1qb": 41,
-      "value_2qb": 55
-    },
-    "2026 2nd": {
-      "value_1qb": 322,
-      "value_2qb": 408
-    },
-    "2027 5th": {
-      "value_1qb": 6,
-      "value_2qb": 10
-    },
-    "2026 5th": {
-      "value_1qb": 7,
-      "value_2qb": 11
-    },
-    "2027 1st": {
-      "value_1qb": 2139,
-      "value_2qb": 2479
-    },
-    "2028 2nd": {
-      "value_1qb": 212,
-      "value_2qb": 272
-    },
-    "2026 1st": {
-      "value_1qb": 2772,
-      "value_2qb": 3166
-    },
     "2027 4th": {
       "value_1qb": 15,
       "value_2qb": 22
-    },
-    "2028 5th": {
-      "value_1qb": 5,
-      "value_2qb": 8
-    },
-    "2026 4th": {
-      "value_1qb": 16,
-      "value_2qb": 23
-    },
-    "2028 4th": {
-      "value_1qb": 12,
-      "value_2qb": 17
-    },
-    "2026 3rd": {
-      "value_1qb": 58,
-      "value_2qb": 79
     },
     "2028 1st": {
       "value_1qb": 1711,
       "value_2qb": 1983
     },
+    "2026 2nd": {
+      "value_1qb": 322,
+      "value_2qb": 408
+    },
+    "2026 5th": {
+      "value_1qb": 7,
+      "value_2qb": 11
+    },
     "2027 3rd": {
       "value_1qb": 51,
       "value_2qb": 69
+    },
+    "2028 3rd": {
+      "value_1qb": 41,
+      "value_2qb": 55
+    },
+    "2026 4th": {
+      "value_1qb": 16,
+      "value_2qb": 23
+    },
+    "2026 1st": {
+      "value_1qb": 2772,
+      "value_2qb": 3166
+    },
+    "2027 5th": {
+      "value_1qb": 6,
+      "value_2qb": 10
+    },
+    "2028 2nd": {
+      "value_1qb": 212,
+      "value_2qb": 272
+    },
+    "2027 2nd": {
+      "value_1qb": 266,
+      "value_2qb": 340
+    },
+    "2028 5th": {
+      "value_1qb": 5,
+      "value_2qb": 8
+    },
+    "2026 3rd": {
+      "value_1qb": 58,
+      "value_2qb": 79
+    },
+    "2027 1st": {
+      "value_1qb": 2139,
+      "value_2qb": 2479
+    },
+    "2028 4th": {
+      "value_1qb": 12,
+      "value_2qb": 17
     }
   }
 }
