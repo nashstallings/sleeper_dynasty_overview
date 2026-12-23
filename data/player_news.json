@@ -1,9 +1,64 @@
 {
-  "generated_at": "2026-12-23T09:28:59Z",
+  "generated_at": "2026-12-23T18:34:25Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Jake Ferguson",
+      "sleeper_id": "8110",
+      "gsis_id": "00-0038041",
+      "position": "TE",
+      "team": "DAL",
+      "headline": "Shifts to IR",
+      "description": "The Cowboys placed Ferguson (knee) on injured reserve Wednesday, Tommy Yarrish of the team's official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/jake-ferguson-15947",
+      "pub_date": "2026-12-23T10:10:00Z"
+    },
+    {
+      "player_name": "Drake London",
+      "sleeper_id": "8112",
+      "gsis_id": "00-0037238",
+      "position": "WR",
+      "team": "ATL",
+      "headline": "Suited up for practice Wednesday",
+      "description": "London (concussion) was present and in full uniform for the start of Wednesday's practice, Daniel Flick of The Atlanta Journal-Constitution reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/drake-london-15868",
+      "pub_date": "2026-12-23T10:05:00Z"
+    },
+    {
+      "player_name": "Bijan Robinson",
+      "sleeper_id": "9509",
+      "gsis_id": "00-0038542",
+      "position": "RB",
+      "team": "ATL",
+      "headline": "Not practicing Wednesday",
+      "description": "Robinson (knee) wasn't present for Wednesday's practice, Daniel Flick of The Atlanta Journal-Constitution reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/bijan-robinson-16739",
+      "pub_date": "2026-12-23T10:00:00Z"
+    },
+    {
+      "player_name": "Christian Watson",
+      "sleeper_id": "8167",
+      "gsis_id": "00-0038124",
+      "position": "WR",
+      "team": "GBP",
+      "headline": "Set to practice Wednesday",
+      "description": "Watson (quadriceps) is on the field for the start of practice Wednesday, Matt Schneidman of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/christian-watson-15946",
+      "pub_date": "2026-12-23T09:53:00Z"
+    },
+    {
+      "player_name": "Quinshon Judkins",
+      "sleeper_id": "12512",
+      "gsis_id": "00-0040784",
+      "position": "RB",
+      "team": "CLE",
+      "headline": "Slated to practice Wednesday",
+      "description": "Coach Todd Monken said that Judkins (concussion) will practice Wednesday, Chris Easterling of the Akron Beacon Journal reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/quinshon-judkins-18516",
+      "pub_date": "2026-12-23T09:19:00Z"
+    },
     {
       "player_name": "Chase Brown",
       "sleeper_id": "9224",
@@ -12026,105 +12081,6 @@
       "description": "Coleman (ankle) returned to practice Friday, Zac Stevens of DNVR Sports reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/jonah-coleman-19241",
       "pub_date": "2026-09-25T01:34:00Z"
-    },
-    {
-      "player_name": "DJ Moore",
-      "sleeper_id": "4983",
-      "gsis_id": "00-0034827",
-      "position": "WR",
-      "team": "BUF",
-      "headline": "Absent at start of practice",
-      "description": "Moore (shoulder) was not spotted on the practice field at the beginning of Thursday's session, Joe Buscaglia of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/dj-moore-12477",
-      "pub_date": "2026-09-24T11:41:00Z"
-    },
-    {
-      "player_name": "Jalen Coker",
-      "sleeper_id": "11646",
-      "gsis_id": "00-0039491",
-      "position": "WR",
-      "team": "CAR",
-      "headline": "Still bothered by ankle Thursday",
-      "description": "Coker (ankle) was spotted using an exercise bike at the beginning of Thursday's practice, Mike Kaye of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jalen-coker-17976",
-      "pub_date": "2026-09-24T11:06:00Z"
-    },
-    {
-      "player_name": "Caleb Douglas",
-      "sleeper_id": "13296",
-      "gsis_id": "00-0041523",
-      "position": "WR",
-      "team": "MIA",
-      "headline": "Not spotted at practice",
-      "description": "Douglas (ankle) wasn't present at the open portion of Thursday's practice, David Furones of the South Florida Sun Sentinel reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/caleb-douglas-19343",
-      "pub_date": "2026-09-24T10:57:00Z"
-    },
-    {
-      "player_name": "Chris Bell",
-      "sleeper_id": "13311",
-      "gsis_id": "00-0041525",
-      "position": "WR",
-      "team": "MIA",
-      "headline": "Working on side Thursday",
-      "description": "Bell (knee) \"mostly worked on the side\" during the media-viewing portion of Thursday's practice, David Furones of the South Florida Sun Sentinel reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/chris-bell-19309",
-      "pub_date": "2026-09-24T10:54:00Z"
-    },
-    {
-      "player_name": "Zay Flowers",
-      "sleeper_id": "9997",
-      "gsis_id": "00-0039064",
-      "position": "WR",
-      "team": "BAL",
-      "headline": "Not practicing again Thursday",
-      "description": "Flowers (hamstring) isn't practicing Thursday, though he worked out off to the side prior to practice, Kyle Goon of The Baltimore Banner reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/zay-flowers-16919",
-      "pub_date": "2026-09-24T10:04:00Z"
-    },
-    {
-      "player_name": "MarShawn Lloyd",
-      "sleeper_id": "11581",
-      "gsis_id": "00-0039811",
-      "position": "RB",
-      "team": "GBP",
-      "headline": "Limited to 18 total yards in loss",
-      "description": "Lloyd rushed four times for 11 yards and brought in two of three targets for seven yards in the Packers' 35-14 loss to the Falcons on Thursday. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/marshawn-lloyd-17795",
-      "pub_date": "2026-09-24T09:53:00Z"
-    },
-    {
-      "player_name": "Kyle Pitts",
-      "sleeper_id": "7553",
-      "gsis_id": "00-0036970",
-      "position": "TE",
-      "team": "ATL",
-      "headline": "Limited to one catch in win",
-      "description": "Pitts secured one of two targets for five yards in the Falcons' 35-14 win over the Packers on Thursday. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/kyle-pitts-15265",
-      "pub_date": "2026-09-24T09:46:00Z"
-    },
-    {
-      "player_name": "Tucker Kraft",
-      "sleeper_id": "9484",
-      "gsis_id": "00-0038996",
-      "position": "TE",
-      "team": "GBP",
-      "headline": "Modest production with four catches",
-      "description": "Kraft secured four of eight targets for 26 yards in the Packers' 35-14 loss to the Falcons on Thursday. He also recovered a fumble. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/tucker-kraft-16649",
-      "pub_date": "2026-09-24T09:43:00Z"
-    },
-    {
-      "player_name": "Brian Robinson",
-      "sleeper_id": "8154",
-      "gsis_id": "00-0037746",
-      "position": "RB",
-      "team": "ATL",
-      "headline": "Gets into end zone in win",
-      "description": "Robinson rushed 10 times for 50 yards and a touchdown and returned two kickoffs for 54 yards in the Falcons' 35-14 win over the Packers on Thursday. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/brian-robinson-15907",
-      "pub_date": "2026-09-24T09:33:00Z"
     }
   ]
 }
