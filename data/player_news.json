@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:57:39Z",
+  "generated_at": "2026-12-23T09:28:59Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
@@ -58,6 +58,28 @@
       "description": "The NFL placed Bateman on the Commissioner Exempt List on Tuesday, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/rashod-bateman-15210",
       "pub_date": "2026-12-22T08:21:00Z"
+    },
+    {
+      "player_name": "Davante Adams",
+      "sleeper_id": "2133",
+      "gsis_id": "00-0031381",
+      "position": "WR",
+      "team": "LAR",
+      "headline": "Listed as limited Tuesday",
+      "description": "Adams (hamstring) was deemed a limited participant in Tuesday's practice walkthrough, John Boyle of the Seahawks&#39; official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/davante-adams-9455",
+      "pub_date": "2026-12-22T05:14:00Z"
+    },
+    {
+      "player_name": "Zach Charbonnet",
+      "sleeper_id": "9753",
+      "gsis_id": "00-0039165",
+      "position": "RB",
+      "team": "SEA",
+      "headline": "Deemed DNP for Tuesday walkthrough",
+      "description": "Charbonnet (concussion) was listed as a non-participant for Tuesday's practice walkthrough, John Boyle of the Seahawks&#39; official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/zach-charbonnet-16897",
+      "pub_date": "2026-12-22T05:06:00Z"
     },
     {
       "player_name": "Joe Burrow",
@@ -12103,83 +12125,6 @@
       "description": "Robinson rushed 10 times for 50 yards and a touchdown and returned two kickoffs for 54 yards in the Falcons' 35-14 win over the Packers on Thursday. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/brian-robinson-15907",
       "pub_date": "2026-09-24T09:33:00Z"
-    },
-    {
-      "player_name": "Michael Penix Jr.",
-      "sleeper_id": "11559",
-      "gsis_id": "00-0039917",
-      "position": "QB",
-      "team": "ATL",
-      "headline": "Stellar in season debut",
-      "description": "Penix completed 18 of 25 passes for 256 yards with one touchdown and one interception while rushing twice for minus-2 yards in the Falcons' 35-14 win over the Packers on Thursday. He also threw a two-point conversion pass. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/michael-penix-17700",
-      "pub_date": "2026-09-24T09:27:00Z"
-    },
-    {
-      "player_name": "Terrance Ferguson",
-      "sleeper_id": "12487",
-      "gsis_id": "00-0040737",
-      "position": "TE",
-      "team": "LAR",
-      "headline": "Full practice Thursday",
-      "description": "Ferguson (ankle) practiced fully Thursday, Sarah Barshop of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/terrance-ferguson-18497",
-      "pub_date": "2026-09-24T04:48:00Z"
-    },
-    {
-      "player_name": "Mike Evans",
-      "sleeper_id": "2216",
-      "gsis_id": "00-0031408",
-      "position": "WR",
-      "team": "SFO",
-      "headline": "Another DNP on Thursday",
-      "description": "Evans (hip) didn't participate in Thursday's practice, Harrison Rich of the San Francisco Chronicle reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/mike-evans-9253",
-      "pub_date": "2026-09-24T04:38:00Z"
-    },
-    {
-      "player_name": "Jonah Coleman",
-      "sleeper_id": "13345",
-      "gsis_id": "00-0041496",
-      "position": "RB",
-      "team": "DEN",
-      "headline": "Sits out another practice",
-      "description": "Coleman (ankle) was listed as a non-participant on Thursday's injury report. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jonah-coleman-19241",
-      "pub_date": "2026-09-24T04:33:00Z"
-    },
-    {
-      "player_name": "Jadarian Price",
-      "sleeper_id": "13286",
-      "gsis_id": "00-0041512",
-      "position": "RB",
-      "team": "SEA",
-      "headline": "Stays limited Thursday",
-      "description": "Price (chest) was limited in practice Thursday, John Boyle of the Seahawks' official site reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jadarian-price-19299",
-      "pub_date": "2026-09-24T04:33:00Z"
-    },
-    {
-      "player_name": "RJ Harvey",
-      "sleeper_id": "12489",
-      "gsis_id": "00-0040730",
-      "position": "RB",
-      "team": "DEN",
-      "headline": "Upgrades to full practice",
-      "description": "Harvey (hamstring) was listed as a full participant on Thursday's injury report. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/rj-harvey-18522",
-      "pub_date": "2026-09-24T04:29:00Z"
-    },
-    {
-      "player_name": "Sam Darnold",
-      "sleeper_id": "4943",
-      "gsis_id": "00-0034869",
-      "position": "QB",
-      "team": "SEA",
-      "headline": "Gets back to full Thursday",
-      "description": "Darnold (glute) was a full practice participant Thursday, John Boyle of the Seahawks' official site reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/sam-darnold-12490",
-      "pub_date": "2026-09-24T04:28:00Z"
     }
   ]
 }
