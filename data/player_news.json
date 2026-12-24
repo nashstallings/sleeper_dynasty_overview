@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:04:40Z",
+  "generated_at": "2026-12-24T09:45:39Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
@@ -77,7 +77,7 @@
       "position": "WR",
       "team": "LAR",
       "headline": "Ruled out for Friday",
-      "description": "Adams (hamstring) had been ruled out for Friday's game at Seattle, Sarah Barshop of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+      "description": "Adams (hamstring) has been ruled out for Friday's game at Seattle, Sarah Barshop of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/davante-adams-9455",
       "pub_date": "2026-12-23T02:37:00Z"
     },
@@ -11971,171 +11971,6 @@
       "description": "Goedert (knee) has been ruled out for Monday's game against the Bears. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/dallas-goedert-12860",
       "pub_date": "2026-09-26T01:01:00Z"
-    },
-    {
-      "player_name": "Tyjae Spears",
-      "sleeper_id": "9508",
-      "gsis_id": "00-0039032",
-      "position": "RB",
-      "team": "TEN",
-      "headline": "Limited in Friday's practice",
-      "description": "Spears (ankle) was listed as limited for Friday's practice, Terry McCormick of TitanInsider reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/tyjae-spears-16941",
-      "pub_date": "2026-09-25T09:14:00Z"
-    },
-    {
-      "player_name": "Tony Pollard",
-      "sleeper_id": "5967",
-      "gsis_id": "00-0035261",
-      "position": "RB",
-      "team": "TEN",
-      "headline": "Will practice fully Friday",
-      "description": "Pollard (ankle) will be a full participant in Friday's practice, Jim Wyatt of the Titans' official site reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/tony-pollard-13590",
-      "pub_date": "2026-09-25T09:12:00Z"
-    },
-    {
-      "player_name": "Quinshon Judkins",
-      "sleeper_id": "12512",
-      "gsis_id": "00-0040784",
-      "position": "RB",
-      "team": "CLE",
-      "headline": "Back at practice Friday",
-      "description": "Judkins (personal) was in uniform for the start of Friday's practice, Zac Jackson reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/quinshon-judkins-18516",
-      "pub_date": "2026-09-25T09:11:00Z"
-    },
-    {
-      "player_name": "Rico Dowdle",
-      "sleeper_id": "7021",
-      "gsis_id": "00-0036139",
-      "position": "RB",
-      "team": "PIT",
-      "headline": "Not practicing Friday",
-      "description": "Dowdle (toe) was not spotted during the open viewing window of Friday's practice, Ray Fittipaldo reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/rico-dowdle-14657",
-      "pub_date": "2026-09-25T08:53:00Z"
-    },
-    {
-      "player_name": "Nico Collins",
-      "sleeper_id": "7569",
-      "gsis_id": "00-0036554",
-      "position": "WR",
-      "team": "HOU",
-      "headline": "Not practicing Friday",
-      "description": "Collins (hamstring) isn't practicing Friday and is slated to miss a second game in a row, Aaron Wilson reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/nico-collins-15200",
-      "pub_date": "2026-09-25T08:49:00Z"
-    },
-    {
-      "player_name": "Drew Lock",
-      "sleeper_id": "5854",
-      "gsis_id": "00-0035704",
-      "position": "QB",
-      "team": "SEA",
-      "headline": "Returning to No. 2 role",
-      "description": "Lock will return to a backup role for Sunday's game at Washington after coach Mike Macdonald said Friday that Sam Darnold (glute) is \"going to play,\" John Boyle of the Seahawks' official site reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/drew-lock-13736",
-      "pub_date": "2026-09-25T03:54:00Z"
-    },
-    {
-      "player_name": "Dallas Goedert",
-      "sleeper_id": "5022",
-      "gsis_id": "00-0034351",
-      "position": "TE",
-      "team": "PHI",
-      "headline": "No practice again Friday",
-      "description": "Goedert (knee) didn't practice Friday. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/dallas-goedert-12860",
-      "pub_date": "2026-09-25T03:34:00Z"
-    },
-    {
-      "player_name": "DeVonta Smith",
-      "sleeper_id": "7525",
-      "gsis_id": "00-0036912",
-      "position": "WR",
-      "team": "PHI",
-      "headline": "Limited at Friday's practice",
-      "description": "Smith (hamstring) practiced in a limited capacity Friday. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/devonta-smith-15406",
-      "pub_date": "2026-09-25T03:28:00Z"
-    },
-    {
-      "player_name": "Saquon Barkley",
-      "sleeper_id": "4866",
-      "gsis_id": "00-0034844",
-      "position": "RB",
-      "team": "PHI",
-      "headline": "Full practice Friday",
-      "description": "Barkley (stinger) was a full practice participant Friday. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/saquon-barkley-12507",
-      "pub_date": "2026-09-25T03:23:00Z"
-    },
-    {
-      "player_name": "Saquon Barkley",
-      "sleeper_id": "4866",
-      "gsis_id": "00-0034844",
-      "position": "RB",
-      "team": "PHI",
-      "headline": "Will wear protective gear Monday",
-      "description": "Barkley (stinger) said Friday that he's \"feeling good\" this week and will wear protective gear around his neck during Monday's contest at Chicago, Dave Zangaro of NBC Sports Philadelphia reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/saquon-barkley-12507",
-      "pub_date": "2026-09-25T02:49:00Z"
-    },
-    {
-      "player_name": "Zach Charbonnet",
-      "sleeper_id": "9753",
-      "gsis_id": "00-0039165",
-      "position": "RB",
-      "team": "SEA",
-      "headline": "May practice next week",
-      "description": "Head coach Mike Macdonald said Friday that Charbonnet (knee) returning to practice next week is potentially \"on the table,\" Corbin Smith of SI.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/zach-charbonnet-16897",
-      "pub_date": "2026-09-25T01:51:00Z"
-    },
-    {
-      "player_name": "Jadarian Price",
-      "sleeper_id": "13286",
-      "gsis_id": "00-0041512",
-      "position": "RB",
-      "team": "SEA",
-      "headline": "Ready for Sunday",
-      "description": "Head coach Mike Macdonald said Friday that Price (shoulder) received \"a ton of reps\" in practice this week and will be \"full go\" Sunday in Washington, Gregg Bell of The Tacoma News Tribune reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jadarian-price-19299",
-      "pub_date": "2026-09-25T01:45:00Z"
-    },
-    {
-      "player_name": "Jonah Coleman",
-      "sleeper_id": "13345",
-      "gsis_id": "00-0041496",
-      "position": "RB",
-      "team": "DEN",
-      "headline": "Won't play this week",
-      "description": "Coleman (ankle) has been ruled out for Sunday's game against the Rams. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jonah-coleman-19241",
-      "pub_date": "2026-09-25T01:40:00Z"
-    },
-    {
-      "player_name": "Sam Darnold",
-      "sleeper_id": "4943",
-      "gsis_id": "00-0034869",
-      "position": "QB",
-      "team": "SEA",
-      "headline": "Returning to action Sunday",
-      "description": "Coach Mike Macdonald said Friday that Darnold (glute) is \"going to play\" Sunday at Washington, Curtis Crabtree of Fox 13 Seattle reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/sam-darnold-12490",
-      "pub_date": "2026-09-25T01:35:00Z"
-    },
-    {
-      "player_name": "Jonah Coleman",
-      "sleeper_id": "13345",
-      "gsis_id": "00-0041496",
-      "position": "RB",
-      "team": "DEN",
-      "headline": "Present for practice",
-      "description": "Coleman (ankle) returned to practice Friday, Zac Stevens of DNVR Sports reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jonah-coleman-19241",
-      "pub_date": "2026-09-25T01:34:00Z"
     }
   ]
 }
