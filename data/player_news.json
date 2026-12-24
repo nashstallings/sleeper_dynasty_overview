@@ -1,9 +1,53 @@
 {
-  "generated_at": "2026-12-24T09:45:39Z",
+  "generated_at": "2026-12-24T18:12:38Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Chase Brown",
+      "sleeper_id": "9224",
+      "gsis_id": "00-0038597",
+      "position": "RB",
+      "team": "CIN",
+      "headline": "Set to be listed as questionable",
+      "description": "Head coach Zac Taylor said that Brown (ankle) will be listed as questionable for Saturday's game against the Colts, Geoff Hobson of the Bengals' official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/chase-brown-16934",
+      "pub_date": "2026-12-24T09:30:00Z"
+    },
+    {
+      "player_name": "Bijan Robinson",
+      "sleeper_id": "9509",
+      "gsis_id": "00-0038542",
+      "position": "RB",
+      "team": "ATL",
+      "headline": "Not spotted at Thursday's practice",
+      "description": "Robinson (knee) wasn't present during the portion of Thursday's practice open to the media, Marc Raimondi of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/bijan-robinson-16739",
+      "pub_date": "2026-12-24T09:23:00Z"
+    },
+    {
+      "player_name": "Bucky Irving",
+      "sleeper_id": "11584",
+      "gsis_id": "00-0039361",
+      "position": "RB",
+      "team": "TBB",
+      "headline": "Not present for Thursday's practice",
+      "description": "Irving (personal/ankle) wasn't spotted at Thursday's practice, River Wells of SI.com reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/bucky-irving-17784",
+      "pub_date": "2026-12-24T09:08:00Z"
+    },
+    {
+      "player_name": "Ollie Gordon II",
+      "sleeper_id": "12495",
+      "gsis_id": "00-0040198",
+      "position": "RB",
+      "team": "MIA",
+      "headline": "Set for another limited practice",
+      "description": "Head coach Jeff Hafley said that Gordon (ankle) will remain a limited participant in Thursday's practice, but the running back is \"hopeful\" to play Sunday versus the Chargers, Marcel Louis-Jacques of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/ollie-gordon-18450",
+      "pub_date": "2026-12-24T07:46:00Z"
+    },
     {
       "player_name": "Jake Ferguson",
       "sleeper_id": "8110",
