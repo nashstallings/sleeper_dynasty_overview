@@ -1,9 +1,31 @@
 {
-  "generated_at": "2026-12-25T09:48:11Z",
+  "generated_at": "2026-12-25T18:13:52Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Drake Maye",
+      "sleeper_id": "11564",
+      "gsis_id": "00-0039851",
+      "position": "QB",
+      "team": "NEP",
+      "headline": "Could practice during Week 17 prep",
+      "description": "Maye (fibula) could return to practice ahead of the Patriots' Week 17 game against the Broncos, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/drake-maye-17673",
+      "pub_date": "2026-12-25T09:22:00Z"
+    },
+    {
+      "player_name": "Tommy DeVito",
+      "sleeper_id": "11292",
+      "gsis_id": "00-0038476",
+      "position": "QB",
+      "team": "NEP",
+      "headline": "Expected to start at QB on Sunday",
+      "description": "DeVito (chest/ribs) is expected to start Sunday's game against the Jets, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/tommy-devito-16797",
+      "pub_date": "2026-12-25T09:20:00Z"
+    },
     {
       "player_name": "Tanner McKee",
       "sleeper_id": "9230",
@@ -12048,39 +12070,6 @@
       "description": "Walker rushed 18 times for 70 yards and a touchdown while catching both of his targets for three yards and a touchdown in Sunday's 24-10 win over the Dolphins. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/kenneth-walker-15909",
       "pub_date": "2026-09-27T01:32:00Z"
-    },
-    {
-      "player_name": "Tyson Bagent",
-      "sleeper_id": "11256",
-      "gsis_id": "00-0038416",
-      "position": "QB",
-      "team": "CHI",
-      "headline": "Listed as questionable for Monday",
-      "description": "Bagent (concussion) was a full participant in Saturday's practice but is listed as questionable for Monday's game against the Eagles. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/tyson-bagent-16946",
-      "pub_date": "2026-09-26T12:01:00Z"
-    },
-    {
-      "player_name": "Caleb Williams",
-      "sleeper_id": "11560",
-      "gsis_id": "00-0039918",
-      "position": "QB",
-      "team": "CHI",
-      "headline": "Ruled out for Monday",
-      "description": "Williams (hamstring) has been ruled out for Monday's game against the Eagles. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/caleb-williams-17695",
-      "pub_date": "2026-09-26T11:58:00Z"
-    },
-    {
-      "player_name": "Tyson Bagent",
-      "sleeper_id": "11256",
-      "gsis_id": "00-0038416",
-      "position": "QB",
-      "team": "CHI",
-      "headline": "Cleared to practice Saturday",
-      "description": "Bagent (concussion) will be back at practice Saturday after progressing through the league's concussion protocol, Kevin Fishbain of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/tyson-bagent-16946",
-      "pub_date": "2026-09-26T09:59:00Z"
     }
   ]
 }
