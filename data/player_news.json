@@ -1,9 +1,53 @@
 {
-  "generated_at": "2026-12-25T01:01:09Z",
+  "generated_at": "2026-12-25T09:48:11Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Tanner McKee",
+      "sleeper_id": "9230",
+      "gsis_id": "00-0038400",
+      "position": "QB",
+      "team": "PHI",
+      "headline": "Lackluster showing in start",
+      "description": "McKee completed 14 of 26 passes for 119 yards with no touchdowns or interceptions and rushed once for five yards in the Eagles' 17-13 loss to the Texans on Thursday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/tanner-mckee-16686",
+      "pub_date": "2026-12-24T09:56:00Z"
+    },
+    {
+      "player_name": "Marvin Harrison Jr.",
+      "sleeper_id": "11628",
+      "gsis_id": "00-0039849",
+      "position": "WR",
+      "team": "HOU",
+      "headline": "Game-winning TD grab Thursday",
+      "description": "Harrison secured six of eight targets for 66 yards and a touchdown in the Texans' 17-13 win over the Eagles on Thursday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/marvin-harrison-17674",
+      "pub_date": "2026-12-24T09:47:00Z"
+    },
+    {
+      "player_name": "Tank Bigsby",
+      "sleeper_id": "9225",
+      "gsis_id": "00-0038555",
+      "position": "RB",
+      "team": "PHI",
+      "headline": "Efficient performance in expanded role",
+      "description": "Bigsby rushed 12 times for 69 yards and a touchdown and brought in both targets for minus-12 yards in the Eagles' 17-13 loss to the Texans on Thursday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/tank-bigsby-16705",
+      "pub_date": "2026-12-24T09:40:00Z"
+    },
+    {
+      "player_name": "Woody Marks",
+      "sleeper_id": "12474",
+      "gsis_id": "00-0040583",
+      "position": "RB",
+      "team": "HOU",
+      "headline": "Navigates ankle issue in win",
+      "description": "Marks rushed 17 times for 68 yards and brought in both targets for 11 yards in the Texans' 17-13 win over the Eagles on Thursday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/woody-marks-18449",
+      "pub_date": "2026-12-24T09:33:00Z"
+    },
     {
       "player_name": "Chase Brown",
       "sleeper_id": "9224",
@@ -14,6 +58,17 @@
       "description": "Head coach Zac Taylor said that Brown (ankle) will be listed as questionable for Saturday's game against the Colts, Geoff Hobson of the Bengals' official site reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/chase-brown-16934",
       "pub_date": "2026-12-24T09:30:00Z"
+    },
+    {
+      "player_name": "C.J. Stroud",
+      "sleeper_id": "9758",
+      "gsis_id": "00-0039163",
+      "position": "QB",
+      "team": "HOU",
+      "headline": "Two TD strikes in win",
+      "description": "Stroud completed 16 of 28 passes for 114 yards with two touchdowns and no interceptions and rushed five times for 15 yards in the Texans' 17-13 win over the Eagles on Thursday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/cj-stroud-16886",
+      "pub_date": "2026-12-24T09:26:00Z"
     },
     {
       "player_name": "Bijan Robinson",
@@ -12026,39 +12081,6 @@
       "description": "Bagent (concussion) will be back at practice Saturday after progressing through the league's concussion protocol, Kevin Fishbain of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/tyson-bagent-16946",
       "pub_date": "2026-09-26T09:59:00Z"
-    },
-    {
-      "player_name": "Zay Flowers",
-      "sleeper_id": "9997",
-      "gsis_id": "00-0039064",
-      "position": "WR",
-      "team": "BAL",
-      "headline": "Could be limited if active",
-      "description": "Flowers (hamstring) is expected to \"test his injury\" prior to Sunday's game against the Cowboys, and if he suits up he \"will likely be on a pitch count,\" Jeremy Fowler of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/zay-flowers-16919",
-      "pub_date": "2026-09-26T07:19:00Z"
-    },
-    {
-      "player_name": "Jonah Coleman",
-      "sleeper_id": "13345",
-      "gsis_id": "00-0041496",
-      "position": "RB",
-      "team": "DEN",
-      "headline": "Lands on injured reserve",
-      "description": "Coleman (ankle) is being placed on injured reserve Saturday, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jonah-coleman-19241",
-      "pub_date": "2026-09-26T01:37:00Z"
-    },
-    {
-      "player_name": "DeVonta Smith",
-      "sleeper_id": "7525",
-      "gsis_id": "00-0036912",
-      "position": "WR",
-      "team": "PHI",
-      "headline": "Good to go against Chicago",
-      "description": "Smith (hamstring) does not carry an injury designation into Monday's game against the Bears. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/devonta-smith-15406",
-      "pub_date": "2026-09-26T01:04:00Z"
     }
   ]
 }
