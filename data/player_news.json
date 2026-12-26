@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:13:52Z",
+  "generated_at": "2026-12-26T00:49:55Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
@@ -25,6 +25,61 @@
       "description": "DeVito (chest/ribs) is expected to start Sunday's game against the Jets, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/tommy-devito-16797",
       "pub_date": "2026-12-25T09:20:00Z"
+    },
+    {
+      "player_name": "Bhayshul Tuten",
+      "sleeper_id": "12490",
+      "gsis_id": "00-0040719",
+      "position": "RB",
+      "team": "JAC",
+      "headline": "Set to play in Week 16",
+      "description": "Tuten (ankle/foot) doesn't have a designation for Sunday's contest at Dallas. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/bhayshul-tuten-18524",
+      "pub_date": "2026-12-25T04:07:00Z"
+    },
+    {
+      "player_name": "Kyle Monangai",
+      "sleeper_id": "12534",
+      "gsis_id": "00-0040236",
+      "position": "RB",
+      "team": "CHI",
+      "headline": "To undergo MRI on knee injury",
+      "description": "Monangai will undergo an MRI on Saturday to determine the extent of the left knee injury that he suffered during Friday's 21-19 win against the Packers, Ian Rapoport of NFL Network reports. After initial testing, Monangai's ACL is intact, but the situation is less clear for his meniscus and MCL. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/kyle-monangai-18520",
+      "pub_date": "2026-12-25T02:55:00Z"
+    },
+    {
+      "player_name": "Colston Loveland",
+      "sleeper_id": "12517",
+      "gsis_id": "00-0040126",
+      "position": "TE",
+      "team": "CHI",
+      "headline": "Three catches in return to action",
+      "description": "Loveland caught three of five targets for 22 yards in Friday's 21-19 win over the Packers. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/colston-loveland-18460",
+      "pub_date": "2026-12-25T02:25:00Z"
+    },
+    {
+      "player_name": "Luther Burden III",
+      "sleeper_id": "12519",
+      "gsis_id": "00-0040735",
+      "position": "WR",
+      "team": "CHI",
+      "headline": "Just three grabs in win over Packers",
+      "description": "Burden caught three of four targets for 22 yards in Friday's 21-19 win over Green Bay. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/luther-burden-18548",
+      "pub_date": "2026-12-25T02:20:00Z"
+    },
+    {
+      "player_name": "Rome Odunze",
+      "sleeper_id": "11620",
+      "gsis_id": "00-0039919",
+      "position": "WR",
+      "team": "CHI",
+      "headline": "Gets into end zone in Christmas Day win",
+      "description": "Odunze caught both his targets for 16 yards and a touchdown in Friday's 21-19 win over the Packers. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/rome-odunze-17020",
+      "pub_date": "2026-12-25T02:18:00Z"
     },
     {
       "player_name": "Tanner McKee",
