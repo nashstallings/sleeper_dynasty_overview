@@ -1,9 +1,53 @@
 {
-  "generated_at": "2026-12-26T17:14:21Z",
+  "generated_at": "2026-12-26T21:18:13Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Amon-Ra St. Brown",
+      "sleeper_id": "7547",
+      "gsis_id": "00-0036963",
+      "position": "WR",
+      "team": "DET",
+      "headline": "Questionable for MNF",
+      "description": "St. Brown (ribs) is listed as questionable for Monday's game against the Giants. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/amon-ra-st-brown-15332",
+      "pub_date": "2026-12-26T12:53:00Z"
+    },
+    {
+      "player_name": "Samaje Perine",
+      "sleeper_id": "4147",
+      "gsis_id": "00-0033526",
+      "position": "RB",
+      "team": "CIN",
+      "headline": "Cincinnati's RB1 sans Brown",
+      "description": "Perine is on track to be the Bengals' top running back against the Colts on Saturday due to the absence of Chase Brown (ankle), Charlie Goldsmith of Fox 19 Now Cincinnati reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/samaje-perine-11698",
+      "pub_date": "2026-12-26T12:14:00Z"
+    },
+    {
+      "player_name": "Chase Brown",
+      "sleeper_id": "9224",
+      "gsis_id": "00-0038597",
+      "position": "RB",
+      "team": "CIN",
+      "headline": "Inactive for Saturday's game",
+      "description": "Brown (ankle) is inactive for Saturday's game against the Colts, Mike Petraglia of CLNSCincy.com reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/chase-brown-16934",
+      "pub_date": "2026-12-26T12:09:00Z"
+    },
+    {
+      "player_name": "Chase Brown",
+      "sleeper_id": "9224",
+      "gsis_id": "00-0038597",
+      "position": "RB",
+      "team": "CIN",
+      "headline": "Expected to play Saturday",
+      "description": "Brown (ankle) is expected to play Saturday against the Colts, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/chase-brown-16934",
+      "pub_date": "2026-12-26T11:11:00Z"
+    },
     {
       "player_name": "Davante Adams",
       "sleeper_id": "2133",
@@ -14,6 +58,17 @@
       "description": "When asked how close Adams was to being able to play in Friday's 20-13 loss to the Seahawks, coach Sean McVay noted that the wideout went through individual drills during practice Wednesday, but by the time he got into team periods, he \"still felt that grabbing\" in his hamstring, Sarah Barshop of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/davante-adams-9455",
       "pub_date": "2026-12-26T05:48:00Z"
+    },
+    {
+      "player_name": "Daniel Jones",
+      "sleeper_id": "5870",
+      "gsis_id": "00-0035710",
+      "position": "QB",
+      "team": "IND",
+      "headline": "Elevated from practice squad",
+      "description": "Jones was elevated from Atlanta's practice squad Saturday ahead of Sunday's game against the Buccaneers. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/daniel-jones-13491",
+      "pub_date": "2026-12-26T01:05:00Z"
     },
     {
       "player_name": "Matthew Stafford",
