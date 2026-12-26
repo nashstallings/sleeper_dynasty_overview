@@ -1,9 +1,53 @@
 {
-  "generated_at": "2026-12-26T00:49:55Z",
+  "generated_at": "2026-12-26T09:20:04Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Matthew Stafford",
+      "sleeper_id": "421",
+      "gsis_id": "00-0026498",
+      "position": "QB",
+      "team": "LAR",
+      "headline": "Ragged performance in Week 16 loss",
+      "description": "Stafford completed 24 of 41 passes for 191 yards with no touchdowns and two interceptions and rushed once for no gain in the Rams' 20-13 loss to the Seahawks on Friday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/matthew-stafford-5971",
+      "pub_date": "2026-12-25T10:16:00Z"
+    },
+    {
+      "player_name": "Sam Darnold",
+      "sleeper_id": "4943",
+      "gsis_id": "00-0034869",
+      "position": "QB",
+      "team": "SEA",
+      "headline": "Efficient performance in win",
+      "description": "Darnold completed 19 of 23 passes for 173 yards with one touchdown and no interceptions and rushed twice for three yards in the Seahawks' 20-13 win over the Rams on Friday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/sam-darnold-12490",
+      "pub_date": "2026-12-25T10:10:00Z"
+    },
+    {
+      "player_name": "Kyren Williams",
+      "sleeper_id": "8150",
+      "gsis_id": "00-0037840",
+      "position": "RB",
+      "team": "LAR",
+      "headline": "Modest role again in Week 16",
+      "description": "Williams rushed four times for 14 yards and brought in six of nine targets for 32 yards in the Rams' 20-13 loss to the Seahawks on Friday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/kyren-williams-15807",
+      "pub_date": "2026-12-25T09:47:00Z"
+    },
+    {
+      "player_name": "Emanuel Wilson",
+      "sleeper_id": "11435",
+      "gsis_id": "00-0038797",
+      "position": "RB",
+      "team": "SEA",
+      "headline": "Thrives in spot start",
+      "description": "Wilson rushed 24 times for 113 yards and brought in both targets for six yards in the Seahawks' 20-13 win over the Rams on Friday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/emanuel-wilson-17593",
+      "pub_date": "2026-12-25T09:40:00Z"
+    },
     {
       "player_name": "Drake Maye",
       "sleeper_id": "11564",
@@ -24,6 +68,17 @@
       "headline": "Expected to start at QB on Sunday",
       "description": "DeVito (chest/ribs) is expected to start Sunday's game against the Jets, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/tommy-devito-16797",
+      "pub_date": "2026-12-25T09:20:00Z"
+    },
+    {
+      "player_name": "Blake Corum",
+      "sleeper_id": "11586",
+      "gsis_id": "00-0039738",
+      "position": "RB",
+      "team": "LAR",
+      "headline": "Scores rush TD in Week 16 loss",
+      "description": "Corum rushed 13 times for 56 yards and a touchdown and brought in three of four targets for nine yards in the Rams' 20-13 loss to the Seahawks on Friday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/blake-corum-17690",
       "pub_date": "2026-12-25T09:20:00Z"
     },
     {
@@ -11916,215 +11971,6 @@
       "description": "Nix completed 17 of 34 passes for 186 yards, two touchdowns and one interception in Sunday's 30-26 win over the Rams. He also rushed four times for seven yards and a touchdown in addition to throwing two successful two-point conversions. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/bo-nix-16995",
       "pub_date": "2026-09-27T09:28:00Z"
-    },
-    {
-      "player_name": "DJ Moore",
-      "sleeper_id": "4983",
-      "gsis_id": "00-0034827",
-      "position": "WR",
-      "team": "BUF",
-      "headline": "Active for Week 3",
-      "description": "Moore (shoulder) is listed as active for Sunday's game against the Chargers. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/dj-moore-12477",
-      "pub_date": "2026-09-27T08:44:00Z"
-    },
-    {
-      "player_name": "Michael Pittman",
-      "sleeper_id": "6819",
-      "gsis_id": "00-0036252",
-      "position": "WR",
-      "team": "PIT",
-      "headline": "Deemed active for Week 3",
-      "description": "Pittman (foot) is active for Sunday's game against the Bengals, Alan Saunders of SteelersNow.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/michael-pittman-14378",
-      "pub_date": "2026-09-27T08:44:00Z"
-    },
-    {
-      "player_name": "Tyjae Spears",
-      "sleeper_id": "9508",
-      "gsis_id": "00-0039032",
-      "position": "RB",
-      "team": "TEN",
-      "headline": "Active Sunday",
-      "description": "Spears (ankle) is listed as active Sunday at the Giants, Jim Wyatt of the Titans' official site reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/tyjae-spears-16941",
-      "pub_date": "2026-09-27T08:42:00Z"
-    },
-    {
-      "player_name": "Jaylen Warren",
-      "sleeper_id": "8228",
-      "gsis_id": "00-0037228",
-      "position": "RB",
-      "team": "PIT",
-      "headline": "Cleared to play Sunday",
-      "description": "Warren (shoulder) is active for Sunday's game against the Bengals, Alan Saunders of SteelersNow.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jaylen-warren-15984",
-      "pub_date": "2026-09-27T08:41:00Z"
-    },
-    {
-      "player_name": "Jalen Coker",
-      "sleeper_id": "11646",
-      "gsis_id": "00-0039491",
-      "position": "WR",
-      "team": "CAR",
-      "headline": "Active in Week 3",
-      "description": "Coker (ankle) is listed as active Sunday at Cleveland, Darin Gantt of the Panthers' official site reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jalen-coker-17976",
-      "pub_date": "2026-09-27T08:40:00Z"
-    },
-    {
-      "player_name": "RJ Harvey",
-      "sleeper_id": "12489",
-      "gsis_id": "00-0040730",
-      "position": "RB",
-      "team": "DEN",
-      "headline": "Cleared to return vs. Rams",
-      "description": "Harvey has been cleared to return to Sunday's game against the Rams after passing a concussion evaluation, Chris Tomasson of the Denver Gazette reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/rj-harvey-18522",
-      "pub_date": "2026-09-27T07:59:00Z"
-    },
-    {
-      "player_name": "RJ Harvey",
-      "sleeper_id": "12489",
-      "gsis_id": "00-0040730",
-      "position": "RB",
-      "team": "DEN",
-      "headline": "Getting evaluated for concussion",
-      "description": "Harvey is being evaluated for a concussion, Parker Gabriel of the Denver Post reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/rj-harvey-18522",
-      "pub_date": "2026-09-27T07:47:00Z"
-    },
-    {
-      "player_name": "Dak Prescott",
-      "sleeper_id": "3294",
-      "gsis_id": "00-0033077",
-      "position": "QB",
-      "team": "DAL",
-      "headline": "Quiet day in wild Week 3 loss",
-      "description": "Prescott completed 25 of 40 passes for 276 yards and a touchdown in Sunday's 34-31 loss to the Ravens. He added 19 rushing yards on four carries and also threw a two-point conversion to CeeDee Lamb. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/dak-prescott-11008",
-      "pub_date": "2026-09-27T07:11:00Z"
-    },
-    {
-      "player_name": "Jakobi Meyers",
-      "sleeper_id": "5947",
-      "gsis_id": "00-0034960",
-      "position": "WR",
-      "team": "JAC",
-      "headline": "Finds paydirt in blowout win",
-      "description": "Meyers caught seven of eight targets for 64 yards and a touchdown during Sunday's 35-6 win over New England. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jakobi-meyers-13517",
-      "pub_date": "2026-09-27T07:09:00Z"
-    },
-    {
-      "player_name": "George Pickens",
-      "sleeper_id": "8137",
-      "gsis_id": "00-0037247",
-      "position": "WR",
-      "team": "DAL",
-      "headline": "Season-high volume in loss to Ravens",
-      "description": "Pickens caught seven of 11 targets for 82 yards in Sunday's 34-31 loss to Baltimore. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/george-pickens-15853",
-      "pub_date": "2026-09-27T07:04:00Z"
-    },
-    {
-      "player_name": "Jaxon Smith-Njigba",
-      "sleeper_id": "9488",
-      "gsis_id": "00-0038543",
-      "position": "WR",
-      "team": "SEA",
-      "headline": "Another massive performance Sunday",
-      "description": "Smith-Njigba caught 10 of 14 targets for 128 yards and two touchdowns in Sunday's 33-31 loss to the Commanders. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jaxon-smith-njigba-16654",
-      "pub_date": "2026-09-27T04:26:00Z"
-    },
-    {
-      "player_name": "Baker Mayfield",
-      "sleeper_id": "4892",
-      "gsis_id": "00-0034855",
-      "position": "QB",
-      "team": "TBB",
-      "headline": "Hurts hand late against Vikings",
-      "description": "Mayfield left the field accompanied by training staff in the fourth quarter of Sunday's game against the Vikings after sustaining an apparent hand injury, Brianna Dix of the Buccaneers' official site reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/baker-mayfield-12619",
-      "pub_date": "2026-09-27T04:23:00Z"
-    },
-    {
-      "player_name": "Sam Darnold",
-      "sleeper_id": "4943",
-      "gsis_id": "00-0034869",
-      "position": "QB",
-      "team": "SEA",
-      "headline": "Tosses four TDs in return to lineup",
-      "description": "Darnold completed 31 of 45 passes for 379 yards and four touchdowns with two interceptions in Sunday's 33-31 loss to the Commanders. He added five yards on his only carry. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/sam-darnold-12490",
-      "pub_date": "2026-09-27T04:21:00Z"
-    },
-    {
-      "player_name": "Jack Bech",
-      "sleeper_id": "12483",
-      "gsis_id": "00-0040729",
-      "position": "WR",
-      "team": "LVR",
-      "headline": "IR stint expected",
-      "description": "Bech suffered a broken forearm in Sunday's game against the Saints and is expected to go on injured reserve, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jack-bech-18457",
-      "pub_date": "2026-09-27T04:10:00Z"
-    },
-    {
-      "player_name": "Justin Herbert",
-      "sleeper_id": "6797",
-      "gsis_id": "00-0036355",
-      "position": "QB",
-      "team": "LAC",
-      "headline": "Uneven performance in loss",
-      "description": "Herbert completed 20 of 34 passes for 226 yards with one touchdown and one interception and rushed four times for 17 yards in the Chargers' 24-16 loss to the Bills on Sunday. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/justin-herbert-14446",
-      "pub_date": "2026-09-27T04:10:00Z"
-    },
-    {
-      "player_name": "Mike Evans",
-      "sleeper_id": "2216",
-      "gsis_id": "00-0031408",
-      "position": "WR",
-      "team": "SFO",
-      "headline": "Anticipates playing Sunday",
-      "description": "Evans (hip) intends to play Sunday versus the Cardinals, Jeremy Fowler of ESPN reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/mike-evans-9253",
-      "pub_date": "2026-09-27T04:06:00Z"
-    },
-    {
-      "player_name": "Breece Hall",
-      "sleeper_id": "8155",
-      "gsis_id": "00-0038120",
-      "position": "RB",
-      "team": "NYJ",
-      "headline": "Uncertain about severity of injury",
-      "description": "Hall (thigh) outlined that he \"felt something\" when running before departing Sunday's 31-24 loss to the Lions, Brian Costello of the New York Post reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/breece-hall-15810",
-      "pub_date": "2026-09-27T01:40:00Z"
-    },
-    {
-      "player_name": "Rashee Rice",
-      "sleeper_id": "10229",
-      "gsis_id": "00-0039067",
-      "position": "WR",
-      "team": "KCC",
-      "headline": "Target share continues to trend up",
-      "description": "Rice caught seven of nine targets for 88 yards in Sunday's 24-10 win over the Dolphins. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/rashee-rice-16963",
-      "pub_date": "2026-09-27T01:33:00Z"
-    },
-    {
-      "player_name": "Kenneth Walker III",
-      "sleeper_id": "8151",
-      "gsis_id": "00-0038134",
-      "position": "RB",
-      "team": "KCC",
-      "headline": "Another two-TD effort in Week 3",
-      "description": "Walker rushed 18 times for 70 yards and a touchdown while catching both of his targets for three yards and a touchdown in Sunday's 24-10 win over the Dolphins. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/kenneth-walker-15909",
-      "pub_date": "2026-09-27T01:32:00Z"
     }
   ]
 }
