@@ -1,9 +1,64 @@
 {
-  "generated_at": "2026-12-27T12:32:40Z",
+  "generated_at": "2026-12-27T19:22:43Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Geno Smith",
+      "sleeper_id": "1373",
+      "gsis_id": "00-0030565",
+      "position": "QB",
+      "team": "NYJ",
+      "headline": "Exits game with knee injury",
+      "description": "Smith is questionable to return to Sunday's game against the Patriots due to a left knee injury. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/geno-smith-8743",
+      "pub_date": "2026-12-27T10:45:00Z"
+    },
+    {
+      "player_name": "Jalen Coker",
+      "sleeper_id": "11646",
+      "gsis_id": "00-0039491",
+      "position": "WR",
+      "team": "CAR",
+      "headline": "Active in Week 16",
+      "description": "Coker (quadriceps) is listed as active Sunday at Pittsburgh, Joe Person of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/jalen-coker-17976",
+      "pub_date": "2026-12-27T08:42:00Z"
+    },
+    {
+      "player_name": "Tommy DeVito",
+      "sleeper_id": "11292",
+      "gsis_id": "00-0038476",
+      "position": "QB",
+      "team": "NEP",
+      "headline": "Active for Sunday's game versus Jets",
+      "description": "DeVito (chest/ribs) is listed as active for Sunday's game against the Jets. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/tommy-devito-16797",
+      "pub_date": "2026-12-27T08:39:00Z"
+    },
+    {
+      "player_name": "Rhamondre Stevenson",
+      "sleeper_id": "7611",
+      "gsis_id": "00-0036875",
+      "position": "RB",
+      "team": "NEP",
+      "headline": "Active for Sunday's game",
+      "description": "Stevenson (knee) is listed as active for Sunday's game against the Jets. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/rhamondre-stevenson-15372",
+      "pub_date": "2026-12-27T08:37:00Z"
+    },
+    {
+      "player_name": "Amon-Ra St. Brown",
+      "sleeper_id": "7547",
+      "gsis_id": "00-0036963",
+      "position": "WR",
+      "team": "DET",
+      "headline": "Week 16 status still TBD",
+      "description": "St. Brown (ribs) remains listed as questionable but believes he can play in Monday's game against the Giants, though the Lions aren't yet confident that the wideout will be available, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/amon-ra-st-brown-15332",
+      "pub_date": "2026-12-27T08:33:00Z"
+    },
     {
       "player_name": "Bucky Irving",
       "sleeper_id": "11584",
