@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:18:13Z",
+  "generated_at": "2026-12-27T03:56:51Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
@@ -49,6 +49,17 @@
       "pub_date": "2026-12-26T11:11:00Z"
     },
     {
+      "player_name": "Anthony Richardson",
+      "sleeper_id": "9229",
+      "gsis_id": "00-0039164",
+      "position": "QB",
+      "team": "IND",
+      "headline": "Will start Week 17",
+      "description": "Colts head coach Shane Steichen said Richardson will start Week 17 against the Browns, Kevin Bowen of 107.5 The Fan reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/anthony-richardson-16653",
+      "pub_date": "2026-12-26T05:52:00Z"
+    },
+    {
       "player_name": "Davante Adams",
       "sleeper_id": "2133",
       "gsis_id": "00-0031381",
@@ -58,6 +69,28 @@
       "description": "When asked how close Adams was to being able to play in Friday's 20-13 loss to the Seahawks, coach Sean McVay noted that the wideout went through individual drills during practice Wednesday, but by the time he got into team periods, he \"still felt that grabbing\" in his hamstring, Sarah Barshop of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/davante-adams-9455",
       "pub_date": "2026-12-26T05:48:00Z"
+    },
+    {
+      "player_name": "Anthony Richardson",
+      "sleeper_id": "9229",
+      "gsis_id": "00-0039164",
+      "position": "QB",
+      "team": "IND",
+      "headline": "Back in Saturday's game after brief exit",
+      "description": "Richardson (left elbow) returned to Saturday's game against the Colts, James Boyd of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/anthony-richardson-16653",
+      "pub_date": "2026-12-26T04:05:00Z"
+    },
+    {
+      "player_name": "Anthony Richardson",
+      "sleeper_id": "9229",
+      "gsis_id": "00-0039164",
+      "position": "QB",
+      "team": "IND",
+      "headline": "Heads to locker room Saturday",
+      "description": "Richardson headed to the locker room during Saturday's game against the Bengals after appearing to injure his left arm, Kevin Bowen of 107.5 The Fan reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/anthony-richardson-16653",
+      "pub_date": "2026-12-26T03:57:00Z"
     },
     {
       "player_name": "Daniel Jones",
@@ -11905,61 +11938,6 @@
       "description": "Pittman caught two passes on five targets for 16 yards in Sunday's 30-27 win over the Bengals. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/michael-pittman-14378",
       "pub_date": "2026-09-28T06:16:00Z"
-    },
-    {
-      "player_name": "Rico Dowdle",
-      "sleeper_id": "7021",
-      "gsis_id": "00-0036139",
-      "position": "RB",
-      "team": "PIT",
-      "headline": "Sits out walk-through session",
-      "description": "Dowdle (toe) wasn't present for Monday's walkthrough practice, Brooke Pryor of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/rico-dowdle-14657",
-      "pub_date": "2026-09-28T01:46:00Z"
-    },
-    {
-      "player_name": "Mike Evans",
-      "sleeper_id": "2216",
-      "gsis_id": "00-0031408",
-      "position": "WR",
-      "team": "SFO",
-      "headline": "Day-to-day with rib strain",
-      "description": "Evans is considered day-to-day after sustaining a rib strain during Sunday's 36-30 win over the Cardinals, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/mike-evans-9253",
-      "pub_date": "2026-09-28T01:31:00Z"
-    },
-    {
-      "player_name": "Zach Ertz",
-      "sleeper_id": "1339",
-      "gsis_id": "00-0030061",
-      "position": "TE",
-      "team": "PHI",
-      "headline": "Called up to play Monday night",
-      "description": "The Eagles elevated Ertz from the practice squad ahead of Monday's game against the Bears. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/zach-ertz-8781",
-      "pub_date": "2026-09-28T01:19:00Z"
-    },
-    {
-      "player_name": "De'Von Achane",
-      "sleeper_id": "9226",
-      "gsis_id": "00-0039040",
-      "position": "RB",
-      "team": "MIA",
-      "headline": "Shifts to IR",
-      "description": "The Dolphins placed Achane (knee) on injured reserve Monday. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/devon-achane-16661",
-      "pub_date": "2026-09-28T01:11:00Z"
-    },
-    {
-      "player_name": "Jameis Winston",
-      "sleeper_id": "2306",
-      "gsis_id": "00-0031503",
-      "position": "QB",
-      "team": "NYG",
-      "headline": "Retaining starting job",
-      "description": "Head coach John Harbaugh reaffirmed that Winston is the Giants' starting quarterback after the team acquired J.J. McCarthy from the Vikings on Monday, Evan Barnes of Newsday reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jameis-winston-10037",
-      "pub_date": "2026-09-28T01:05:00Z"
     }
   ]
 }
