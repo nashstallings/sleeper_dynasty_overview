@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:22:43Z",
+  "generated_at": "2026-12-28T00:30:46Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
@@ -60,6 +60,28 @@
       "pub_date": "2026-12-27T08:33:00Z"
     },
     {
+      "player_name": "Chris Olave",
+      "sleeper_id": "8144",
+      "gsis_id": "00-0037239",
+      "position": "WR",
+      "team": "NOS",
+      "headline": "Makes impact on limited volume",
+      "description": "Olave caught three of five targets for 79 yards and a touchdown in Sunday's 41-16 win over the Cardinals. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/chris-olave-15895",
+      "pub_date": "2026-12-27T04:29:00Z"
+    },
+    {
+      "player_name": "Rhamondre Stevenson",
+      "sleeper_id": "7611",
+      "gsis_id": "00-0036875",
+      "position": "RB",
+      "team": "NEP",
+      "headline": "Limited production in 34-0 loss",
+      "description": "Stevenson (knee) rushed six times for 25 yards and caught all four of his targets for 19 yards in Sunday's 34-0 loss to the Jets. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/rhamondre-stevenson-15372",
+      "pub_date": "2026-12-27T04:27:00Z"
+    },
+    {
       "player_name": "Bucky Irving",
       "sleeper_id": "11584",
       "gsis_id": "00-0039361",
@@ -69,6 +91,39 @@
       "description": "Irving (personal) isn't expected to play again this season, according to Adam Schefter of ESPN. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/bucky-irving-17784",
       "pub_date": "2026-12-27T04:18:00Z"
+    },
+    {
+      "player_name": "Ollie Gordon II",
+      "sleeper_id": "12495",
+      "gsis_id": "00-0040198",
+      "position": "RB",
+      "team": "MIA",
+      "headline": "Scores in return from ankle injury",
+      "description": "Gordon (ankle) rushed 16 times for 62 yards and a touchdown while catching three of four targets for six yards in Sunday's 22-20 loss to the Chargers. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/ollie-gordon-18450",
+      "pub_date": "2026-12-27T04:11:00Z"
+    },
+    {
+      "player_name": "Malik Willis",
+      "sleeper_id": "8161",
+      "gsis_id": "00-0038128",
+      "position": "QB",
+      "team": "MIA",
+      "headline": "Season-high 233 passing yards in Week 16",
+      "description": "Willis completed 17 of 30 passes for 233 yards, no touchdowns and two interceptions in Sunday's 22-20 loss to the Chargers. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/malik-willis-15872",
+      "pub_date": "2026-12-27T04:00:00Z"
+    },
+    {
+      "player_name": "Jacoby Brissett",
+      "sleeper_id": "3257",
+      "gsis_id": "00-0033119",
+      "position": "QB",
+      "team": "BAL",
+      "headline": "Perseveres in Week 16 OT win",
+      "description": "Brissett completed 22 of 33 passes for 217 yards with a touchdown and an interception and added four rushes for 13 yards in the Ravens' 23-20 overtime win over the Browns on Sunday. He also committed two fumbles but recovered each. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/jacoby-brissett-10919",
+      "pub_date": "2026-12-27T03:55:00Z"
     },
     {
       "player_name": "Amon-Ra St. Brown",
