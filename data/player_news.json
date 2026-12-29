@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:54:44Z",
+  "generated_at": "2026-12-29T05:40:28Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
@@ -36,6 +36,61 @@
       "description": "Moore (knee) received positive news after further evaluation of his knee injury, Jay Skurski of The Buffalo News reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/dj-moore-12477",
       "pub_date": "2026-12-28T10:29:00Z"
+    },
+    {
+      "player_name": "Sam LaPorta",
+      "sleeper_id": "10859",
+      "gsis_id": "00-0039065",
+      "position": "TE",
+      "team": "DET",
+      "headline": "Three catches in Week 16 win",
+      "description": "LaPorta brought in three of four targets for 25 yards in the Lions' 17-10 win over the Giants on Monday night. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/sam-laporta-17033",
+      "pub_date": "2026-12-28T09:35:00Z"
+    },
+    {
+      "player_name": "Tyrone Tracy Jr.",
+      "sleeper_id": "11655",
+      "gsis_id": "00-0039384",
+      "position": "RB",
+      "team": "NYG",
+      "headline": "Outpaces Skattebo in loss",
+      "description": "Tracy rushed 10 times for 34 yards and brought in two of three targets for 14 yards in the Giants' 17-10 loss to the Lions on Monday night. He also committed a fumble that remained with New York. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/tyrone-tracy-17967",
+      "pub_date": "2026-12-28T09:31:00Z"
+    },
+    {
+      "player_name": "Cam Skattebo",
+      "sleeper_id": "12481",
+      "gsis_id": "00-0040715",
+      "position": "RB",
+      "team": "NYG",
+      "headline": "Minimal role in loss",
+      "description": "Skattebo rushed five times for 16 yards and brought in both targets for seven yards in the Giants' 17-10 loss to the Lions on Monday night. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/cam-skattebo-18514",
+      "pub_date": "2026-12-28T09:27:00Z"
+    },
+    {
+      "player_name": "Jameis Winston",
+      "sleeper_id": "2306",
+      "gsis_id": "00-0031503",
+      "position": "QB",
+      "team": "NYG",
+      "headline": "Fills in late for McCarthy",
+      "description": "Winston completed two of three passes for 26 yards during Monday's 17-10 loss at Detroit. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/jameis-winston-10037",
+      "pub_date": "2026-12-28T09:22:00Z"
+    },
+    {
+      "player_name": "Malik Nabers",
+      "sleeper_id": "11632",
+      "gsis_id": "00-0039337",
+      "position": "WR",
+      "team": "NYG",
+      "headline": "Frustrating night in loss",
+      "description": "Nabers secured three of eight targets for 34 yards and rushed once for two yards in the Giants' 17-10 loss to the Lions on Monday night. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/malik-nabers-17704",
+      "pub_date": "2026-12-28T09:22:00Z"
     },
     {
       "player_name": "Carson Beck",
@@ -11938,116 +11993,6 @@
       "description": "Packers head coach Matt LaFleur said Wednesday that Reed will require season-ending surgery on his neck, Matt Schneidman of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/jayden-reed-16977",
       "pub_date": "2026-09-30T09:40:00Z"
-    },
-    {
-      "player_name": "Kenyon Sadiq",
-      "sleeper_id": "13330",
-      "gsis_id": "00-0041032",
-      "position": "TE",
-      "team": "NYJ",
-      "headline": "Dealing with back issue",
-      "description": "Sadiq was limited at Wednesday's practice due to a back injury. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/kenyon-sadiq-19279",
-      "pub_date": "2026-09-30T05:22:00Z"
-    },
-    {
-      "player_name": "Terrance Ferguson",
-      "sleeper_id": "12487",
-      "gsis_id": "00-0040737",
-      "position": "TE",
-      "team": "LAR",
-      "headline": "Logs DNP on Wednesday",
-      "description": "Ferguson (ankle) officially didn't practice Wednesday, Adam Caplan of SiriusXM NFL Radio reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/terrance-ferguson-18497",
-      "pub_date": "2026-09-30T04:53:00Z"
-    },
-    {
-      "player_name": "Puka Nacua",
-      "sleeper_id": "9493",
-      "gsis_id": "00-0039075",
-      "position": "WR",
-      "team": "LAR",
-      "headline": "Officially limited Wednesday",
-      "description": "Nacua (hip) officially was limited at Wednesday's practice, Adam Caplan of SiriusXM NFL Radio reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/puka-nacua-16790",
-      "pub_date": "2026-09-30T04:48:00Z"
-    },
-    {
-      "player_name": "Jadarian Price",
-      "sleeper_id": "13286",
-      "gsis_id": "00-0041512",
-      "position": "RB",
-      "team": "SEA",
-      "headline": "Limited by chest issue",
-      "description": "Price was limited in practice Wednesday due to a chest injury, Bob Condotta of The Seattle Times reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jadarian-price-19299",
-      "pub_date": "2026-09-30T04:26:00Z"
-    },
-    {
-      "player_name": "Keaton Mitchell",
-      "sleeper_id": "9511",
-      "gsis_id": "00-0038454",
-      "position": "RB",
-      "team": "LAC",
-      "headline": "Dealing with ankle injury",
-      "description": "Mitchell (ankle) was a limited participant at the Chargers' practice Wednesday, Kris Rhim of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/keaton-mitchell-16810",
-      "pub_date": "2026-09-30T04:16:00Z"
-    },
-    {
-      "player_name": "Jaylen Wright",
-      "sleeper_id": "11643",
-      "gsis_id": "00-0039874",
-      "position": "RB",
-      "team": "MIA",
-      "headline": "Officially limited Wednesday",
-      "description": "Wright (foot) officially was limited at Wednesday's practice, David Furones of the South Florida Sun Sentinel reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jaylen-wright-17800",
-      "pub_date": "2026-09-30T02:42:00Z"
-    },
-    {
-      "player_name": "Jayden Reed",
-      "sleeper_id": "10222",
-      "gsis_id": "00-0039146",
-      "position": "WR",
-      "team": "GBP",
-      "headline": "Officially on injured reserve",
-      "description": "The Packers officially placed Reed (neck) on injured reserve Wednesday. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jayden-reed-16977",
-      "pub_date": "2026-09-30T02:23:00Z"
-    },
-    {
-      "player_name": "DJ Moore",
-      "sleeper_id": "4983",
-      "gsis_id": "00-0034827",
-      "position": "WR",
-      "team": "BUF",
-      "headline": "Remains limited by shoulder injury",
-      "description": "Moore (shoulder) was limited in Wednesday's practice. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/dj-moore-12477",
-      "pub_date": "2026-09-30T02:20:00Z"
-    },
-    {
-      "player_name": "Nico Collins",
-      "sleeper_id": "7569",
-      "gsis_id": "00-0036554",
-      "position": "WR",
-      "team": "HOU",
-      "headline": "Officially limited Wednesday",
-      "description": "Collins (hamstring) was limited in Wednesday's practice. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/nico-collins-15200",
-      "pub_date": "2026-09-30T02:14:00Z"
-    },
-    {
-      "player_name": "Drake Maye",
-      "sleeper_id": "11564",
-      "gsis_id": "00-0039851",
-      "position": "QB",
-      "team": "NEP",
-      "headline": "On injury report, but practices fully",
-      "description": "Maye was listed with a right shoulder injury on the Patriots' initial Week 4 practice report but was a full participant. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/drake-maye-17673",
-      "pub_date": "2026-09-30T02:13:00Z"
     }
   ]
 }
