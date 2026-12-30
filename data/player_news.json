@@ -1,9 +1,64 @@
 {
-  "generated_at": "2026-12-30T13:32:59Z",
+  "generated_at": "2026-12-30T21:00:15Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Zach Charbonnet",
+      "sleeper_id": "9753",
+      "gsis_id": "00-0039165",
+      "position": "RB",
+      "team": "SEA",
+      "headline": "Slated to practice Wednesday",
+      "description": "Seahawks head coach Mike Macdonald said that Charbonnet (concussion) is expected to practice in some capacity Wednesday, Brady Henderson of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/zach-charbonnet-16897",
+      "pub_date": "2026-12-30T12:46:00Z"
+    },
+    {
+      "player_name": "DeVonta Smith",
+      "sleeper_id": "7525",
+      "gsis_id": "00-0036912",
+      "position": "WR",
+      "team": "PHI",
+      "headline": "Not practicing Wednesday",
+      "description": "Smith wasn't spotted on the field during the open portion of Wednesday's practice, Martin Frank of The Delaware News Journal reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/devonta-smith-15406",
+      "pub_date": "2026-12-30T12:26:00Z"
+    },
+    {
+      "player_name": "Samaje Perine",
+      "sleeper_id": "4147",
+      "gsis_id": "00-0033526",
+      "position": "RB",
+      "team": "CIN",
+      "headline": "No designation for Week 17",
+      "description": "Perine (knee) doesn't have an injury designation for Thursday's game against the Ravens. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/samaje-perine-11698",
+      "pub_date": "2026-12-30T12:08:00Z"
+    },
+    {
+      "player_name": "Chase Brown",
+      "sleeper_id": "9224",
+      "gsis_id": "00-0038597",
+      "position": "RB",
+      "team": "CIN",
+      "headline": "Good to go for Thursday",
+      "description": "Brown (ankle) doesn't have an injury designation for Thursday's game against the Ravens. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/chase-brown-16934",
+      "pub_date": "2026-12-30T12:04:00Z"
+    },
+    {
+      "player_name": "Rhamondre Stevenson",
+      "sleeper_id": "7611",
+      "gsis_id": "00-0036875",
+      "position": "RB",
+      "team": "NEP",
+      "headline": "Sidelined for first practice of week",
+      "description": "Stevenson (knee) wasn't present for Wednesday's practice, Evan Lazar of the Patriots' official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/rhamondre-stevenson-15372",
+      "pub_date": "2026-12-30T11:46:00Z"
+    },
     {
       "player_name": "J.J. McCarthy",
       "sleeper_id": "11565",
