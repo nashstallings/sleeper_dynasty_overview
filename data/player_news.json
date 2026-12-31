@@ -1,9 +1,64 @@
 {
-  "generated_at": "2026-12-31T10:04:41Z",
+  "generated_at": "2026-12-31T19:25:23Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Woody Marks",
+      "sleeper_id": "12474",
+      "gsis_id": "00-0040583",
+      "position": "RB",
+      "team": "HOU",
+      "headline": "No practice Thursday",
+      "description": "Marks (ankle) wasn't seen during the open portion of Thursday's practice, Aaron Wilson of KPRC 2 Houston reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/woody-marks-18449",
+      "pub_date": "2026-12-31T11:18:00Z"
+    },
+    {
+      "player_name": "Geno Smith",
+      "sleeper_id": "1373",
+      "gsis_id": "00-0030565",
+      "position": "QB",
+      "team": "NYJ",
+      "headline": "Practicing again Thursday",
+      "description": "Smith (knee) was spotted participating in individual drills during Thursday's practice, Zack Rosenblatt of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/geno-smith-8743",
+      "pub_date": "2026-12-31T10:27:00Z"
+    },
+    {
+      "player_name": "Carnell Tate",
+      "sleeper_id": "13279",
+      "gsis_id": "00-0041438",
+      "position": "WR",
+      "team": "TEN",
+      "headline": "Plans to work on the side Thursday",
+      "description": "Tate (ankle) plans to work on the side during Thursday's practice, Terry McCormick of TitanInsider.com reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/carnell-tate-19268",
+      "pub_date": "2026-12-31T09:20:00Z"
+    },
+    {
+      "player_name": "Bucky Irving",
+      "sleeper_id": "11584",
+      "gsis_id": "00-0039361",
+      "position": "RB",
+      "team": "TBB",
+      "headline": "Still absent from practice",
+      "description": "Irving (personal/ankle) was absent from Thursday's practice, Greg Auman of Fox Sports reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/bucky-irving-17784",
+      "pub_date": "2026-12-31T09:05:00Z"
+    },
+    {
+      "player_name": "Stefon Diggs",
+      "sleeper_id": "2449",
+      "gsis_id": "00-0031588",
+      "position": "WR",
+      "team": "WAS",
+      "headline": "Returns to practice Thursday",
+      "description": "Diggs (illness) was on the field for the start of practice Thursday, Martenzie Johnson of WashingtonSun.com reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/stefon-diggs-10133",
+      "pub_date": "2026-12-31T08:23:00Z"
+    },
     {
       "player_name": "Zach Charbonnet",
       "sleeper_id": "9753",
@@ -11806,17 +11861,6 @@
       "description": "Price (chest) was placed on injured reserve Saturday, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/jadarian-price-19299",
       "pub_date": "2026-10-03T01:03:00Z"
-    },
-    {
-      "player_name": "Terry McLaurin",
-      "sleeper_id": "5927",
-      "gsis_id": "00-0035659",
-      "position": "WR",
-      "team": "WAS",
-      "headline": "Added to injury report as questionable",
-      "description": "McLaurin (hamstring) was added to the injury report Friday and is listed as questionable for Sunday's game against the Colts, Nicki Jhabvala of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/terry-mclaurin-13536",
-      "pub_date": "2026-10-02T10:07:00Z"
     }
   ]
 }
