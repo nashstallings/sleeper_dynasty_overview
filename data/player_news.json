@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:00:15Z",
+  "generated_at": "2026-12-31T01:36:08Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
@@ -58,6 +58,61 @@
       "description": "Stevenson (knee) wasn't present for Wednesday's practice, Evan Lazar of the Patriots' official site reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/rhamondre-stevenson-15372",
       "pub_date": "2026-12-30T11:46:00Z"
+    },
+    {
+      "player_name": "Emanuel Wilson",
+      "sleeper_id": "11435",
+      "gsis_id": "00-0038797",
+      "position": "RB",
+      "team": "SEA",
+      "headline": "Has shoulder injury",
+      "description": "Wilson was limited Wednesday due to a shoulder injury, John Boyle of the Seahawks' official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/emanuel-wilson-17593",
+      "pub_date": "2026-12-30T03:58:00Z"
+    },
+    {
+      "player_name": "Zach Charbonnet",
+      "sleeper_id": "9753",
+      "gsis_id": "00-0039165",
+      "position": "RB",
+      "team": "SEA",
+      "headline": "Logs full practice Wednesday",
+      "description": "Charbonnet (concussion) practiced in full Wednesday, John Boyle of the Seahawks' official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/zach-charbonnet-16897",
+      "pub_date": "2026-12-30T03:51:00Z"
+    },
+    {
+      "player_name": "Tommy DeVito",
+      "sleeper_id": "11292",
+      "gsis_id": "00-0038476",
+      "position": "QB",
+      "team": "NEP",
+      "headline": "Limited in Wednesday's practice",
+      "description": "DeVito (chest/ribs) was listed as a limited participant in Wednesday's practice. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/tommy-devito-16797",
+      "pub_date": "2026-12-30T03:10:00Z"
+    },
+    {
+      "player_name": "Rhamondre Stevenson",
+      "sleeper_id": "7611",
+      "gsis_id": "00-0036875",
+      "position": "RB",
+      "team": "NEP",
+      "headline": "Logs limited listing Wednesday",
+      "description": "Stevenson (knee) was officially listed as a limited participant in Wednesday's practice. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/rhamondre-stevenson-15372",
+      "pub_date": "2026-12-30T02:57:00Z"
+    },
+    {
+      "player_name": "DeVonta Smith",
+      "sleeper_id": "7525",
+      "gsis_id": "00-0036912",
+      "position": "WR",
+      "team": "PHI",
+      "headline": "Tending to calf injury",
+      "description": "Smith didn't practice Wednesday due to a calf injury. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/devonta-smith-15406",
+      "pub_date": "2026-12-30T02:53:00Z"
     },
     {
       "player_name": "J.J. McCarthy",
