@@ -1,9 +1,64 @@
 {
-  "generated_at": "2027-01-01T10:35:40Z",
+  "generated_at": "2027-01-01T19:22:07Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
   "items": [
+    {
+      "player_name": "Jahmyr Gibbs",
+      "sleeper_id": "9221",
+      "gsis_id": "00-0039139",
+      "position": "RB",
+      "team": "DET",
+      "headline": "Practicing Friday",
+      "description": "Gibbs (ankle) is practicing Friday, after Lions coach Dan Campbell said the running back is \"good to go\" for Sunday's game against the Bears, Nolan Bianchi of The Detroit News reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/jahmyr-gibbs-16808",
+      "pub_date": "2027-01-01T11:19:00Z"
+    },
+    {
+      "player_name": "Dalton Kincaid",
+      "sleeper_id": "10236",
+      "gsis_id": "00-0038933",
+      "position": "TE",
+      "team": "BUF",
+      "headline": "Listed as questionable for Week 17",
+      "description": "Kincaid (hip) is listed as questionable for Sunday's game against the Dolphins, Joe Buscaglia of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/dalton-kincaid-16697",
+      "pub_date": "2027-01-01T11:02:00Z"
+    },
+    {
+      "player_name": "Denzel Boston",
+      "sleeper_id": "13346",
+      "gsis_id": "00-0041037",
+      "position": "WR",
+      "team": "CLE",
+      "headline": "No injury designation for Week 17",
+      "description": "Boston (hamstring) doesn't carry an injury designation for Sunday's game against the Colts, Kelsey Russo of the Browns&#39; official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/denzel-boston-19298",
+      "pub_date": "2027-01-01T10:50:00Z"
+    },
+    {
+      "player_name": "DJ Moore",
+      "sleeper_id": "4983",
+      "gsis_id": "00-0034827",
+      "position": "WR",
+      "team": "BUF",
+      "headline": "Won't play Sunday",
+      "description": "Head coach Joe Brady said that Moore (knee) will be ruled out for Sunday's game against the Dolphins, Katherine Fitzgerald of The Buffalo News reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/dj-moore-12477",
+      "pub_date": "2027-01-01T10:37:00Z"
+    },
+    {
+      "player_name": "Kyle Pitts",
+      "sleeper_id": "7553",
+      "gsis_id": "00-0036970",
+      "position": "TE",
+      "team": "ATL",
+      "headline": "Ready for Week 17",
+      "description": "Pitts (foot) doesn't have a designation for Sunday's game versus the Saints, Tori McElhaney of the Falcons' official site reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/kyle-pitts-15265",
+      "pub_date": "2027-01-01T10:31:00Z"
+    },
     {
       "player_name": "Woody Marks",
       "sleeper_id": "12474",
