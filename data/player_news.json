@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:46:50Z",
+  "generated_at": "2027-01-01T10:35:40Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
@@ -25,6 +25,61 @@
       "description": "Smith (knee) was spotted participating in individual drills during Thursday's practice, Zack Rosenblatt of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/geno-smith-8743",
       "pub_date": "2026-12-31T10:27:00Z"
+    },
+    {
+      "player_name": "Samaje Perine",
+      "sleeper_id": "4147",
+      "gsis_id": "00-0033526",
+      "position": "RB",
+      "team": "CIN",
+      "headline": "Lackluster encore in OT win",
+      "description": "Perine rushed eight times for 22 yards and brought in three of four targets for 13 yards in the Bengals' 37-30 overtime win over the Ravens on Thursday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/samaje-perine-11698",
+      "pub_date": "2026-12-31T10:20:00Z"
+    },
+    {
+      "player_name": "Justice Hill",
+      "sleeper_id": "5995",
+      "gsis_id": "00-0034975",
+      "position": "RB",
+      "team": "BAL",
+      "headline": "Back in complementary role Thursday",
+      "description": "Hill rushed 10 times for 37 yards and brought in all six targets for 53 yards in the Ravens' 37-30 overtime loss to the Bengals on Thursday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/justice-hill-13427",
+      "pub_date": "2026-12-31T10:16:00Z"
+    },
+    {
+      "player_name": "Jacoby Brissett",
+      "sleeper_id": "3257",
+      "gsis_id": "00-0033119",
+      "position": "QB",
+      "team": "BAL",
+      "headline": "Productive in Week 17 OT loss",
+      "description": "Brissett completed 23 of 31 passes for 328 yards with a touchdown and no interceptions and added one carry for no gain in the Ravens' 37-30 overtime loss to the Bengals on Thursday. He also lost a fumble. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/jacoby-brissett-10919",
+      "pub_date": "2026-12-31T10:09:00Z"
+    },
+    {
+      "player_name": "Chase Brown",
+      "sleeper_id": "9224",
+      "gsis_id": "00-0038597",
+      "position": "RB",
+      "team": "CIN",
+      "headline": "Quiet night in return",
+      "description": "Brown rushed four times for 12 yards and brought in five of six targets for 30 yards in the Bengals' 37-30 overtime win over the Ravens on Thursday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/chase-brown-16934",
+      "pub_date": "2026-12-31T10:03:00Z"
+    },
+    {
+      "player_name": "Zay Flowers",
+      "sleeper_id": "9997",
+      "gsis_id": "00-0039064",
+      "position": "WR",
+      "team": "BAL",
+      "headline": "Records 159 scrimmage yards in loss",
+      "description": "Flowers brought in seven of 11 targets for 120 yards and recorded a 39-yard gain on his one carry in the Ravens' 37-30 overtime loss to the Bengals on Thursday. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/zay-flowers-16919",
+      "pub_date": "2026-12-31T09:55:00Z"
     },
     {
       "player_name": "Carnell Tate",
@@ -11872,39 +11927,6 @@
       "description": "Coach Ben Johnson said after Sunday's 23-12 win against the Jets that Monangai suffered a thumb injury during the contest, Kevin Fishbain of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/kyle-monangai-18520",
       "pub_date": "2026-10-04T01:29:00Z"
-    },
-    {
-      "player_name": "Terry McLaurin",
-      "sleeper_id": "5927",
-      "gsis_id": "00-0035659",
-      "position": "WR",
-      "team": "WAS",
-      "headline": "Likely to miss Sunday's game",
-      "description": "McLaurin (hamstring) is expected to miss Sunday's game against the Colts in London, Ben Standig of The Team 980 Washington D.C. reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/terry-mclaurin-13536",
-      "pub_date": "2026-10-03T07:43:00Z"
-    },
-    {
-      "player_name": "Keenan Allen",
-      "sleeper_id": "1479",
-      "gsis_id": "00-0030279",
-      "position": "WR",
-      "team": "IND",
-      "headline": "Ruled out for Sunday",
-      "description": "Allen (groin) has been downgraded to out for Sunday's game against Washington. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/keenan-allen-8627",
-      "pub_date": "2026-10-03T07:38:00Z"
-    },
-    {
-      "player_name": "Justin Jefferson",
-      "sleeper_id": "6794",
-      "gsis_id": "00-0036322",
-      "position": "WR",
-      "team": "MIN",
-      "headline": "Aiming to return Week 5",
-      "description": "Jefferson (ankle) has been already been ruled out for Sunday's game against the Dolphins, but the Vikings are hopeful that the superstar wide receiver will return for Week 5 against the Saints, Jeremy Fowler of ESPN reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/justin-jefferson-14509",
-      "pub_date": "2026-10-03T06:33:00Z"
     }
   ]
 }
