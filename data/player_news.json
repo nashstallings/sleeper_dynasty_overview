@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:47:53Z",
+  "generated_at": "2027-01-02T09:50:22Z",
   "source": "RotoWire",
   "source_url": "https://www.rotowire.com/rss/",
   "max_age_days": 90,
@@ -58,6 +58,17 @@
       "description": "Pitts (foot) doesn't have a designation for Sunday's game versus the Saints, Tori McElhaney of the Falcons' official site reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/kyle-pitts-15265",
       "pub_date": "2027-01-01T10:31:00Z"
+    },
+    {
+      "player_name": "Kaelon Black",
+      "sleeper_id": "13414",
+      "gsis_id": "00-0041052",
+      "position": "RB",
+      "team": "SFO",
+      "headline": "San Francisco's RB1 for Week 17",
+      "description": "Black will be the 49ers' starting running back against the Eagles on Sunday after Christian McCaffrey (kidney) was ruled out, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update.",
+      "link": "https://www.rotowire.com//football/player/kaelon-black-19607",
+      "pub_date": "2027-01-01T06:42:00Z"
     },
     {
       "player_name": "De'Zhaun Stribling",
@@ -11718,270 +11729,6 @@
       "description": "Bears head coach Ben Johnson said Monday that Williams (hamstring) won't practice during Week 5 and is still being classified as week-to-week rather than day-to-day, Courtney Cronin of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
       "link": "https://www.rotowire.com//football/player/caleb-williams-17695",
       "pub_date": "2026-10-05T02:13:00Z"
-    },
-    {
-      "player_name": "Sam LaPorta",
-      "sleeper_id": "10859",
-      "gsis_id": "00-0039065",
-      "position": "TE",
-      "team": "DET",
-      "headline": "Season-best numbers in loss",
-      "description": "LaPorta brought in eight of 13 targets for 84 yards and a touchdown in the Lions' 32-26 loss to the Panthers on Sunday night. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/sam-laporta-17033",
-      "pub_date": "2026-10-04T09:41:00Z"
-    },
-    {
-      "player_name": "Jameson Williams",
-      "sleeper_id": "8148",
-      "gsis_id": "00-0037240",
-      "position": "WR",
-      "team": "DET",
-      "headline": "Eclipses century mark in loss",
-      "description": "Williams secured six of eight targets for 102 yards in the Lions' 32-26 loss to the Panthers on Sunday night. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jameson-williams-15849",
-      "pub_date": "2026-10-04T09:35:00Z"
-    },
-    {
-      "player_name": "Bryce Young",
-      "sleeper_id": "9228",
-      "gsis_id": "00-0039150",
-      "position": "QB",
-      "team": "CAR",
-      "headline": "Tosses two TDs to Tet",
-      "description": "Young completed 29 of 41 passes for 329 yards and two touchdowns while rushing three times for three yards in Sunday's 32-26 win over the Lions. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/bryce-young-16807",
-      "pub_date": "2026-10-04T09:21:00Z"
-    },
-    {
-      "player_name": "Chuba Hubbard",
-      "sleeper_id": "7594",
-      "gsis_id": "00-0036555",
-      "position": "RB",
-      "team": "CAR",
-      "headline": "Rushes for 122 yards and two TDs",
-      "description": "Hubbard rushed 20 times for 122 yards and two touchdowns while catching one of two targets for seven yards in Sunday's 32-26 win over the Lions. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/chuba-hubbard-15242",
-      "pub_date": "2026-10-04T09:15:00Z"
-    },
-    {
-      "player_name": "Jared Goff",
-      "sleeper_id": "3163",
-      "gsis_id": "00-0033106",
-      "position": "QB",
-      "team": "DET",
-      "headline": "Massive passing yardage total in loss",
-      "description": "Goff completed 32 of 52 passes for 412 yards with one touchdown and no interceptions in the Lions' 32-26 loss to the Panthers on Sunday night. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jared-goff-10729",
-      "pub_date": "2026-10-04T09:09:00Z"
-    },
-    {
-      "player_name": "Brock Bowers",
-      "sleeper_id": "11604",
-      "gsis_id": "00-0039338",
-      "position": "TE",
-      "team": "LVR",
-      "headline": "Set to play through illness",
-      "description": "Bowers was a late addition to the Raiders' injury report due to an illness, but he doesn't have a designation for Sunday's game against the Chiefs and is set to play, Paul Gutierrez of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/brock-bowers-17693",
-      "pub_date": "2026-10-04T09:01:00Z"
-    },
-    {
-      "player_name": "Puka Nacua",
-      "sleeper_id": "9493",
-      "gsis_id": "00-0039075",
-      "position": "WR",
-      "team": "LAR",
-      "headline": "Active as expected Sunday",
-      "description": "Nacua is active for Sunday's Week 4 matchup against the Eagles. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/puka-nacua-16790",
-      "pub_date": "2026-10-04T08:50:00Z"
-    },
-    {
-      "player_name": "Zay Flowers",
-      "sleeper_id": "9997",
-      "gsis_id": "00-0039064",
-      "position": "WR",
-      "team": "BAL",
-      "headline": "Active for Sunday's game",
-      "description": "Flowers (hamstring) is listed as active Sunday against the Titans. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/zay-flowers-16919",
-      "pub_date": "2026-10-04T08:37:00Z"
-    },
-    {
-      "player_name": "Tyjae Spears",
-      "sleeper_id": "9508",
-      "gsis_id": "00-0039032",
-      "position": "RB",
-      "team": "TEN",
-      "headline": "Good to go Sunday",
-      "description": "Spears (ankle) is active for Sunday's game against the Ravens. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/tyjae-spears-16941",
-      "pub_date": "2026-10-04T08:37:00Z"
-    },
-    {
-      "player_name": "Marcus Mariota",
-      "sleeper_id": "2307",
-      "gsis_id": "00-0032268",
-      "position": "QB",
-      "team": "WAS",
-      "headline": "Won't return Sunday",
-      "description": "Mariota (knee) has been ruled out for the remainder of Sunday's game against the Colts in London, Tashan Reed of The Washington Post reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/marcus-mariota-10074",
-      "pub_date": "2026-10-04T08:13:00Z"
-    },
-    {
-      "player_name": "Tyquan Thornton",
-      "sleeper_id": "8188",
-      "gsis_id": "00-0038104",
-      "position": "WR",
-      "team": "KCC",
-      "headline": "Out indefinitely due to dislocated ankle",
-      "description": "Thornton (ankle) is out indefinitely after dislocating his ankle during Sunday's 30-27 win over the Raiders, Ian Rapoport of ESPN and NFL Network reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/tyquan-thornton-15831",
-      "pub_date": "2026-10-04T07:12:00Z"
-    },
-    {
-      "player_name": "Jordan Addison",
-      "sleeper_id": "9756",
-      "gsis_id": "00-0038994",
-      "position": "WR",
-      "team": "MIN",
-      "headline": "Just four grabs in Week 4 win",
-      "description": "Addison caught four of six targets for 52 yards in Sunday's 15-10 win over the Dolphins. He added minus-1 yard on his only carry. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jordan-addison-16895",
-      "pub_date": "2026-10-04T07:00:00Z"
-    },
-    {
-      "player_name": "Kyler Murray",
-      "sleeper_id": "5849",
-      "gsis_id": "00-0035228",
-      "position": "QB",
-      "team": "MIN",
-      "headline": "Fails to produce TD in win over Miami",
-      "description": "Murray completed 27 of 37 passes for 247 yards while adding 16 rushing yards on six carries in Sunday's 15-10 win over the Dolphins. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/kyler-murray-13613",
-      "pub_date": "2026-10-04T06:54:00Z"
-    },
-    {
-      "player_name": "J.K. Dobbins",
-      "sleeper_id": "6806",
-      "gsis_id": "00-0036158",
-      "position": "RB",
-      "team": "DEN",
-      "headline": "Generates 52 total yards in loss",
-      "description": "Dobbins rushed 11 times for 40 yards and brought in both targets for 12 yards in the Broncos' 24-14 loss to the 49ers on Sunday. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jk-dobbins-14418",
-      "pub_date": "2026-10-04T06:47:00Z"
-    },
-    {
-      "player_name": "Bo Nix",
-      "sleeper_id": "11563",
-      "gsis_id": "00-0039732",
-      "position": "QB",
-      "team": "DEN",
-      "headline": "Can't overcome another deficit",
-      "description": "Nix completed 25 of 42 passes for 214 yards with one touchdown and no interceptions while rushing twice for 10 yards in the Broncos' 24-14 loss to the 49ers on Sunday. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/bo-nix-16995",
-      "pub_date": "2026-10-04T06:40:00Z"
-    },
-    {
-      "player_name": "Michael Wilson",
-      "sleeper_id": "10232",
-      "gsis_id": "00-0038559",
-      "position": "WR",
-      "team": "ARI",
-      "headline": "Leading receiver in loss to Big Blue",
-      "description": "Wilson caught seven of 13 targets for 95 yards in Sunday's 36-24 loss to the Giants. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/michael-wilson-16957",
-      "pub_date": "2026-10-04T04:36:00Z"
-    },
-    {
-      "player_name": "Jacoby Brissett",
-      "sleeper_id": "3257",
-      "gsis_id": "00-0033119",
-      "position": "QB",
-      "team": "ARI",
-      "headline": "Hurt by three INTs in loss to Giants",
-      "description": "Brissett completed 21 of 35 passes for 166 yards and two touchdowns with three interceptions in Sunday's 36-24 loss to the Giants. He added 18 yards on four carries. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jacoby-brissett-10919",
-      "pub_date": "2026-10-04T04:32:00Z"
-    },
-    {
-      "player_name": "Jeremiyah Love",
-      "sleeper_id": "13287",
-      "gsis_id": "00-0041027",
-      "position": "RB",
-      "team": "ARI",
-      "headline": "Modest numbers in Week 4 loss",
-      "description": "Love carried the ball 14 times for 63 yards and caught his only target for minus-eight yards in Sunday's 36-24 loss to the Giants. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jeremiyah-love-19235",
-      "pub_date": "2026-10-04T04:27:00Z"
-    },
-    {
-      "player_name": "Jalen Coker",
-      "sleeper_id": "11646",
-      "gsis_id": "00-0039491",
-      "position": "WR",
-      "team": "CAR",
-      "headline": "Unlikely to play Sunday night",
-      "description": "Coker (quadriceps) is unlikely to suit up for Sunday night's game against the Lions, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jalen-coker-17976",
-      "pub_date": "2026-10-04T04:26:00Z"
-    },
-    {
-      "player_name": "Trey McBride",
-      "sleeper_id": "8130",
-      "gsis_id": "00-0037744",
-      "position": "TE",
-      "team": "ARI",
-      "headline": "Does little on big volume in loss",
-      "description": "McBride caught seven of 12 targets for 31 yards in Sunday's 36-24 loss to the Giants. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/trey-mcbride-15902",
-      "pub_date": "2026-10-04T04:23:00Z"
-    },
-    {
-      "player_name": "Mike Evans",
-      "sleeper_id": "2216",
-      "gsis_id": "00-0031408",
-      "position": "WR",
-      "team": "SFO",
-      "headline": "May suit up Sunday",
-      "description": "Evans (ribs) has said \"he'll do his best to be out there\" Sunday against the Broncos, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/mike-evans-9253",
-      "pub_date": "2026-10-04T04:20:00Z"
-    },
-    {
-      "player_name": "Ladd McConkey",
-      "sleeper_id": "11635",
-      "gsis_id": "00-0039915",
-      "position": "WR",
-      "team": "LAC",
-      "headline": "Likely to play Sunday",
-      "description": "McConkey (foot), who is listed as questionable for Sunday's game at Seattle, is likely to suit up, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/ladd-mcconkey-17724",
-      "pub_date": "2026-10-04T04:12:00Z"
-    },
-    {
-      "player_name": "Jalon Daniels",
-      "sleeper_id": "13425",
-      "gsis_id": "00-0041251",
-      "position": "QB",
-      "team": "TBB",
-      "headline": "Uneven showing in starting debut",
-      "description": "Daniels completed 19 of 27 passes for 148 yards with one touchdown and two interceptions and rushed eight times for 55 yards in the Buccaneers' 17-14 loss to the Packers on Sunday. He also recovered a fumble. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/jalon-daniels-19292",
-      "pub_date": "2026-10-04T04:07:00Z"
-    },
-    {
-      "player_name": "Zay Flowers",
-      "sleeper_id": "9997",
-      "gsis_id": "00-0039064",
-      "position": "WR",
-      "team": "BAL",
-      "headline": "In line to play Sunday",
-      "description": "Flowers (hamstring) is expected to play in Sunday's game against the Titans, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update.",
-      "link": "https://www.rotowire.com//football/player/zay-flowers-16919",
-      "pub_date": "2026-10-04T04:05:00Z"
     }
   ]
 }
